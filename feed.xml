@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:59:23 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:55:46 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>8 gestes essentiels pour entretenir sa pergola aluminium</title>
+      <link>https://pergola-guide.fr/blog/pergola-aluminium-entretien.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-aluminium-entretien.html</guid>
+      <description>Découvrez les 8 conseils pour bien entretenir votre pergola aluminium. Nettoyage, protection et maintenance : le guide complet de l'entretien pergola aluminium.</description>
+      <pubDate>Sun, 29 Nov 2026 08:00:00 +0100</pubDate>
+      <category>Aluminium</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Éclairage LED pergola : le cas concret d'une terrasse lyonnaise transformée</title>
       <link>https://pergola-guide.fr/blog/pergola-eclairage-led.html</link>
@@ -176,15 +185,6 @@
       <description>Faut-il un permis pour votre pergola en 2026 ? Découvrez les règles, démarches et exceptions pour l'installation de votre pergola sans risque juridique.</description>
       <pubDate>Fri, 27 Nov 2026 08:00:00 +0100</pubDate>
       <category>Installation</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola rustique campagne : matériaux et styles authentiques ?</title>
-      <link>https://pergola-guide.fr/blog/pergola-rustique-campagne.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-rustique-campagne.html</guid>
-      <description>Découvrez comment créer une pergola rustique campagne authentique. Matériaux, inspirations et conseils pratiques pour transformer votre terrasse en havre de paix champêtre.</description>
-      <pubDate>Fri, 27 Nov 2026 08:00:00 +0100</pubDate>
-      <category>Style</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
