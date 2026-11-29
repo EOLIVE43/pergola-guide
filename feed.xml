@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:55:46 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 16:10:16 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Quelle taille pergola choisir ? 7 règles pour votre terrasse</title>
+      <link>https://pergola-guide.fr/blog/quelle-taille-pergola-choisir.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/quelle-taille-pergola-choisir.html</guid>
+      <description>Découvrez comment choisir la bonne taille de pergola pour votre terrasse. 7 règles essentielles pour un projet réussi sans erreur coûteuse.</description>
+      <pubDate>Sun, 29 Nov 2026 08:00:00 +0100</pubDate>
+      <category>Dimensions</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>8 gestes essentiels pour entretenir sa pergola aluminium</title>
       <link>https://pergola-guide.fr/blog/pergola-aluminium-entretien.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez si une pergola solaire avec panneaux photovoltaïques est rentable. Comparatif complet : coûts, économies, durée d'amortissement et verdict selon votre profil.</description>
       <pubDate>Fri, 27 Nov 2026 08:00:00 +0100</pubDate>
       <category>Bioclimatique</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola et permis construire 2026 : 8 questions essentielles</title>
-      <link>https://pergola-guide.fr/blog/pergola-permis-construire-quand.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-permis-construire-quand.html</guid>
-      <description>Faut-il un permis pour votre pergola en 2026 ? Découvrez les règles, démarches et exceptions pour l'installation de votre pergola sans risque juridique.</description>
-      <pubDate>Fri, 27 Nov 2026 08:00:00 +0100</pubDate>
-      <category>Installation</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
