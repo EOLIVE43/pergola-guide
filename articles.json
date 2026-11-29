@@ -1,5 +1,15 @@
 [
   {
+    "slug": "assurance-pergola-declaration",
+    "titre": "Déclarer sa pergola à son assurance : obligations et démarches 2024",
+    "categorie": "Réglementation",
+    "description": "Faut-il déclarer sa pergola à son assurance ? Découvrez les obligations légales, les risques de non-déclaration et comment bien protéger votre structure. Guide complet assurance pergola déclaration.",
+    "date": "2026-11-29",
+    "thumb": "/images/blog/assurance-pergola-declaration.webp",
+    "pilier_id": "installation",
+    "secondaire_slug": "permis-construire-pergola"
+  },
+  {
     "slug": "bache-pergola-comment-choisir",
     "titre": "Comment choisir sa bâche pergola : imperméabilité et résistance",
     "categorie": "Toiture",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-toute-saison-amenager.webp",
     "pilier_id": "bioclimatique",
     "secondaire_slug": "lames-orientables-pergola"
-  },
-  {
-    "slug": "nettoyage-pergola-karcher",
-    "titre": "Nettoyage pergola Kärcher en automne : le guide 2026",
-    "categorie": "Entretien",
-    "description": "Nettoyage pergola Kärcher en automne : conseils pratiques, précautions essentielles et planning avant l'hiver 2026. Agissez maintenant !",
-    "date": "2026-09-29",
-    "thumb": "/images/blog/nettoyage-pergola-karcher.webp",
-    "pilier_id": "bois",
-    "secondaire_slug": "entretien-pergola-bois"
   }
 ]

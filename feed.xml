@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Sun, 29 Nov 2026 17:17:25 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 18:22:19 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Déclarer sa pergola à son assurance : obligations et démarches 2024</title>
+      <link>https://pergola-guide.fr/blog/assurance-pergola-declaration.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/assurance-pergola-declaration.html</guid>
+      <description>Faut-il déclarer sa pergola à son assurance ? Découvrez les obligations légales, les risques de non-déclaration et comment bien protéger votre structure. Guide complet assurance pergola déclaration.</description>
+      <pubDate>Sun, 29 Nov 2026 08:00:00 +0100</pubDate>
+      <category>Réglementation</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Comment choisir sa bâche pergola : imperméabilité et résistance</title>
       <link>https://pergola-guide.fr/blog/bache-pergola-comment-choisir.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez les meilleures variétés de roses grimpantes pour pergola : Midas, Dortmund, Pierre de Ronsard. Conseils de plantation et d'entretien pour un résultat spectaculaire.</description>
       <pubDate>Fri, 27 Nov 2026 08:00:00 +0100</pubDate>
       <category>Jardin</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola rustique campagne : matériaux et styles authentiques</title>
-      <link>https://pergola-guide.fr/blog/pergola-rustique-campagne.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-rustique-campagne.html</guid>
-      <description>Découvrez comment créer une pergola rustique campagne avec bois massif, pierre et matériaux authentiques. Guide complet avec inspirations et tarifs France.</description>
-      <pubDate>Fri, 27 Nov 2026 08:00:00 +0100</pubDate>
-      <category>Style</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
