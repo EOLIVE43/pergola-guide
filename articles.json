@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-bois-exotique-avantages",
+    "titre": "Pergola bois exotique : comparatif ipé, teck, cumaru 2024",
+    "categorie": "Matériaux",
+    "description": "Découvrez le comparatif complet des pergolas bois exotique : ipé vs teck vs cumaru. Durabilité, prix, entretien et conseils d'experts pour choisir.",
+    "date": "2026-11-29",
+    "thumb": "/images/blog/pergola-bois-exotique-avantages.webp",
+    "pilier_id": "bois",
+    "secondaire_slug": "pergola-bois-exotique"
+  },
+  {
     "slug": "assurance-pergola-declaration",
     "titre": "Déclarer sa pergola à son assurance : obligations et démarches 2024",
     "categorie": "Réglementation",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/store-pergola-zip-avantages.webp",
     "pilier_id": "stores",
     "secondaire_slug": "store-pergola-zip"
-  },
-  {
-    "slug": "pergola-toute-saison-amenager",
-    "titre": "Pergola 4 saisons aménagement : 7 astuces pour un espace toute l'année",
-    "categorie": "Aménagement",
-    "description": "Découvrez comment transformer votre pergola en espace 4 saisons. Aménagement, produits, lames bioclimatiques : le guide complet pour profiter toute l'année.",
-    "date": "2026-09-29",
-    "thumb": "/images/blog/pergola-toute-saison-amenager.webp",
-    "pilier_id": "bioclimatique",
-    "secondaire_slug": "lames-orientables-pergola"
   }
 ]
