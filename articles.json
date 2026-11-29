@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-4x4-jardin-spacieux",
+    "titre": "Pergola 4x4 jardin : construire ou acheter pré-assemblée ?",
+    "categorie": "Dimensions",
+    "description": "Pergola 4x4 jardin : comparez construction DIY vs achat clés en main. Guide complet pour choisir la meilleure solution selon votre budget et vos envies d'aménagement extérieur.",
+    "date": "2026-11-29",
+    "thumb": "/images/blog/pergola-4x4-jardin-spacieux.webp",
+    "pilier_id": "dimensions",
+    "secondaire_slug": "pergola-4x4"
+  },
+  {
     "slug": "quelle-taille-pergola-choisir",
     "titre": "Quelle taille pergola choisir ? 7 règles pour votre terrasse",
     "categorie": "Dimensions",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/toiture-pergola-quel-materiau.webp",
     "pilier_id": "toiture",
     "secondaire_slug": "pergola-toit-verre"
-  },
-  {
-    "slug": "budget-pergola-france",
-    "titre": "Budget pergola France 2026 : combien vraiment prévoir ?",
-    "categorie": "Prix",
-    "description": "Quel budget prévoir pour une pergola en France en 2026 ? Découvrez les vrais tarifs, options et astuces pour installer votre pergola sans mauvaise surprise.",
-    "date": "2026-09-28",
-    "thumb": "/images/blog/budget-pergola-france.webp",
-    "pilier_id": "prix",
-    "secondaire_slug": "devis-pergola"
   }
 ]

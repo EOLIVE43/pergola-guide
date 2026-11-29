@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Sun, 29 Nov 2026 16:10:16 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 16:40:53 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola 4x4 jardin : construire ou acheter pré-assemblée ?</title>
+      <link>https://pergola-guide.fr/blog/pergola-4x4-jardin-spacieux.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-4x4-jardin-spacieux.html</guid>
+      <description>Pergola 4x4 jardin : comparez construction DIY vs achat clés en main. Guide complet pour choisir la meilleure solution selon votre budget et vos envies d'aménagement extérieur.</description>
+      <pubDate>Sun, 29 Nov 2026 08:00:00 +0100</pubDate>
+      <category>Dimensions</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Quelle taille pergola choisir ? 7 règles pour votre terrasse</title>
       <link>https://pergola-guide.fr/blog/quelle-taille-pergola-choisir.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez comment fixer une pergola adossée sur un mur en parpaing. Comparatif scellement chimique vs chevilles : prix, durabilité, installation et conseils d'experts.</description>
       <pubDate>Fri, 27 Nov 2026 08:00:00 +0100</pubDate>
       <category>Installation</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola solaire panneaux photovoltaïques : rentable ou pas ?</title>
-      <link>https://pergola-guide.fr/blog/pergola-solaire-panneaux.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-solaire-panneaux.html</guid>
-      <description>Découvrez si une pergola solaire avec panneaux photovoltaïques est rentable. Comparatif complet : coûts, économies, durée d'amortissement et verdict selon votre profil.</description>
-      <pubDate>Fri, 27 Nov 2026 08:00:00 +0100</pubDate>
-      <category>Bioclimatique</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
