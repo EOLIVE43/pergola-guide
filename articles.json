@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-eclairage-led",
+    "titre": "Éclairage LED pergola : le cas concret d'une terrasse lyonnaise transformée",
+    "categorie": "Jardin",
+    "description": "Découvrez comment Marc a optimisé son éclairage LED pergola sur 25 m² : budget réel, solutions testées et résultats mesurables. Retour d'expérience 2026.",
+    "date": "2026-11-29",
+    "thumb": "/images/blog/pergola-eclairage-led.webp",
+    "pilier_id": "terrasse",
+    "secondaire_slug": "pergola-eclairage"
+  },
+  {
     "slug": "pergola-bioclimatique-hiver",
     "titre": "Pergola bioclimatique en hiver : 8 astuces pour l'utiliser toute l'année",
     "categorie": "Bioclimatique",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-permis-construire-quand.webp",
     "pilier_id": "installation",
     "secondaire_slug": "permis-construire-pergola"
-  },
-  {
-    "slug": "pergola-piscine-amenagement",
-    "titre": "Pergola piscine aménagement : le projet réussi d'une famille en Provence",
-    "categorie": "Jardin",
-    "description": "Découvrez comment Sandrine et Marc ont transformé leur piscine avec une pergola bioclimatique. Retour d'expérience, budget concret et conseils d'aménagement pour votre projet.",
-    "date": "2026-09-28",
-    "thumb": "/images/blog/pergola-piscine-amenagement.webp",
-    "pilier_id": "terrasse",
-    "secondaire_slug": "pergola-piscine"
   }
 ]
