@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-mur-parpaing-fixer",
+    "titre": "Fixer pergola mur parpaing : 8 étapes essentielles pour un résultat durable",
+    "categorie": "Installation",
+    "description": "Découvrez comment fixer une pergola adossée sur un mur en parpaing avec nos 8 étapes essentielles. Installation pergola sécurisée et durable garantie.",
+    "date": "2026-11-29",
+    "thumb": "/images/blog/pergola-mur-parpaing-fixer.webp",
+    "pilier_id": "installation",
+    "secondaire_slug": "fixation-pergola-mur"
+  },
+  {
     "slug": "pergola-bois-exotique-avantages",
     "titre": "Pergola bois exotique : comparatif ipé, teck, cumaru 2024",
     "categorie": "Matériaux",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-pas-cher-bonne-qualite.webp",
     "pilier_id": "prix",
     "secondaire_slug": "pergola-pas-cher"
-  },
-  {
-    "slug": "store-pergola-zip-avantages",
-    "titre": "Store zip pergola : 5 avantages pour une protection sans compromis",
-    "categorie": "Stores",
-    "description": "Store zip pergola avantages : guide complet des systèmes de protection contre le vent. Installation, prix, entretien et comparaison avec autres solutions 2026.",
-    "date": "2026-09-29",
-    "thumb": "/images/blog/store-pergola-zip-avantages.webp",
-    "pilier_id": "stores",
-    "secondaire_slug": "store-pergola-zip"
   }
 ]

@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Sun, 29 Nov 2026 19:05:14 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 20:12:33 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Fixer pergola mur parpaing : 8 étapes essentielles pour un résultat durable</title>
+      <link>https://pergola-guide.fr/blog/pergola-mur-parpaing-fixer.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-mur-parpaing-fixer.html</guid>
+      <description>Découvrez comment fixer une pergola adossée sur un mur en parpaing avec nos 8 étapes essentielles. Installation pergola sécurisée et durable garantie.</description>
+      <pubDate>Sun, 29 Nov 2026 08:00:00 +0100</pubDate>
+      <category>Installation</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola bois exotique : comparatif ipé, teck, cumaru 2024</title>
       <link>https://pergola-guide.fr/blog/pergola-bois-exotique-avantages.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez les règles pour installer une pergola en copropriété, les autorisations nécessaires et les pièges à éviter. Guide complet 2026.</description>
       <pubDate>Fri, 27 Nov 2026 08:00:00 +0100</pubDate>
       <category>Réglementation</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Plantes grimpantes pergola France : vigne ou clématite ?</title>
-      <link>https://pergola-guide.fr/blog/pergola-plantes-grimpantes-meilleures.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-plantes-grimpantes-meilleures.html</guid>
-      <description>Découvrez le comparatif complet des meilleures plantes grimpantes pour pergola en France. Vigne vs clématite : avantages, entretien et prix. Quel choix pour votre jardin ?</description>
-      <pubDate>Fri, 27 Nov 2026 08:00:00 +0100</pubDate>
-      <category>Jardin</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
