@@ -1,5 +1,15 @@
 [
   {
+    "slug": "bache-pergola-comment-choisir",
+    "titre": "Comment choisir sa bâche pergola : imperméabilité et résistance",
+    "categorie": "Toiture",
+    "description": "Découvrez comment bien choisir votre bâche pergola selon l'imperméabilité, la résistance aux UV et aux intempéries. Guide complet avec critères essentiels pour une pergola durable.",
+    "date": "2026-11-29",
+    "thumb": "/images/blog/bache-pergola-comment-choisir.webp",
+    "pilier_id": "toiture",
+    "secondaire_slug": "pergola-bache-toile"
+  },
+  {
     "slug": "pergola-4x4-jardin-spacieux",
     "titre": "Pergola 4x4 jardin : construire ou acheter pré-assemblée ?",
     "categorie": "Dimensions",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/nettoyage-pergola-karcher.webp",
     "pilier_id": "bois",
     "secondaire_slug": "entretien-pergola-bois"
-  },
-  {
-    "slug": "toiture-pergola-quel-materiau",
-    "titre": "Toiture pergola : quel matériau choisir en 2026 ?",
-    "categorie": "Toiture",
-    "description": "Découvrez les meilleurs matériaux pour la toiture de votre pergola : polycarbonate, bois, alu, toile. Comparatif complet, prix et conseils pratiques pour bien choisir.",
-    "date": "2026-09-28",
-    "thumb": "/images/blog/toiture-pergola-quel-materiau.webp",
-    "pilier_id": "toiture",
-    "secondaire_slug": "pergola-toit-verre"
   }
 ]
