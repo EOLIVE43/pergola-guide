@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-4x3-terrasse-standard",
+    "titre": "Pergola 4x3 terrasse : dimensions et installation expliquées",
+    "categorie": "Dimensions",
+    "description": "Pergola 4x3 terrasse : guide complet sur les dimensions, réglementation, prix et démarches administratives. Réponses aux 8 questions essentielles des propriétaires français.",
+    "date": "2026-11-30",
+    "thumb": "/images/blog/pergola-4x3-terrasse-standard.webp",
+    "pilier_id": "dimensions",
+    "secondaire_slug": "pergola-4x3"
+  },
+  {
     "slug": "rideau-pergola-exterieur-choisir",
     "titre": "8 conseils pour choisir les meilleurs rideaux extérieurs pergola",
     "categorie": "Stores",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-neige-poids-resistance.webp",
     "pilier_id": "aluminium",
     "secondaire_slug": "pergola-aluminium-adossee"
-  },
-  {
-    "slug": "pergola-plantes-grimpantes-meilleures",
-    "titre": "Plantes grimpantes pergola France : lierre ou clématite, que choisir ?",
-    "categorie": "Jardin",
-    "description": "Découvrez les meilleures plantes grimpantes pour pergola en France. Comparatif lierre vs clématite : prix, entretien, résistance au climat. Guide pour bien choisir.",
-    "date": "2026-09-29",
-    "thumb": "/images/blog/pergola-plantes-grimpantes-meilleures.webp",
-    "pilier_id": "terrasse",
-    "secondaire_slug": "pergola-jardin-plantes-grimpantes"
   }
 ]
