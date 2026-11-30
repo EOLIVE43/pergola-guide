@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 21:47:02 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:00:01 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Installer sa pergola en un week-end : le guide complet étape par étape</title>
+      <link>https://pergola-guide.fr/blog/installer-pergola-weekend.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/installer-pergola-weekend.html</guid>
+      <description>Installer pergola week-end : découvrez notre guide complet avec les étapes, outils nécessaires et conseils pour réussir votre pose en 48h. Installation pergola facile.</description>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate>
+      <category>Installation</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Fixer pergola dalle béton : guide complet en 7 questions</title>
       <link>https://pergola-guide.fr/blog/pergola-dalle-beton-fixer.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez les règles de pergola copropriété, autorisations obligatoires, syndic et droits de copropriétaires. Guide complet réglementation et démarches 2024.</description>
       <pubDate>Sat, 28 Nov 2026 08:00:00 +0100</pubDate>
       <category>Réglementation</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Installer une pergola bioclimatique soi-même : c'est possible ?</title>
-      <link>https://pergola-guide.fr/blog/pergola-bioclimatique-installation-soi-meme.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-bioclimatique-installation-soi-meme.html</guid>
-      <description>Peut-on installer une pergola bioclimatique soi-même ? Guide complet : faisabilité, compétences requises, étapes, permis et risques. Découvrez la vérité.</description>
-      <pubDate>Sat, 28 Nov 2026 08:00:00 +0100</pubDate>
-      <category>Bioclimatique</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
