@@ -1,5 +1,15 @@
 [
   {
+    "slug": "rideau-pergola-exterieur-choisir",
+    "titre": "8 conseils pour choisir les meilleurs rideaux extérieurs pergola",
+    "categorie": "Stores",
+    "description": "Découvrez nos 8 conseils essentiels pour bien choisir vos rideaux extérieurs pergola. Guide complet : matériaux, dimensions, installation et entretien.",
+    "date": "2026-11-30",
+    "thumb": "/images/blog/rideau-pergola-exterieur-choisir.webp",
+    "pilier_id": "stores",
+    "secondaire_slug": "rideau-pergola-exterieur"
+  },
+  {
     "slug": "rose-grimpante-pergola",
     "titre": "Rose grimpante pergola : 7 variétés à planter pour un jardin fleuri",
     "categorie": "Jardin",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-plantes-grimpantes-meilleures.webp",
     "pilier_id": "terrasse",
     "secondaire_slug": "pergola-jardin-plantes-grimpantes"
-  },
-  {
-    "slug": "pergola-adossee-mur-mitoyen",
-    "titre": "Pergola adossée mur mitoyen : 8 vérifications essentielles",
-    "categorie": "Réglementation",
-    "description": "Pergola adossée mur mitoyen : droits, autorisations et vérifications légales indispensables avant installation. Guide complet des règles à connaître.",
-    "date": "2026-09-29",
-    "thumb": "/images/blog/pergola-adossee-mur-mitoyen.webp",
-    "pilier_id": "installation",
-    "secondaire_slug": "fixation-pergola-mur"
   }
 ]
