@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-dalle-beton-fixer",
+    "titre": "Fixer pergola dalle béton : guide complet en 7 questions",
+    "categorie": "Installation",
+    "description": "Découvrez comment fixer une pergola sur une dalle béton en 7 questions essentielles. Techniques, réglementation, prix et conseils d'experts pour une installation durable et sécurisée.",
+    "date": "2026-11-30",
+    "thumb": "/images/blog/pergola-dalle-beton-fixer.webp",
+    "pilier_id": "installation",
+    "secondaire_slug": "pergola-dalle-beton"
+  },
+  {
     "slug": "pergola-4x3-terrasse-standard",
     "titre": "Pergola 4x3 terrasse : dimensions et installation expliquées",
     "categorie": "Dimensions",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-bois-exotique-avantages.webp",
     "pilier_id": "bois",
     "secondaire_slug": "pergola-bois-exotique"
-  },
-  {
-    "slug": "pergola-neige-poids-resistance",
-    "titre": "Pergola neige résistance : quelle structure supporte le poids ?",
-    "categorie": "Conseils",
-    "description": "Pergola neige résistance : découvrez quelles structures supportent le poids en hiver. Guide complet des matériaux, normes de charge et solutions pour votre région.",
-    "date": "2026-09-30",
-    "thumb": "/images/blog/pergola-neige-poids-resistance.webp",
-    "pilier_id": "aluminium",
-    "secondaire_slug": "pergola-aluminium-adossee"
   }
 ]
