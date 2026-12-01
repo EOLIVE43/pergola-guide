@@ -1,6 +1,16 @@
 [
   {
     "slug": "installer-pergola-weekend",
+    "titre": "Installer pergola week-end : guide complet en 48h",
+    "categorie": "Installation",
+    "description": "Découvrez comment installer une pergola en un week-end. Guide complet avec étapes, outils et conseils pour réussir votre installation pergola soi-même.",
+    "date": "2026-12-01",
+    "thumb": "/images/blog/installer-pergola-weekend.webp",
+    "pilier_id": "installation",
+    "secondaire_slug": "installer-pergola-soi-meme"
+  },
+  {
+    "slug": "installer-pergola-weekend",
     "titre": "Installer sa pergola en un week-end : le guide complet étape par étape",
     "categorie": "Installation",
     "description": "Installer pergola week-end : découvrez notre guide complet avec les étapes, outils nécessaires et conseils pour réussir votre pose en 48h. Installation pergola facile.",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-aluminium-bois-comparatif.webp",
     "pilier_id": "aluminium",
     "secondaire_slug": "pergola-aluminium-adossee"
-  },
-  {
-    "slug": "pergola-bois-resistante-intemperies",
-    "titre": "Pergola bois résistante intempéries : comment bien la protéger ?",
-    "categorie": "Matériaux",
-    "description": "Découvrez comment rendre votre pergola bois résistante aux intempéries. Traitements, matériaux, entretien : nos réponses aux questions essentielles pour une pergola durable.",
-    "date": "2026-09-30",
-    "thumb": "/images/blog/pergola-bois-resistante-intemperies.webp",
-    "pilier_id": "bois",
-    "secondaire_slug": "pergola-bois-traite"
   }
 ]

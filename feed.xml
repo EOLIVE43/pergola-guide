@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:00:01 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 22:25:02 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Installer pergola week-end : guide complet en 48h</title>
+      <link>https://pergola-guide.fr/blog/installer-pergola-weekend.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/installer-pergola-weekend.html</guid>
+      <description>Découvrez comment installer une pergola en un week-end. Guide complet avec étapes, outils et conseils pour réussir votre installation pergola soi-même.</description>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Installation</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Installer sa pergola en un week-end : le guide complet étape par étape</title>
       <link>https://pergola-guide.fr/blog/installer-pergola-weekend.html</link>
@@ -174,15 +183,6 @@
       <link>https://pergola-guide.fr/blog/pergola-copropriete-regles.html</link>
       <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-copropriete-regles.html</guid>
       <description>Découvrez les règles de pergola en copropriété : autorisations, syndic, règlement, installations autorisées. Guide complet des démarches légales.</description>
-      <pubDate>Sat, 28 Nov 2026 08:00:00 +0100</pubDate>
-      <category>Réglementation</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola en copropriété : 7 règles essentielles avant d'installer</title>
-      <link>https://pergola-guide.fr/blog/pergola-copropriete-regles.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-copropriete-regles.html</guid>
-      <description>Découvrez les règles de pergola copropriété, autorisations obligatoires, syndic et droits de copropriétaires. Guide complet réglementation et démarches 2024.</description>
       <pubDate>Sat, 28 Nov 2026 08:00:00 +0100</pubDate>
       <category>Réglementation</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
