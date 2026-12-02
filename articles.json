@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-rustique-campagne",
+    "titre": "8 matériaux pour une pergola rustique campagne authentique",
+    "categorie": "Style",
+    "description": "Découvrez 8 matériaux essentiels pour créer une pergola rustique campagne. Bois, pierre, et inspirations pour un jardin de charme intemporel.",
+    "date": "2026-12-02",
+    "thumb": "/images/blog/pergola-rustique-campagne.webp",
+    "pilier_id": "bois",
+    "secondaire_slug": "pergola-bois-douglas"
+  },
+  {
     "slug": "installer-pergola-weekend",
     "titre": "Installer pergola week-end : guide complet en 48h",
     "categorie": "Installation",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-couverte-avantages.webp",
     "pilier_id": "toiture",
     "secondaire_slug": "toile-pergola"
-  },
-  {
-    "slug": "pergola-aluminium-bois-comparatif",
-    "titre": "Pergola aluminium vs bois : quel matériau choisir en 2026 ?",
-    "categorie": "Aluminium",
-    "description": "Pergola aluminium vs bois : découvrez le comparatif complet 2026. Durabilité, prix, entretien, esthétique. Réponses à vos vraies questions.",
-    "date": "2026-09-30",
-    "thumb": "/images/blog/pergola-aluminium-bois-comparatif.webp",
-    "pilier_id": "aluminium",
-    "secondaire_slug": "pergola-aluminium-adossee"
   }
 ]

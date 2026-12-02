@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 22:25:02 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:35:55 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>8 matériaux pour une pergola rustique campagne authentique</title>
+      <link>https://pergola-guide.fr/blog/pergola-rustique-campagne.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-rustique-campagne.html</guid>
+      <description>Découvrez 8 matériaux essentiels pour créer une pergola rustique campagne. Bois, pierre, et inspirations pour un jardin de charme intemporel.</description>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Style</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Installer pergola week-end : guide complet en 48h</title>
       <link>https://pergola-guide.fr/blog/installer-pergola-weekend.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez le budget réel d'installation d'une pergola bioclimatique 24 m² à Toulouse : main-d'œuvre, pose, matériaux. Cas concret avec chiffres 2026.</description>
       <pubDate>Sat, 28 Nov 2026 08:00:00 +0100</pubDate>
       <category>Prix</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola en copropriété : quelles règles et autorisations ?</title>
-      <link>https://pergola-guide.fr/blog/pergola-copropriete-regles.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-copropriete-regles.html</guid>
-      <description>Découvrez les règles de pergola en copropriété : autorisations, syndic, règlement, installations autorisées. Guide complet des démarches légales.</description>
-      <pubDate>Sat, 28 Nov 2026 08:00:00 +0100</pubDate>
-      <category>Réglementation</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
