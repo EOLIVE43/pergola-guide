@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 13:12:21 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:49:18 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola Japonaise Zen : Créer l'Oasis de Sérénité de Votre Jardin</title>
+      <link>https://pergola-guide.fr/blog/pergola-japonaise-zen.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-japonaise-zen.html</guid>
+      <description>Découvrez comment créer une pergola japonaise zen dans votre jardin. Guide complet avec matériaux, design, budget et étapes pour transformer votre espace extérieur en havre de paix.</description>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Style</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola bois autoclave : 8 avantages essentiels pour 15+ ans de durabilité</title>
       <link>https://pergola-guide.fr/blog/pergola-bois-autoclave.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez les 8 conseils pour bien entretenir votre pergola aluminium. Nettoyage, protection et maintenance : le guide complet de l'entretien pergola aluminium.</description>
       <pubDate>Sun, 29 Nov 2026 08:00:00 +0100</pubDate>
       <category>Aluminium</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Éclairage LED pergola : le cas concret d'une terrasse lyonnaise transformée</title>
-      <link>https://pergola-guide.fr/blog/pergola-eclairage-led.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-eclairage-led.html</guid>
-      <description>Découvrez comment Marc a optimisé son éclairage LED pergola sur 25 m² : budget réel, solutions testées et résultats mesurables. Retour d'expérience 2026.</description>
-      <pubDate>Sun, 29 Nov 2026 08:00:00 +0100</pubDate>
-      <category>Jardin</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>

@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-japonaise-zen",
+    "titre": "Pergola Japonaise Zen : Créer l'Oasis de Sérénité de Votre Jardin",
+    "categorie": "Style",
+    "description": "Découvrez comment créer une pergola japonaise zen dans votre jardin. Guide complet avec matériaux, design, budget et étapes pour transformer votre espace extérieur en havre de paix.",
+    "date": "2026-12-03",
+    "thumb": "/images/blog/pergola-japonaise-zen.webp",
+    "pilier_id": "bois",
+    "secondaire_slug": "pergola-bois-exotique"
+  },
+  {
     "slug": "pergola-bois-autoclave",
     "titre": "Pergola bois autoclave : 8 avantages essentiels pour 15+ ans de durabilité",
     "categorie": "Matériaux",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-bioclimatique-hiver.webp",
     "pilier_id": "bioclimatique",
     "secondaire_slug": "pergola-bioclimatique-4x3"
-  },
-  {
-    "slug": "pergola-rustique-campagne",
-    "titre": "Pergola rustique campagne : le projet de Marie en Dordogne, budget et matériaux",
-    "categorie": "Style",
-    "description": "Découvrez comment Marie a transformé sa terrasse avec une pergola rustique campagne en bois. Budget réel, matériaux choisis, étapes de réalisation et résultats concrets en 2026.",
-    "date": "2026-09-30",
-    "thumb": "/images/blog/pergola-rustique-campagne.webp",
-    "pilier_id": "bois",
-    "secondaire_slug": "pergola-bois-douglas"
   }
 ]
