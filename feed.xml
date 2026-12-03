@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Wed, 02 Dec 2026 08:35:55 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:42:37 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Éclairage LED pergola : le guide complet des meilleures solutions 2026</title>
+      <link>https://pergola-guide.fr/blog/pergola-eclairage-led.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-eclairage-led.html</guid>
+      <description>Découvrez les meilleures solutions d'éclairage LED pergola 2026. Types, installation, prix, conseils d'experts pour transformer votre espace extérieur.</description>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Jardin</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>8 matériaux pour une pergola rustique campagne authentique</title>
       <link>https://pergola-guide.fr/blog/pergola-rustique-campagne.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez comment installer un brise-vue pergola pour transformer votre jardin. Solutions d'intimité, matériaux, prix et conseils d'experts pour 2026.</description>
       <pubDate>Sat, 28 Nov 2026 08:00:00 +0100</pubDate>
       <category>Stores</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Prix installation pergola : le vrai coût pour 24 m² à Toulouse</title>
-      <link>https://pergola-guide.fr/blog/prix-installation-pergola.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/prix-installation-pergola.html</guid>
-      <description>Découvrez le budget réel d'installation d'une pergola bioclimatique 24 m² à Toulouse : main-d'œuvre, pose, matériaux. Cas concret avec chiffres 2026.</description>
-      <pubDate>Sat, 28 Nov 2026 08:00:00 +0100</pubDate>
-      <category>Prix</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
