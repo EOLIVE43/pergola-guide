@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Fri, 04 Dec 2026 17:32:53 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 18:31:09 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Fixer pergola mur parpaing : chevilles chimiques ou mécaniques ?</title>
+      <link>https://pergola-guide.fr/blog/pergola-mur-parpaing-fixer.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-mur-parpaing-fixer.html</guid>
+      <description>Découvrez comment fixer une pergola adossée sur un mur en parpaing. Comparatif chevilles chimiques vs mécaniques pour une installation pergola réussie.</description>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Installation</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Quel budget prévoir pour une pergola en France en 2026 ?</title>
       <link>https://pergola-guide.fr/blog/budget-pergola-france.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez le comparatif complet des pergolas bois exotique : ipé vs teck vs cumaru. Durabilité, prix, entretien et conseils d'experts pour choisir.</description>
       <pubDate>Sun, 29 Nov 2026 08:00:00 +0100</pubDate>
       <category>Matériaux</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Déclarer sa pergola à son assurance : obligations et démarches 2024</title>
-      <link>https://pergola-guide.fr/blog/assurance-pergola-declaration.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/assurance-pergola-declaration.html</guid>
-      <description>Faut-il déclarer sa pergola à son assurance ? Découvrez les obligations légales, les risques de non-déclaration et comment bien protéger votre structure. Guide complet assurance pergola déclaration.</description>
-      <pubDate>Sun, 29 Nov 2026 08:00:00 +0100</pubDate>
-      <category>Réglementation</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
