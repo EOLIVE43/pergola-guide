@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 14:49:18 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:13:56 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola 4 saisons aménagement : transformez votre terrasse cet hiver</title>
+      <link>https://pergola-guide.fr/blog/pergola-toute-saison-amenager.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-toute-saison-amenager.html</guid>
+      <description>Découvrez comment aménager votre pergola 4 saisons en hiver 2026. Astuces, produits et budget pour profiter de votre terrasse toute l'année, même en décembre.</description>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Aménagement</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola Japonaise Zen : Créer l'Oasis de Sérénité de Votre Jardin</title>
       <link>https://pergola-guide.fr/blog/pergola-japonaise-zen.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez comment choisir la bonne taille de pergola pour votre terrasse. 7 règles essentielles pour un projet réussi sans erreur coûteuse.</description>
       <pubDate>Sun, 29 Nov 2026 08:00:00 +0100</pubDate>
       <category>Dimensions</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>8 gestes essentiels pour entretenir sa pergola aluminium</title>
-      <link>https://pergola-guide.fr/blog/pergola-aluminium-entretien.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-aluminium-entretien.html</guid>
-      <description>Découvrez les 8 conseils pour bien entretenir votre pergola aluminium. Nettoyage, protection et maintenance : le guide complet de l'entretien pergola aluminium.</description>
-      <pubDate>Sun, 29 Nov 2026 08:00:00 +0100</pubDate>
-      <category>Aluminium</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>

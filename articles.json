@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-toute-saison-amenager",
+    "titre": "Pergola 4 saisons aménagement : transformez votre terrasse cet hiver",
+    "categorie": "Aménagement",
+    "description": "Découvrez comment aménager votre pergola 4 saisons en hiver 2026. Astuces, produits et budget pour profiter de votre terrasse toute l'année, même en décembre.",
+    "date": "2026-12-04",
+    "thumb": "/images/blog/pergola-toute-saison-amenager.webp",
+    "pilier_id": "bioclimatique",
+    "secondaire_slug": "lames-orientables-pergola"
+  },
+  {
     "slug": "pergola-japonaise-zen",
     "titre": "Pergola Japonaise Zen : Créer l'Oasis de Sérénité de Votre Jardin",
     "categorie": "Style",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/entretien-pergola-printemps.webp",
     "pilier_id": "bois",
     "secondaire_slug": "entretien-pergola-bois"
-  },
-  {
-    "slug": "pergola-bioclimatique-hiver",
-    "titre": "Pergola bioclimatique en hiver : comment l'utiliser toute l'année ?",
-    "categorie": "Bioclimatique",
-    "description": "Découvrez comment utiliser votre pergola bioclimatique en hiver et profiter de votre terrasse 12 mois sur 12. Conseils, accessoires et solutions pratiques pour une véritable pièce de vie extérieure.",
-    "date": "2026-09-30",
-    "thumb": "/images/blog/pergola-bioclimatique-hiver.webp",
-    "pilier_id": "bioclimatique",
-    "secondaire_slug": "pergola-bioclimatique-4x3"
   }
 ]
