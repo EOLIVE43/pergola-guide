@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-bioclimatique-entretien",
+    "titre": "Entretien pergola bioclimatique : le guide annuel complet pour 10 ans de…",
+    "categorie": "Bioclimatique",
+    "description": "Découvrez comment entretenir votre pergola bioclimatique toute l'année. Guide complet avec calendrier mensuel, conseils experts et économies garanties.",
+    "date": "2026-12-04",
+    "thumb": "/images/blog/pergola-bioclimatique-entretien.webp",
+    "pilier_id": "bioclimatique",
+    "secondaire_slug": "pergola-bioclimatique-aluminium"
+  },
+  {
     "slug": "pergola-toute-saison-amenager",
     "titre": "Pergola 4 saisons aménagement : transformez votre terrasse cet hiver",
     "categorie": "Aménagement",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-moderne-contemporaine.webp",
     "pilier_id": "aluminium",
     "secondaire_slug": "pergola-aluminium-haut-de-gamme"
-  },
-  {
-    "slug": "entretien-pergola-printemps",
-    "titre": "Entretien pergola printemps : nettoyage complet ou traitement léger ?",
-    "categorie": "Entretien",
-    "description": "Découvrez la checklist complète de l'entretien pergola printemps. Nettoyage intensif vs traitement léger : quelle stratégie selon votre pergola bois ? Guide 2025.",
-    "date": "2026-10-01",
-    "thumb": "/images/blog/entretien-pergola-printemps.webp",
-    "pilier_id": "bois",
-    "secondaire_slug": "entretien-pergola-bois"
   }
 ]
