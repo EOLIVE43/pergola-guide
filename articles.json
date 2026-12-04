@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-bois-autoclave",
+    "titre": "Pergola bois autoclave : comment 15m² ont transformé la terrasse d'une…",
+    "categorie": "Matériaux",
+    "description": "Découvrez l'histoire authentique d'une pergola bois autoclave en Gironde : budget réel, durabilité, avantages. Retour d'expérience chiffré d'un propriétaire français après 3 ans.",
+    "date": "2026-12-04",
+    "thumb": "/images/blog/pergola-bois-autoclave.webp",
+    "pilier_id": "bois",
+    "secondaire_slug": "pergola-bois-traite"
+  },
+  {
     "slug": "pergola-bioclimatique-entretien",
     "titre": "Entretien pergola bioclimatique : le guide annuel complet pour 10 ans de…",
     "categorie": "Bioclimatique",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-4x4-jardin-spacieux.webp",
     "pilier_id": "dimensions",
     "secondaire_slug": "pergola-4x4"
-  },
-  {
-    "slug": "pergola-moderne-contemporaine",
-    "titre": "Pergola moderne ou contemporaine : le vrai match 2026",
-    "categorie": "Style",
-    "description": "Pergola moderne contemporaine 2026 : découvrez les différences, caractéristiques et tendances. Comparatif complet pour bien choisir votre structure.",
-    "date": "2026-10-01",
-    "thumb": "/images/blog/pergola-moderne-contemporaine.webp",
-    "pilier_id": "aluminium",
-    "secondaire_slug": "pergola-aluminium-haut-de-gamme"
   }
 ]
