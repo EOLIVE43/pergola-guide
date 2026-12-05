@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Sat, 05 Dec 2026 18:30:47 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 19:11:10 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Rose grimpante pergola : le choix des variétés qui ont transformé le jardin…</title>
+      <link>https://pergola-guide.fr/blog/rose-grimpante-pergola.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/rose-grimpante-pergola.html</guid>
+      <description>Découvrez le cas concret de Nathalie en Provence : comment choisir ses roses grimpantes pour pergola, budget réel, variétés testées et résultats après 18 mois d'exploitation.</description>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Jardin</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola bioclimatique vs classique : 8 différences décisives</title>
       <link>https://pergola-guide.fr/blog/pergola-bioclimatique-vs-classique.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez 8 matériaux essentiels pour créer une pergola rustique campagne. Bois, pierre, et inspirations pour un jardin de charme intemporel.</description>
       <pubDate>Wed, 02 Dec 2026 08:00:00 +0100</pubDate>
       <category>Style</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Installer pergola week-end : guide complet en 48h</title>
-      <link>https://pergola-guide.fr/blog/installer-pergola-weekend.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/installer-pergola-weekend.html</guid>
-      <description>Découvrez comment installer une pergola en un week-end. Guide complet avec étapes, outils et conseils pour réussir votre installation pergola soi-même.</description>
-      <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Installation</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
