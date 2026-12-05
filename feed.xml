@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Sat, 05 Dec 2026 16:17:37 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 16:46:13 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola japonaise zen jardin : style traditionnel ou moderne ?</title>
+      <link>https://pergola-guide.fr/blog/pergola-japonaise-zen.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-japonaise-zen.html</guid>
+      <description>Découvrez comment créer une pergola japonaise zen dans votre jardin. Comparatif entre styles traditionnels et modernes pour transformer votre espace extérieur en oasis de sérénité.</description>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Style</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola et permis construire 2026 : 8 questions essentielles</title>
       <link>https://pergola-guide.fr/blog/pergola-permis-construire-quand.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez comment fixer une pergola sur une dalle béton en 7 questions essentielles. Techniques, réglementation, prix et conseils d'experts pour une installation durable et sécurisée.</description>
       <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate>
       <category>Installation</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola 4x3 terrasse : dimensions et installation expliquées</title>
-      <link>https://pergola-guide.fr/blog/pergola-4x3-terrasse-standard.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-4x3-terrasse-standard.html</guid>
-      <description>Pergola 4x3 terrasse : guide complet sur les dimensions, réglementation, prix et démarches administratives. Réponses aux 8 questions essentielles des propriétaires français.</description>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate>
-      <category>Dimensions</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
