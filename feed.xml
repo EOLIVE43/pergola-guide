@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Sat, 05 Dec 2026 15:05:39 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 16:17:37 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola et permis construire 2026 : 8 questions essentielles</title>
+      <link>https://pergola-guide.fr/blog/pergola-permis-construire-quand.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-permis-construire-quand.html</guid>
+      <description>Pergola permis construire 2026 : faut-il un permis ? Quelles règles ? Coûts, démarches et délais expliqués en réponses directes et fiables.</description>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Installation</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola bois résistante intempéries : comment Marc a protégé sa terrasse en…</title>
       <link>https://pergola-guide.fr/blog/pergola-bois-resistante-intemperies.html</link>
@@ -176,15 +185,6 @@
       <description>Pergola 4x3 terrasse : guide complet sur les dimensions, réglementation, prix et démarches administratives. Réponses aux 8 questions essentielles des propriétaires français.</description>
       <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate>
       <category>Dimensions</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>8 conseils pour choisir les meilleurs rideaux extérieurs pergola</title>
-      <link>https://pergola-guide.fr/blog/rideau-pergola-exterieur-choisir.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/rideau-pergola-exterieur-choisir.html</guid>
-      <description>Découvrez nos 8 conseils essentiels pour bien choisir vos rideaux extérieurs pergola. Guide complet : matériaux, dimensions, installation et entretien.</description>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate>
-      <category>Stores</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
