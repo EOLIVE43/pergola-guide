@@ -1,5 +1,15 @@
 [
   {
+    "slug": "toiture-pergola-quel-materiau",
+    "titre": "Toiture pergola : polycarbonate ou toile ? Le comparatif complet",
+    "categorie": "Toiture",
+    "description": "Découvrez les meilleurs matériaux pour la toiture de votre pergola : polycarbonate vs toile. Avantages, prix, entretien et notre verdict selon votre besoin.",
+    "date": "2026-12-05",
+    "thumb": "/images/blog/toiture-pergola-quel-materiau.webp",
+    "pilier_id": "toiture",
+    "secondaire_slug": "pergola-toit-verre"
+  },
+  {
     "slug": "pergola-bioclimatique-vs-classique",
     "titre": "Pergola bioclimatique vs classique : quel modèle choisir en 2026 ?",
     "categorie": "Bioclimatique",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/devis-pergola-artisan.webp",
     "pilier_id": "prix",
     "secondaire_slug": "devis-pergola"
-  },
-  {
-    "slug": "pergola-acier-corten",
-    "titre": "Pergola acier corten : esthétique rouillée et durabilité garantie",
-    "categorie": "Matériaux",
-    "description": "Pergola acier corten : découvrez l'esthétique de la rouille patinée, sa durabilité exceptionnelle et ses avantages pour votre terrasse. Comparaison et conseils complets.",
-    "date": "2026-10-01",
-    "thumb": "/images/blog/pergola-acier-corten.webp",
-    "pilier_id": "bois",
-    "secondaire_slug": "pergola-bois-exotique"
   }
 ]

@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Fri, 04 Dec 2026 20:33:18 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 13:09:50 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Toiture pergola : polycarbonate ou toile ? Le comparatif complet</title>
+      <link>https://pergola-guide.fr/blog/toiture-pergola-quel-materiau.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/toiture-pergola-quel-materiau.html</guid>
+      <description>Découvrez les meilleurs matériaux pour la toiture de votre pergola : polycarbonate vs toile. Avantages, prix, entretien et notre verdict selon votre besoin.</description>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Toiture</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola bioclimatique vs classique : quel modèle choisir en 2026 ?</title>
       <link>https://pergola-guide.fr/blog/pergola-bioclimatique-vs-classique.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez comment un propriétaire en Provence a sélectionné les finitions de sa pergola aluminium. Conseils, budget réel 2026 et résultats concrets d'un projet d'extension de terrasse réussi.</description>
       <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate>
       <category>Aluminium</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Prix installation pergola : combien coûte la pose en 2024 ?</title>
-      <link>https://pergola-guide.fr/blog/prix-installation-pergola.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/prix-installation-pergola.html</guid>
-      <description>Quel est le prix installation pergola ? Découvrez les tarifs de main-d'œuvre, devis détaillés et conseils pour installer une pergola pas cher en France.</description>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate>
-      <category>Prix</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
