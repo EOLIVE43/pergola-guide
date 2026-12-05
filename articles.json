@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-fer-forge-avantages",
+    "titre": "Pergola fer forgé : 8 questions sur les avantages, l'entretien et la durabilité",
+    "categorie": "Matériaux",
+    "description": "Découvrez les véritables avantages d'une pergola fer forgé : style intemporel, durabilité exceptionnelle et guide complet d'entretien. Réponses claires à vos questions.",
+    "date": "2026-12-05",
+    "thumb": "/images/blog/pergola-fer-forge-avantages.webp",
+    "pilier_id": "bois",
+    "secondaire_slug": "pergola-bois-sur-mesure"
+  },
+  {
     "slug": "pergola-japonaise-zen",
     "titre": "Pergola japonaise zen jardin : style traditionnel ou moderne ?",
     "categorie": "Style",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-couverte-avantages.webp",
     "pilier_id": "toiture",
     "secondaire_slug": "toile-pergola"
-  },
-  {
-    "slug": "pergola-aluminium-couleurs-disponibles",
-    "titre": "Pergola Aluminium Couleur : Guide Complet des Finitions en 2025",
-    "categorie": "Aluminium",
-    "description": "Pergola aluminium couleur : découvrez les finitions, teintes tendance et critères de choix pour transformer votre terrasse. Guide complet et conseils d'experts.",
-    "date": "2026-10-02",
-    "thumb": "/images/blog/pergola-aluminium-couleurs-disponibles.webp",
-    "pilier_id": "aluminium",
-    "secondaire_slug": "pergola-aluminium-haut-de-gamme"
   }
 ]
