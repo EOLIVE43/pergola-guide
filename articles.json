@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-bioclimatique-vs-classique",
+    "titre": "Pergola bioclimatique vs classique : 8 différences décisives",
+    "categorie": "Bioclimatique",
+    "description": "Pergola bioclimatique vs classique : découvrez les 8 différences clés pour choisir la structure idéale selon votre budget et vos besoins de confort.",
+    "date": "2026-12-05",
+    "thumb": "/images/blog/pergola-bioclimatique-vs-classique.webp",
+    "pilier_id": "bioclimatique",
+    "secondaire_slug": "pergola-bioclimatique-aluminium"
+  },
+  {
     "slug": "pergola-fer-forge-avantages",
     "titre": "Pergola fer forgé : 8 questions sur les avantages, l'entretien et la durabilité",
     "categorie": "Matériaux",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-bois-resistante-intemperies.webp",
     "pilier_id": "bois",
     "secondaire_slug": "pergola-bois-traite"
-  },
-  {
-    "slug": "pergola-couverte-avantages",
-    "titre": "Pergola couverte : 8 avantages qui changent tout",
-    "categorie": "Toiture",
-    "description": "Découvrez les 8 avantages majeurs de la pergola couverte face à la pergola ouverte. Protection, confort, durabilité : le guide complet pour bien choisir votre structure.",
-    "date": "2026-10-02",
-    "thumb": "/images/blog/pergola-couverte-avantages.webp",
-    "pilier_id": "toiture",
-    "secondaire_slug": "toile-pergola"
   }
 ]
