@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Sat, 05 Dec 2026 19:11:10 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:09:15 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola piscine aménagement : 7 idées pour transformer votre espace</title>
+      <link>https://pergola-guide.fr/blog/pergola-piscine-amenagement.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-piscine-amenagement.html</guid>
+      <description>Découvrez comment aménager une pergola au bord de votre piscine. Idées design, conseils pratiques et budget pour créer un espace détente optimal en 2026.</description>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Jardin</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Rose grimpante pergola : le choix des variétés qui ont transformé le jardin…</title>
       <link>https://pergola-guide.fr/blog/rose-grimpante-pergola.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez les meilleures solutions d'éclairage LED pergola 2026. Types, installation, prix, conseils d'experts pour transformer votre espace extérieur.</description>
       <pubDate>Thu, 03 Dec 2026 08:00:00 +0100</pubDate>
       <category>Jardin</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>8 matériaux pour une pergola rustique campagne authentique</title>
-      <link>https://pergola-guide.fr/blog/pergola-rustique-campagne.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-rustique-campagne.html</guid>
-      <description>Découvrez 8 matériaux essentiels pour créer une pergola rustique campagne. Bois, pierre, et inspirations pour un jardin de charme intemporel.</description>
-      <pubDate>Wed, 02 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Style</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
