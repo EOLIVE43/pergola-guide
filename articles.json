@@ -1,5 +1,15 @@
 [
   {
+    "slug": "installer-pergola-weekend",
+    "titre": "Installer sa pergola en un week-end : le guide étape par étape",
+    "categorie": "Installation",
+    "description": "Installer pergola en un week-end ? Découvrez notre guide complet : étapes de fixation, outils nécessaires, pose sur terrasse et bioclimatique. Réponses claires et chiffres.",
+    "date": "2026-12-06",
+    "thumb": "/images/blog/installer-pergola-weekend.webp",
+    "pilier_id": "installation",
+    "secondaire_slug": "installer-pergola-soi-meme"
+  },
+  {
     "slug": "pergola-piscine-amenagement",
     "titre": "Pergola piscine aménagement : 7 idées pour transformer votre espace",
     "categorie": "Jardin",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-aluminium-entretien.webp",
     "pilier_id": "aluminium",
     "secondaire_slug": "pergola-aluminium-sur-mesure"
-  },
-  {
-    "slug": "pergola-chauffage-infrarouge",
-    "titre": "Chauffage infrarouge pour pergola : confort et économies en 2026",
-    "categorie": "Jardin",
-    "description": "Chauffage infrarouge pergola : guide complet sur les coûts, économies d'énergie et installation. Réponses aux questions essentielles pour votre terrasse.",
-    "date": "2026-10-02",
-    "thumb": "/images/blog/pergola-chauffage-infrarouge.webp",
-    "pilier_id": "terrasse",
-    "secondaire_slug": "pergola-chauffage"
   }
 ]
