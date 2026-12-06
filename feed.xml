@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:05:05 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:18:36 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Entretien pergola printemps : checklist complète avant les beaux jours</title>
+      <link>https://pergola-guide.fr/blog/entretien-pergola-printemps.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/entretien-pergola-printemps.html</guid>
+      <description>Découvrez la checklist complète d'entretien pergola printemps. Guide pratique pour préparer votre pergola bois dès l'hiver 2026 et profiter du beau temps.</description>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Entretien</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola 4 saisons aménagement : 7 astuces pour profiter toute l'année</title>
       <link>https://pergola-guide.fr/blog/pergola-toute-saison-amenager.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez comment aménager votre pergola 4 saisons en hiver 2026. Astuces, produits et budget pour profiter de votre terrasse toute l'année, même en décembre.</description>
       <pubDate>Fri, 04 Dec 2026 08:00:00 +0100</pubDate>
       <category>Aménagement</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola Japonaise Zen : Créer l'Oasis de Sérénité de Votre Jardin</title>
-      <link>https://pergola-guide.fr/blog/pergola-japonaise-zen.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-japonaise-zen.html</guid>
-      <description>Découvrez comment créer une pergola japonaise zen dans votre jardin. Guide complet avec matériaux, design, budget et étapes pour transformer votre espace extérieur en havre de paix.</description>
-      <pubDate>Thu, 03 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Style</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>

@@ -1,5 +1,15 @@
 [
   {
+    "slug": "entretien-pergola-printemps",
+    "titre": "Entretien pergola printemps : checklist complète avant les beaux jours",
+    "categorie": "Entretien",
+    "description": "Découvrez la checklist complète d'entretien pergola printemps. Guide pratique pour préparer votre pergola bois dès l'hiver 2026 et profiter du beau temps.",
+    "date": "2026-12-06",
+    "thumb": "/images/blog/entretien-pergola-printemps.webp",
+    "pilier_id": "bois",
+    "secondaire_slug": "entretien-pergola-bois"
+  },
+  {
     "slug": "pergola-toute-saison-amenager",
     "titre": "Pergola 4 saisons aménagement : 7 astuces pour profiter toute l'année",
     "categorie": "Aménagement",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/installer-pergola-weekend.webp",
     "pilier_id": "installation",
     "secondaire_slug": "installer-pergola-soi-meme"
-  },
-  {
-    "slug": "pergola-couverte-avantages",
-    "titre": "Pergola couverte vs ouverte : les avantages à connaître",
-    "categorie": "Toiture",
-    "description": "Pergola couverte avantages : découvrez les différences clés entre pergola ouverte et couverte pour faire le bon choix selon vos besoins.",
-    "date": "2026-10-03",
-    "thumb": "/images/blog/pergola-couverte-avantages.webp",
-    "pilier_id": "toiture",
-    "secondaire_slug": "toile-pergola"
   }
 ]
