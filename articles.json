@@ -1,5 +1,15 @@
 [
   {
+    "slug": "glycine-pergola-entretien",
+    "titre": "Glycine pergola entretien : le cas concret d'une terrasse de Bordeaux",
+    "categorie": "Jardin",
+    "description": "Découvrez comment entretenir une glycine sur pergola. Cas pratique d'une propriétaire bordelaise : plantation, taille, budget réel et résultats après 2 ans.",
+    "date": "2026-12-06",
+    "thumb": "/images/blog/glycine-pergola-entretien.webp",
+    "pilier_id": "terrasse",
+    "secondaire_slug": "pergola-jardin-plantes-grimpantes"
+  },
+  {
     "slug": "entretien-pergola-printemps",
     "titre": "Entretien pergola printemps : checklist complète avant les beaux jours",
     "categorie": "Entretien",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-bioclimatique-marques.webp",
     "pilier_id": "bioclimatique",
     "secondaire_slug": "prix-pergola-bioclimatique"
-  },
-  {
-    "slug": "installer-pergola-weekend",
-    "titre": "Installer pergola en week-end : 7 questions pour réussir",
-    "categorie": "Installation",
-    "description": "Installer pergola week-end en toute sérénité ? Découvrez les 7 questions essentielles pour réussir votre installation pergola en 48h, de la fixation au choix du matériel.",
-    "date": "2026-10-03",
-    "thumb": "/images/blog/installer-pergola-weekend.webp",
-    "pilier_id": "installation",
-    "secondaire_slug": "installer-pergola-soi-meme"
   }
 ]
