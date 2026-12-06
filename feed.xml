@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Sun, 06 Dec 2026 16:47:05 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 17:33:27 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>8 avantages pergola polycarbonate : prix, pose et durabilité</title>
+      <link>https://pergola-guide.fr/blog/pergola-polycarbonate-avantages.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-polycarbonate-avantages.html</guid>
+      <description>Découvrez les 8 avantages majeurs de la pergola polycarbonate : protection UV, transparence, prix compétitif et installation facile. Guide complet 2026.</description>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Toiture</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Glycine pergola entretien : le cas concret d'une terrasse de Bordeaux</title>
       <link>https://pergola-guide.fr/blog/glycine-pergola-entretien.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez l'histoire authentique d'une pergola bois autoclave en Gironde : budget réel, durabilité, avantages. Retour d'expérience chiffré d'un propriétaire français après 3 ans.</description>
       <pubDate>Fri, 04 Dec 2026 08:00:00 +0100</pubDate>
       <category>Matériaux</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Entretien pergola bioclimatique : le guide annuel complet pour 10 ans de…</title>
-      <link>https://pergola-guide.fr/blog/pergola-bioclimatique-entretien.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-bioclimatique-entretien.html</guid>
-      <description>Découvrez comment entretenir votre pergola bioclimatique toute l'année. Guide complet avec calendrier mensuel, conseils experts et économies garanties.</description>
-      <pubDate>Fri, 04 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Bioclimatique</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
