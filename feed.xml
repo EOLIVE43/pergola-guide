@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Sun, 06 Dec 2026 18:22:02 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 19:08:18 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Fixer une pergola sur mur en parpaing : le retour d'expérience de Michaël à…</title>
+      <link>https://pergola-guide.fr/blog/pergola-mur-parpaing-fixer.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-mur-parpaing-fixer.html</guid>
+      <description>Michaël a fixé sa pergola adossée sur un mur en parpaing à Toulouse. Découvrez son expérience concrète : budget 4 200 €, pièges à éviter, et conseils d'installation pour votre projet.</description>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Installation</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola neige résistance : alu ou polycarbonate, que choisir ?</title>
       <link>https://pergola-guide.fr/blog/pergola-neige-poids-resistance.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez comment fixer une pergola adossée sur un mur en parpaing. Comparatif chevilles chimiques vs mécaniques pour une installation pergola réussie.</description>
       <pubDate>Fri, 04 Dec 2026 08:00:00 +0100</pubDate>
       <category>Installation</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Quel budget prévoir pour une pergola en France en 2026 ?</title>
-      <link>https://pergola-guide.fr/blog/budget-pergola-france.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/budget-pergola-france.html</guid>
-      <description>Découvrez le vrai budget pergola France 2026 : prix des matériaux, installation, bioclimatique. Réponses aux 8 questions essentielles pour bien prévoir.</description>
-      <pubDate>Fri, 04 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Prix</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
