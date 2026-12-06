@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-neige-poids-resistance",
+    "titre": "Pergola neige résistance : alu ou polycarbonate, que choisir ?",
+    "categorie": "Conseils",
+    "description": "Pergola neige résistance : découvrez le comparatif complet entre pergola aluminium et polycarbonate pour supporter le poids de neige en hiver.",
+    "date": "2026-12-06",
+    "thumb": "/images/blog/pergola-neige-poids-resistance.webp",
+    "pilier_id": "aluminium",
+    "secondaire_slug": "pergola-aluminium-adossee"
+  },
+  {
     "slug": "pergola-polycarbonate-avantages",
     "titre": "8 avantages pergola polycarbonate : prix, pose et durabilité",
     "categorie": "Toiture",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-aluminium-entretien.webp",
     "pilier_id": "aluminium",
     "secondaire_slug": "pergola-aluminium-sur-mesure"
-  },
-  {
-    "slug": "pergola-fer-forge-avantages",
-    "titre": "7 avantages de la pergola fer forgé pour votre terrasse",
-    "categorie": "Matériaux",
-    "description": "Découvrez les 7 avantages majeurs de la pergola fer forgé : style intemporel, durabilité exceptionnelle et entretien simplifié. Comparaison avec pergola bois.",
-    "date": "2026-10-03",
-    "thumb": "/images/blog/pergola-fer-forge-avantages.webp",
-    "pilier_id": "bois",
-    "secondaire_slug": "pergola-bois-sur-mesure"
   }
 ]
