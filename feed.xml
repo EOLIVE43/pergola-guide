@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Sun, 06 Dec 2026 14:12:02 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:05:05 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola 4 saisons aménagement : 7 astuces pour profiter toute l'année</title>
+      <link>https://pergola-guide.fr/blog/pergola-toute-saison-amenager.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-toute-saison-amenager.html</guid>
+      <description>Découvrez comment transformer votre pergola 4 saisons aménagement. Lames orientables, protection solaire, chauffage : guide complet avec produits et prix 2026.</description>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Aménagement</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola rustique campagne : matériaux et styles pour votre jardin</title>
       <link>https://pergola-guide.fr/blog/pergola-rustique-campagne.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez comment créer une pergola japonaise zen dans votre jardin. Guide complet avec matériaux, design, budget et étapes pour transformer votre espace extérieur en havre de paix.</description>
       <pubDate>Thu, 03 Dec 2026 08:00:00 +0100</pubDate>
       <category>Style</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola bois autoclave : 8 avantages essentiels pour 15+ ans de durabilité</title>
-      <link>https://pergola-guide.fr/blog/pergola-bois-autoclave.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-bois-autoclave.html</guid>
-      <description>Pergola bois autoclave : découvrez ses 8 avantages majeurs et sa durée de vie exceptionnelle. Résistance, budget, entretien facile. Guide complet 2024.</description>
-      <pubDate>Thu, 03 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Matériaux</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
