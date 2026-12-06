@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-rustique-campagne",
+    "titre": "Pergola rustique campagne : matériaux et styles pour votre jardin",
+    "categorie": "Style",
+    "description": "Découvrez comment créer une pergola rustique campagne authentique. Matériaux, inspirations de décoration et conseils pour transformer votre extérieur en havre de paix.",
+    "date": "2026-12-06",
+    "thumb": "/images/blog/pergola-rustique-campagne.webp",
+    "pilier_id": "bois",
+    "secondaire_slug": "pergola-bois-douglas"
+  },
+  {
     "slug": "installer-pergola-weekend",
     "titre": "Installer sa pergola en un week-end : le guide étape par étape",
     "categorie": "Installation",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-pas-cher-bonne-qualite.webp",
     "pilier_id": "prix",
     "secondaire_slug": "pergola-pas-cher"
-  },
-  {
-    "slug": "pergola-aluminium-entretien",
-    "titre": "Entretien pergola aluminium : le guide complet pour 10 ans de durabilité",
-    "categorie": "Aluminium",
-    "description": "Entretien pergola aluminium : nettoyage, maintenance saisonnière et conseils experts pour préserver votre structure. Guide pratique 2026.",
-    "date": "2026-10-03",
-    "thumb": "/images/blog/pergola-aluminium-entretien.webp",
-    "pilier_id": "aluminium",
-    "secondaire_slug": "pergola-aluminium-sur-mesure"
   }
 ]
