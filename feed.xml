@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Sun, 06 Dec 2026 20:08:43 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:58:35 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola et permis de construire 2026 : le guide complet pour éviter les pièges</title>
+      <link>https://pergola-guide.fr/blog/pergola-permis-construire-quand.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-permis-construire-quand.html</guid>
+      <description>Pergola permis construire 2026 : obligations légales, démarches, exceptions et tarifs actualisés. Guide complet pour installer votre pergola en toute conformité.</description>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Installation</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Meilleures marques de pergola bioclimatique 2026 : Comparatif complet</title>
       <link>https://pergola-guide.fr/blog/pergola-bioclimatique-marques.html</link>
@@ -176,15 +185,6 @@
       <description>Comparaison complète : pergola bioclimatique vs classique. Découvrez les différences, prix, avantages et comment bien choisir selon votre budget et vos besoins.</description>
       <pubDate>Fri, 04 Dec 2026 08:00:00 +0100</pubDate>
       <category>Bioclimatique</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Store pergola motorisé : guide complet des prix et de l'installation</title>
-      <link>https://pergola-guide.fr/blog/store-pergola-motorise.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/store-pergola-motorise.html</guid>
-      <description>Store pergola motorisé : découvrez les prix, avantages et étapes d'installation. Guide complet pour transformer votre terrasse en 2024-2025.</description>
-      <pubDate>Fri, 04 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Stores</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
