@@ -1,5 +1,15 @@
 [
   {
+    "slug": "voile-ombrage-pergola-choisir",
+    "titre": "Voile d'ombrage pour pergola : comment bien choisir en 2026 ?",
+    "categorie": "Toiture",
+    "description": "Découvrez comment bien choisir un voile ombrage pergola : critères, matériaux, pose et budget. Guide complet pour faire le bon choix et profiter de votre terrasse.",
+    "date": "2026-12-08",
+    "thumb": "/images/blog/voile-ombrage-pergola-choisir.webp",
+    "pilier_id": "toiture",
+    "secondaire_slug": "pergola-voile-ombrage"
+  },
+  {
     "slug": "pergola-mur-parpaing-fixer",
     "titre": "Comment fixer une pergola au mur en parpaing ? Guide complet 2025",
     "categorie": "Installation",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-mur-parpaing-fixer.webp",
     "pilier_id": "installation",
     "secondaire_slug": "fixation-pergola-mur"
-  },
-  {
-    "slug": "pergola-bois-peindre-lasurer",
-    "titre": "Peindre ou lasurer sa pergola bois : le choix qui a changé la terrasse de…",
-    "categorie": "Matériaux",
-    "description": "Peindre ou lasurer pergola bois ? Retour d'expérience d'un propriétaire du Var : budget réel, résultats à 18 mois et conseils concrets pour choisir.",
-    "date": "2026-10-05",
-    "thumb": "/images/blog/pergola-bois-peindre-lasurer.webp",
-    "pilier_id": "bois",
-    "secondaire_slug": "entretien-pergola-bois"
   }
 ]
