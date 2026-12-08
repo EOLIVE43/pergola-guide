@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 22:16:04 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:19:46 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Brise-vue pergola jardin : intimité et esthétique en 8 réponses</title>
+      <link>https://pergola-guide.fr/blog/brise-vue-pergola-jardins.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/brise-vue-pergola-jardins.html</guid>
+      <description>Découvrez comment choisir un brise-vue pour pergola : matériaux, prix, installation et conseils pour gagner en intimité sans sacrifier l'esthétique de votre jardin.</description>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Stores</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola bioclimatique vs classique : 8 différences qui changeront votre choix</title>
       <link>https://pergola-guide.fr/blog/pergola-bioclimatique-vs-classique.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez les véritables avantages d'une pergola fer forgé : style intemporel, durabilité exceptionnelle et guide complet d'entretien. Réponses claires à vos questions.</description>
       <pubDate>Sat, 05 Dec 2026 08:00:00 +0100</pubDate>
       <category>Matériaux</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola japonaise zen jardin : style traditionnel ou moderne ?</title>
-      <link>https://pergola-guide.fr/blog/pergola-japonaise-zen.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-japonaise-zen.html</guid>
-      <description>Découvrez comment créer une pergola japonaise zen dans votre jardin. Comparatif entre styles traditionnels et modernes pour transformer votre espace extérieur en oasis de sérénité.</description>
-      <pubDate>Sat, 05 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Style</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
