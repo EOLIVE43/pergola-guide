@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 21:01:17 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:38:35 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola Solaire avec Panneaux Photovoltaïques : Rentabilité Réelle en 2026</title>
+      <link>https://pergola-guide.fr/blog/pergola-solaire-panneaux.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-solaire-panneaux.html</guid>
+      <description>Découvrez comment rentabiliser une pergola solaire avec panneaux photovoltaïques. Guide complet : coûts, économies d'énergie, durée d'amortissement et conseils d'installation.</description>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Bioclimatique</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola 3x3 : 8 idées pour aménager votre petit espace</title>
       <link>https://pergola-guide.fr/blog/pergola-3x3-idees-amenagement.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez comment transformer votre pergola 4 saisons aménagement. Lames orientables, protection solaire, chauffage : guide complet avec produits et prix 2026.</description>
       <pubDate>Sun, 06 Dec 2026 08:00:00 +0100</pubDate>
       <category>Aménagement</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola rustique campagne : matériaux et styles pour votre jardin</title>
-      <link>https://pergola-guide.fr/blog/pergola-rustique-campagne.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-rustique-campagne.html</guid>
-      <description>Découvrez comment créer une pergola rustique campagne authentique. Matériaux, inspirations de décoration et conseils pour transformer votre extérieur en havre de paix.</description>
-      <pubDate>Sun, 06 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Style</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>

@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-solaire-panneaux",
+    "titre": "Pergola Solaire avec Panneaux Photovoltaïques : Rentabilité Réelle en 2026",
+    "categorie": "Bioclimatique",
+    "description": "Découvrez comment rentabiliser une pergola solaire avec panneaux photovoltaïques. Guide complet : coûts, économies d'énergie, durée d'amortissement et conseils d'installation.",
+    "date": "2026-12-08",
+    "thumb": "/images/blog/pergola-solaire-panneaux.webp",
+    "pilier_id": "bioclimatique",
+    "secondaire_slug": "pergola-solaire"
+  },
+  {
     "slug": "pergola-3x3-idees-amenagement",
     "titre": "Pergola 3x3 : 8 idées pour aménager votre petit espace",
     "categorie": "Dimensions",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/entretien-pergola-printemps.webp",
     "pilier_id": "bois",
     "secondaire_slug": "entretien-pergola-bois"
-  },
-  {
-    "slug": "store-pergola-motorise",
-    "titre": "Store pergola motorisé : le projet de Véronique en Provence (budget 2026)",
-    "categorie": "Stores",
-    "description": "Découvrez comment Véronique a transformé sa terrasse avec un store pergola motorisé. Budget réel, installation, avantages : retour d'expérience complet 2026.",
-    "date": "2026-10-05",
-    "thumb": "/images/blog/store-pergola-motorise.webp",
-    "pilier_id": "stores",
-    "secondaire_slug": "store-pergola-zip"
   }
 ]
