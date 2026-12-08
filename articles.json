@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-bois-resistante-intemperies",
+    "titre": "Pergola bois résistante intempéries : traitement ou protection supplémentaire ?",
+    "categorie": "Matériaux",
+    "description": "Découvrez comment rendre votre pergola bois résistante aux intempéries. Comparatif entre traitement du bois et systèmes de protection pour une durabilité maximale.",
+    "date": "2026-12-08",
+    "thumb": "/images/blog/pergola-bois-resistante-intemperies.webp",
+    "pilier_id": "bois",
+    "secondaire_slug": "pergola-bois-traite"
+  },
+  {
     "slug": "voile-ombrage-pergola-choisir",
     "titre": "Voile d'ombrage pour pergola : comment bien choisir en 2026 ?",
     "categorie": "Toiture",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/rose-grimpante-pergola.webp",
     "pilier_id": "terrasse",
     "secondaire_slug": "pergola-jardin-plantes-grimpantes"
-  },
-  {
-    "slug": "pergola-mur-parpaing-fixer",
-    "titre": "Comment fixer une pergola au mur en parpaing avant l'hiver 2026",
-    "categorie": "Installation",
-    "description": "Découvrez comment fixer pergola mur parpaing en automne 2026. Guide complet installation, fixation au mur, et planning avant les mauvaises conditions.",
-    "date": "2026-10-05",
-    "thumb": "/images/blog/pergola-mur-parpaing-fixer.webp",
-    "pilier_id": "installation",
-    "secondaire_slug": "fixation-pergola-mur"
   }
 ]
