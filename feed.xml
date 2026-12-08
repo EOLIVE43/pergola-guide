@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 16:13:48 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:34:28 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Comment fixer une pergola au mur en parpaing ? Guide complet 2025</title>
+      <link>https://pergola-guide.fr/blog/pergola-mur-parpaing-fixer.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-mur-parpaing-fixer.html</guid>
+      <description>Découvrez comment fixer une pergola adossée sur un mur en parpaing : techniques, matériaux, permis et prix. Guide Q/R complet pour une fixation pergola mur parpaing durable et sécurisée.</description>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Installation</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Chauffage infrarouge pergola : économies et confort toute l'année</title>
       <link>https://pergola-guide.fr/blog/pergola-chauffage-infrarouge.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez le cas concret de Nathalie en Provence : comment choisir ses roses grimpantes pour pergola, budget réel, variétés testées et résultats après 18 mois d'exploitation.</description>
       <pubDate>Sat, 05 Dec 2026 08:00:00 +0100</pubDate>
       <category>Jardin</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola bioclimatique vs classique : 8 différences décisives</title>
-      <link>https://pergola-guide.fr/blog/pergola-bioclimatique-vs-classique.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-bioclimatique-vs-classique.html</guid>
-      <description>Pergola bioclimatique vs classique : découvrez les 8 différences clés pour choisir la structure idéale selon votre budget et vos besoins de confort.</description>
-      <pubDate>Sat, 05 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Bioclimatique</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
