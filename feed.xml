@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:46:48 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:42:26 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Installer pergola week-end : bricoleur solo ou pro en équipe ?</title>
+      <link>https://pergola-guide.fr/blog/installer-pergola-weekend.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/installer-pergola-weekend.html</guid>
+      <description>Installer pergola week-end : faut-il la poser soi-même ou faire appel à un pro ? Comparatif complet, délais, coûts et verdict selon votre profil.</description>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Installation</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola et permis de construire 2026 : 9 règles essentielles avant d'installer</title>
       <link>https://pergola-guide.fr/blog/pergola-permis-construire-quand.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez les 8 avantages majeurs de la pergola polycarbonate : protection UV, transparence, prix compétitif et installation facile. Guide complet 2026.</description>
       <pubDate>Sun, 06 Dec 2026 08:00:00 +0100</pubDate>
       <category>Toiture</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Glycine pergola entretien : le cas concret d'une terrasse de Bordeaux</title>
-      <link>https://pergola-guide.fr/blog/glycine-pergola-entretien.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/glycine-pergola-entretien.html</guid>
-      <description>Découvrez comment entretenir une glycine sur pergola. Cas pratique d'une propriétaire bordelaise : plantation, taille, budget réel et résultats après 2 ans.</description>
-      <pubDate>Sun, 06 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Jardin</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>

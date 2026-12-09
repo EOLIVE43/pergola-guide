@@ -1,5 +1,15 @@
 [
   {
+    "slug": "installer-pergola-weekend",
+    "titre": "Installer pergola week-end : bricoleur solo ou pro en équipe ?",
+    "categorie": "Installation",
+    "description": "Installer pergola week-end : faut-il la poser soi-même ou faire appel à un pro ? Comparatif complet, délais, coûts et verdict selon votre profil.",
+    "date": "2026-12-09",
+    "thumb": "/images/blog/installer-pergola-weekend.webp",
+    "pilier_id": "installation",
+    "secondaire_slug": "installer-pergola-soi-meme"
+  },
+  {
     "slug": "pergola-permis-construire-quand",
     "titre": "Pergola et permis de construire 2026 : 9 règles essentielles avant d'installer",
     "categorie": "Installation",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/store-pergola-motorise.webp",
     "pilier_id": "stores",
     "secondaire_slug": "store-pergola-zip"
-  },
-  {
-    "slug": "pergola-terrasse-bois-composite",
-    "titre": "Pergola terrasse bois composite : guide de fixation et installation",
-    "categorie": "Installation",
-    "description": "Pergola terrasse bois composite : conseils de fixation, installation sur plots, erreurs à éviter. Guide complet avec prix et étapes pratiques pour réussir votre projet.",
-    "date": "2026-10-06",
-    "thumb": "/images/blog/pergola-terrasse-bois-composite.webp",
-    "pilier_id": "installation",
-    "secondaire_slug": "pergola-terrasse-bois"
   }
 ]
