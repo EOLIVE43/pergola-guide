@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 19:53:26 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 22:16:58 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Glycine pergola entretien : le guide complet pour des fleurs spectaculaires</title>
+      <link>https://pergola-guide.fr/blog/glycine-pergola-entretien.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/glycine-pergola-entretien.html</guid>
+      <description>Découvrez comment cultiver et entretenir votre glycine sur pergola : plantation, taille mensuelle, arrosage. Guide pratique avec conseils d'expert pour une floraison abondante.</description>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Jardin</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Aménager une cuisine extérieure sous pergola : le guide complet 2024</title>
       <link>https://pergola-guide.fr/blog/pergola-cuisine-exterieure-amenager.html</link>
@@ -176,15 +185,6 @@
       <description>Michaël a fixé sa pergola adossée sur un mur en parpaing à Toulouse. Découvrez son expérience concrète : budget 4 200 €, pièges à éviter, et conseils d'installation pour votre projet.</description>
       <pubDate>Sun, 06 Dec 2026 08:00:00 +0100</pubDate>
       <category>Installation</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola neige résistance : alu ou polycarbonate, que choisir ?</title>
-      <link>https://pergola-guide.fr/blog/pergola-neige-poids-resistance.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-neige-poids-resistance.html</guid>
-      <description>Pergola neige résistance : découvrez le comparatif complet entre pergola aluminium et polycarbonate pour supporter le poids de neige en hiver.</description>
-      <pubDate>Sun, 06 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Conseils</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
