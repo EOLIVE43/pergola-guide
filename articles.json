@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-cuisine-exterieure-amenager",
+    "titre": "Aménager une cuisine extérieure pergola : le guide complet 2025",
+    "categorie": "Jardin",
+    "description": "Découvrez comment aménager une cuisine extérieure pergola : conseils d'expert, budget, démarches administratives et solutions pratiques pour votre jardin.",
+    "date": "2026-12-10",
+    "thumb": "/images/blog/pergola-cuisine-exterieure-amenager.webp",
+    "pilier_id": "terrasse",
+    "secondaire_slug": "pergola-cuisine-exterieure"
+  },
+  {
     "slug": "pergola-eclairage-led",
     "titre": "Éclairage LED pergola : les solutions essentielles pour l'hiver 2026",
     "categorie": "Jardin",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-neige-poids-resistance.webp",
     "pilier_id": "aluminium",
     "secondaire_slug": "pergola-aluminium-adossee"
-  },
-  {
-    "slug": "pergola-rustique-campagne",
-    "titre": "Pergola rustique campagne : bois brut ou bois traité, quel matériau choisir ?",
-    "categorie": "Style",
-    "description": "Pergola rustique campagne : comparez bois brut vs bois traité. Matériaux, prix, entretien. Guide complet avec tableau comparatif pour bien choisir votre pergola.",
-    "date": "2026-10-06",
-    "thumb": "/images/blog/pergola-rustique-campagne.webp",
-    "pilier_id": "bois",
-    "secondaire_slug": "pergola-bois-douglas"
   }
 ]
