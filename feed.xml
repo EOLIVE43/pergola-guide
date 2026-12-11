@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 21:43:46 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 22:46:35 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola aluminium vs bois : quel choix en 2026 ?</title>
+      <link>https://pergola-guide.fr/blog/pergola-aluminium-bois-comparatif.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-aluminium-bois-comparatif.html</guid>
+      <description>Comparatif complet pergola aluminium vs bois : prix, durabilité, entretien, design. Découvrez les avantages et inconvénients de chaque matériau pour votre terrasse.</description>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Aluminium</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola 4x4 jardin : 8 raisons d'adopter ce format idéal</title>
       <link>https://pergola-guide.fr/blog/pergola-4x4-jardin-spacieux.html</link>
@@ -176,15 +185,6 @@
       <description>Pergola bioclimatique vs classique : découvrez les 8 différences majeures pour faire le bon choix selon votre budget et vos besoins. Comparatif complet 2024.</description>
       <pubDate>Mon, 07 Dec 2026 08:00:00 +0100</pubDate>
       <category>Bioclimatique</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Quel budget prévoir pour une pergola en France en 2026 ? Notre guide complet</title>
-      <link>https://pergola-guide.fr/blog/budget-pergola-france.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/budget-pergola-france.html</guid>
-      <description>Découvrez le budget pergola France 2026 : prix réels, devis comparatifs, matériaux et installation. Guide complet pour bien planifier votre investissement.</description>
-      <pubDate>Mon, 07 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Prix</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>

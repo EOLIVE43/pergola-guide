@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-aluminium-bois-comparatif",
+    "titre": "Pergola aluminium vs bois : quel choix en 2026 ?",
+    "categorie": "Aluminium",
+    "description": "Comparatif complet pergola aluminium vs bois : prix, durabilité, entretien, design. Découvrez les avantages et inconvénients de chaque matériau pour votre terrasse.",
+    "date": "2026-12-11",
+    "thumb": "/images/blog/pergola-aluminium-bois-comparatif.webp",
+    "pilier_id": "aluminium",
+    "secondaire_slug": "pergola-aluminium-adossee"
+  },
+  {
     "slug": "pergola-4x4-jardin-spacieux",
     "titre": "Pergola 4x4 jardin : 8 raisons d'adopter ce format idéal",
     "categorie": "Dimensions",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-bioclimatique-installation-soi-meme.webp",
     "pilier_id": "bioclimatique",
     "secondaire_slug": "pergola-bioclimatique-4x3"
-  },
-  {
-    "slug": "assurance-pergola-declaration",
-    "titre": "Assurance pergola déclaration : faut-il la déclarer vraiment ?",
-    "categorie": "Réglementation",
-    "description": "Faut-il déclarer sa pergola à son assurance habitation ? Découvrez les risques, obligations légales et économies possibles dans ce comparatif 2026.",
-    "date": "2026-10-07",
-    "thumb": "/images/blog/assurance-pergola-declaration.webp",
-    "pilier_id": "installation",
-    "secondaire_slug": "permis-construire-pergola"
   }
 ]
