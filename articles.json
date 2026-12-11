@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-4x4-jardin-spacieux",
+    "titre": "Pergola 4x4 jardin : 8 raisons d'adopter ce format idéal",
+    "categorie": "Dimensions",
+    "description": "Découvrez pourquoi la pergola 4x4 jardin est la solution parfaite pour les espaces spacieux. 8 avantages clés pour transformer votre extérieur en oasis de détente.",
+    "date": "2026-12-11",
+    "thumb": "/images/blog/pergola-4x4-jardin-spacieux.webp",
+    "pilier_id": "dimensions",
+    "secondaire_slug": "pergola-4x4"
+  },
+  {
     "slug": "store-pergola-zip-avantages",
     "titre": "Store zip pergola : 5 avantages pour protéger votre terrasse du vent",
     "categorie": "Stores",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/assurance-pergola-declaration.webp",
     "pilier_id": "installation",
     "secondaire_slug": "permis-construire-pergola"
-  },
-  {
-    "slug": "rose-grimpante-pergola",
-    "titre": "8 roses grimpantes parfaites pour votre pergola : guide complet",
-    "categorie": "Jardin",
-    "description": "Découvrez les 8 meilleures variétés de roses grimpantes pour pergola : caractéristiques, entretien et sélection selon votre région. Conseil expert.",
-    "date": "2026-10-06",
-    "thumb": "/images/blog/rose-grimpante-pergola.webp",
-    "pilier_id": "terrasse",
-    "secondaire_slug": "pergola-jardin-plantes-grimpantes"
   }
 ]
