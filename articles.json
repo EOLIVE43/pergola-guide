@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-dalle-beton-fixer",
+    "titre": "Fixer une pergola sur dalle béton : le guide complet 2026",
+    "categorie": "Installation",
+    "description": "Découvrez comment fixer pergola dalle béton en 5 étapes. Techniques, matériaux, prix pose pergola et erreurs à éviter pour une installation durable.",
+    "date": "2026-12-12",
+    "thumb": "/images/blog/pergola-dalle-beton-fixer.webp",
+    "pilier_id": "installation",
+    "secondaire_slug": "pergola-dalle-beton"
+  },
+  {
     "slug": "pergola-aluminium-bois-comparatif",
     "titre": "Pergola aluminium vs bois : quel choix en 2026 ?",
     "categorie": "Aluminium",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-aluminium-entretien.webp",
     "pilier_id": "aluminium",
     "secondaire_slug": "pergola-aluminium-sur-mesure"
-  },
-  {
-    "slug": "pergola-bioclimatique-installation-soi-meme",
-    "titre": "Installer une pergola bioclimatique soi-même : guide pratique 2025",
-    "categorie": "Bioclimatique",
-    "description": "Installer pergola bioclimatique soi-même : faisabilité, étapes, outils. Pergola 4x3, 6x4 ou 3x3. Guide DIY complet avec risques et solutions.",
-    "date": "2026-10-07",
-    "thumb": "/images/blog/pergola-bioclimatique-installation-soi-meme.webp",
-    "pilier_id": "bioclimatique",
-    "secondaire_slug": "pergola-bioclimatique-4x3"
   }
 ]
