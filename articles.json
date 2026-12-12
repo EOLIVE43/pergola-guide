@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-eclairage-led",
+    "titre": "Éclairage LED pergola : le cas concret de Thomas à Toulouse (budget 2026)",
+    "categorie": "Jardin",
+    "description": "Découvrez comment Thomas a transformé sa pergola avec un éclairage LED performant. Cas concret, budget réel, solutions testées et résultats mesurés en 2026.",
+    "date": "2026-12-12",
+    "thumb": "/images/blog/pergola-eclairage-led.webp",
+    "pilier_id": "terrasse",
+    "secondaire_slug": "pergola-eclairage"
+  },
+  {
     "slug": "pergola-bois-resistante-intemperies",
     "titre": "Pergola bois résistante aux intempéries : 7 solutions durables",
     "categorie": "Matériaux",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-bioclimatique-vs-classique.webp",
     "pilier_id": "bioclimatique",
     "secondaire_slug": "pergola-bioclimatique-aluminium"
-  },
-  {
-    "slug": "pergola-sur-mesure-avantages",
-    "titre": "Pergola sur mesure avantages : le retour d'expérience d'une famille bordelaise",
-    "categorie": "Dimensions",
-    "description": "Découvrez pourquoi une pergola sur mesure a transformé la terrasse d'une maison à Bordeaux. Budget réel, dimensions, délai : étude de cas 2026 avec chiffres concrets.",
-    "date": "2026-10-07",
-    "thumb": "/images/blog/pergola-sur-mesure-avantages.webp",
-    "pilier_id": "dimensions",
-    "secondaire_slug": "pergola-sur-mesure"
   }
 ]
