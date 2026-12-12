@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-bois-resistante-intemperies",
+    "titre": "Pergola bois résistante aux intempéries : 7 solutions durables",
+    "categorie": "Matériaux",
+    "description": "Découvrez comment rendre votre pergola bois résistante aux intempéries. Traitements, essences, entretien : toutes les réponses pour une pergola bois durable et protégée.",
+    "date": "2026-12-12",
+    "thumb": "/images/blog/pergola-bois-resistante-intemperies.webp",
+    "pilier_id": "bois",
+    "secondaire_slug": "pergola-bois-traite"
+  },
+  {
     "slug": "pergola-dalle-beton-fixer",
     "titre": "Fixer une pergola sur dalle béton : le guide complet 2026",
     "categorie": "Installation",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-sur-mesure-avantages.webp",
     "pilier_id": "dimensions",
     "secondaire_slug": "pergola-sur-mesure"
-  },
-  {
-    "slug": "pergola-aluminium-entretien",
-    "titre": "Entretien pergola aluminium : nettoyage ou traitement régulier ?",
-    "categorie": "Aluminium",
-    "description": "Découvrez comment entretenir votre pergola aluminium efficacement. Comparaison entre nettoyage basique et traitement régulier pour prolonger sa durée de vie.",
-    "date": "2026-10-07",
-    "thumb": "/images/blog/pergola-aluminium-entretien.webp",
-    "pilier_id": "aluminium",
-    "secondaire_slug": "pergola-aluminium-sur-mesure"
   }
 ]
