@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Sat, 12 Dec 2026 21:28:21 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 23:01:24 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Aménager une cuisine extérieure sous pergola : le guide complet</title>
+      <link>https://pergola-guide.fr/blog/pergola-cuisine-exterieure-amenager.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-cuisine-exterieure-amenager.html</guid>
+      <description>Découvrez comment aménager une cuisine extérieure pergola fonctionnelle et élégante. Plans, équipements, budget : notre guide complet pour votre projet.</description>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Jardin</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Éclairage LED pergola : le cas concret de Thomas à Toulouse (budget 2026)</title>
       <link>https://pergola-guide.fr/blog/pergola-eclairage-led.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez comment bien choisir un voile ombrage pergola : critères, matériaux, pose et budget. Guide complet pour faire le bon choix et profiter de votre terrasse.</description>
       <pubDate>Tue, 08 Dec 2026 08:00:00 +0100</pubDate>
       <category>Toiture</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Comment fixer une pergola au mur en parpaing ? Guide complet 2025</title>
-      <link>https://pergola-guide.fr/blog/pergola-mur-parpaing-fixer.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-mur-parpaing-fixer.html</guid>
-      <description>Découvrez comment fixer une pergola adossée sur un mur en parpaing : techniques, matériaux, permis et prix. Guide Q/R complet pour une fixation pergola mur parpaing durable et sécurisée.</description>
-      <pubDate>Tue, 08 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Installation</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
