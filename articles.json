@@ -1,5 +1,15 @@
 [
   {
+    "slug": "nettoyage-pergola-karcher",
+    "titre": "Nettoyage pergola Kärcher : Guide complet + 5 erreurs à éviter",
+    "categorie": "Entretien",
+    "description": "Nettoyer sa pergola au Kärcher : technique, conseils, précautions pour bois, alu et fer forgé. Découvrez comment bien utiliser votre nettoyeur haute pression sans l'abîmer.",
+    "date": "2026-12-13",
+    "thumb": "/images/blog/nettoyage-pergola-karcher.webp",
+    "pilier_id": "bois",
+    "secondaire_slug": "entretien-pergola-bois"
+  },
+  {
     "slug": "pergola-cuisine-exterieure-amenager",
     "titre": "Aménager une cuisine extérieure sous pergola : le guide complet",
     "categorie": "Jardin",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/quelle-essence-bois-pergola.webp",
     "pilier_id": "bois",
     "secondaire_slug": "pergola-bois-douglas"
-  },
-  {
-    "slug": "pergola-bois-autoclave",
-    "titre": "Pergola bois autoclave : combien de temps dure vraiment ?",
-    "categorie": "Matériaux",
-    "description": "Pergola bois autoclave : découvrez ses avantages, sa durée de vie réelle et comment l'entretenir. Réponses claires aux questions essentielles des propriétaires français.",
-    "date": "2026-10-07",
-    "thumb": "/images/blog/pergola-bois-autoclave.webp",
-    "pilier_id": "bois",
-    "secondaire_slug": "pergola-bois-traite"
   }
 ]
