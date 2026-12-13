@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Sun, 13 Dec 2026 20:48:16 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 22:46:20 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola 3x3 : 8 idées d'aménagement pour petits espaces</title>
+      <link>https://pergola-guide.fr/blog/pergola-3x3-idees-amenagement.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-3x3-idees-amenagement.html</guid>
+      <description>Découvrez 8 idées créatives pour aménager votre pergola 3x3. Solutions pratiques, designs et économiques pour optimiser votre petit espace extérieur en 2026.</description>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Dimensions</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola résistante vent : comment Marc a choisi la bonne solution en Provence</title>
       <link>https://pergola-guide.fr/blog/pergola-vent-resistance.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez comment choisir la couleur et finition idéale de votre pergola aluminium. Guide complet des teintes, matériaux et tendances pour votre terrasse.</description>
       <pubDate>Tue, 08 Dec 2026 08:00:00 +0100</pubDate>
       <category>Aluminium</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola Solaire avec Panneaux Photovoltaïques : Rentabilité Réelle en 2026</title>
-      <link>https://pergola-guide.fr/blog/pergola-solaire-panneaux.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-solaire-panneaux.html</guid>
-      <description>Découvrez comment rentabiliser une pergola solaire avec panneaux photovoltaïques. Guide complet : coûts, économies d'énergie, durée d'amortissement et conseils d'installation.</description>
-      <pubDate>Tue, 08 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Bioclimatique</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
