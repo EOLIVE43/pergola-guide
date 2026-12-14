@@ -1,5 +1,15 @@
 [
   {
+    "slug": "budget-pergola-france",
+    "titre": "Budget pergola France 2026 : tous les prix et économies expliqués",
+    "categorie": "Prix",
+    "description": "Découvrez le budget réaliste pour une pergola en France en 2026. Comparatif de prix, matériaux, et conseils pour économiser sur votre projet d'aménagement extérieur.",
+    "date": "2026-12-14",
+    "thumb": "/images/blog/budget-pergola-france.webp",
+    "pilier_id": "prix",
+    "secondaire_slug": "devis-pergola"
+  },
+  {
     "slug": "rose-grimpante-pergola",
     "titre": "8 variétés de rose grimpante pour pergola : notre sélection",
     "categorie": "Jardin",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-eclairage-led.webp",
     "pilier_id": "terrasse",
     "secondaire_slug": "pergola-eclairage"
-  },
-  {
-    "slug": "pergola-mur-parpaing-fixer",
-    "titre": "Fixer une pergola sur mur en parpaing : guide complet en 5 étapes",
-    "categorie": "Installation",
-    "description": "Découvrez comment fixer pergola mur parpaing sans risque. Guide complet avec matériaux, techniques et erreurs à éviter pour une installation durable.",
-    "date": "2026-10-08",
-    "thumb": "/images/blog/pergola-mur-parpaing-fixer.webp",
-    "pilier_id": "installation",
-    "secondaire_slug": "fixation-pergola-mur"
   }
 ]
