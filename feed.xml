@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:37:12 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 21:59:27 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola moderne contemporaine 2026 : guide complet des tendances</title>
+      <link>https://pergola-guide.fr/blog/pergola-moderne-contemporaine.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-moderne-contemporaine.html</guid>
+      <description>Découvrez les tendances pergola moderne contemporaine 2026 : designs épurés, matériaux innovants, et solutions d'installation. Guide complet pour votre projet.</description>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Style</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Budget pergola France 2026 : tous les prix et économies expliqués</title>
       <link>https://pergola-guide.fr/blog/budget-pergola-france.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez comment aménager une cuisine extérieure pergola fonctionnelle et esthétique. Plans, équipements, budget : tout ce qu'il faut savoir pour réussir.</description>
       <pubDate>Wed, 09 Dec 2026 08:00:00 +0100</pubDate>
       <category>Jardin</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Installer pergola week-end : bricoleur solo ou pro en équipe ?</title>
-      <link>https://pergola-guide.fr/blog/installer-pergola-weekend.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/installer-pergola-weekend.html</guid>
-      <description>Installer pergola week-end : faut-il la poser soi-même ou faire appel à un pro ? Comparatif complet, délais, coûts et verdict selon votre profil.</description>
-      <pubDate>Wed, 09 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Installation</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>

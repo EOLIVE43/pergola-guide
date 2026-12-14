@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-moderne-contemporaine",
+    "titre": "Pergola moderne contemporaine 2026 : guide complet des tendances",
+    "categorie": "Style",
+    "description": "Découvrez les tendances pergola moderne contemporaine 2026 : designs épurés, matériaux innovants, et solutions d'installation. Guide complet pour votre projet.",
+    "date": "2026-12-14",
+    "thumb": "/images/blog/pergola-moderne-contemporaine.webp",
+    "pilier_id": "aluminium",
+    "secondaire_slug": "pergola-aluminium-haut-de-gamme"
+  },
+  {
     "slug": "budget-pergola-france",
     "titre": "Budget pergola France 2026 : tous les prix et économies expliqués",
     "categorie": "Prix",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-toit-verre-securit.webp",
     "pilier_id": "toiture",
     "secondaire_slug": "pergola-toit-verre"
-  },
-  {
-    "slug": "pergola-eclairage-led",
-    "titre": "Éclairage LED pergola : vos meilleures solutions avant l'hiver 2026",
-    "categorie": "Jardin",
-    "description": "Découvrez les meilleures solutions d'éclairage LED pour pergola cet automne 2026. Guide complet avec budgets, installation et erreurs à éviter avant l'hiver.",
-    "date": "2026-10-08",
-    "thumb": "/images/blog/pergola-eclairage-led.webp",
-    "pilier_id": "terrasse",
-    "secondaire_slug": "pergola-eclairage"
   }
 ]
