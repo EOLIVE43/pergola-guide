@@ -1,5 +1,15 @@
 [
   {
+    "slug": "rose-grimpante-pergola",
+    "titre": "8 variétés de rose grimpante pour pergola : notre sélection",
+    "categorie": "Jardin",
+    "description": "Découvrez les 8 meilleures variétés de rose grimpante pergola pour embellir votre jardin. Conseils de plantation, entretien et caractéristiques de chaque rosier.",
+    "date": "2026-12-14",
+    "thumb": "/images/blog/rose-grimpante-pergola.webp",
+    "pilier_id": "terrasse",
+    "secondaire_slug": "pergola-jardin-plantes-grimpantes"
+  },
+  {
     "slug": "pergola-3x3-idees-amenagement",
     "titre": "Pergola 3x3 : 8 idées d'aménagement pour petits espaces",
     "categorie": "Dimensions",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-mur-parpaing-fixer.webp",
     "pilier_id": "installation",
     "secondaire_slug": "fixation-pergola-mur"
-  },
-  {
-    "slug": "pergola-polycarbonate-avantages",
-    "titre": "Pergola polycarbonate : avantages, prix et pose en 8 questions",
-    "categorie": "Toiture",
-    "description": "Pergola polycarbonate avantages : découvrez les bénéfices, tarifs réels et étapes de pose. Réponses claires aux questions essentielles des propriétaires français.",
-    "date": "2026-10-08",
-    "thumb": "/images/blog/pergola-polycarbonate-avantages.webp",
-    "pilier_id": "toiture",
-    "secondaire_slug": "pergola-polycarbonate"
   }
 ]
