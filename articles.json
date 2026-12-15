@@ -1,5 +1,15 @@
 [
   {
+    "slug": "budget-pergola-france",
+    "titre": "Quel budget prévoir pour une pergola en France en 2026 ?",
+    "categorie": "Prix",
+    "description": "Découvrez le vrai coût d'une pergola en France 2026 : prix moyen, options bioclimatiques, devis. Guide complet pour bien budgéter votre projet.",
+    "date": "2026-12-15",
+    "thumb": "/images/blog/budget-pergola-france.webp",
+    "pilier_id": "prix",
+    "secondaire_slug": "devis-pergola"
+  },
+  {
     "slug": "pergola-moderne-contemporaine",
     "titre": "Pergola moderne contemporaine 2026 : guide complet des tendances",
     "categorie": "Style",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-permis-construire-quand.webp",
     "pilier_id": "installation",
     "secondaire_slug": "permis-construire-pergola"
-  },
-  {
-    "slug": "pergola-toit-verre-securit",
-    "titre": "Pergola toit verre feuilleté : l'automne 2026, votre dernière chance avant…",
-    "categorie": "Toiture",
-    "description": "Découvrez pourquoi installer une pergola avec toit verre feuilleté en automne 2026 est crucial. Sécurité, esthétique et protection hivernale : le guide complet avec planning d'action.",
-    "date": "2026-10-08",
-    "thumb": "/images/blog/pergola-toit-verre-securit.webp",
-    "pilier_id": "toiture",
-    "secondaire_slug": "pergola-toit-verre"
   }
 ]
