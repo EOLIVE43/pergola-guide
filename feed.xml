@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:14:34 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:48:51 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola 3×3 aménagement : comment Sophie a transformé son petit jardin à…</title>
+      <link>https://pergola-guide.fr/blog/pergola-3x3-idees-amenagement.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-3x3-idees-amenagement.html</guid>
+      <description>Découvrez le cas concret d'une pergola 3x3 aménagement dans un petit jardin. Budget, délais, conseils pratiques et résultats réels d'une propriétaire française en 2026.</description>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Dimensions</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Installer pergola bioclimatique soi-même : DIY ou pro en 2025 ?</title>
       <link>https://pergola-guide.fr/blog/pergola-bioclimatique-installation-soi-meme.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez tout sur la pergola toit verre feuilleté : sécurité, normes, démarches administratives, assurance et budget. Réponses claires aux questions essentielles.</description>
       <pubDate>Thu, 10 Dec 2026 08:00:00 +0100</pubDate>
       <category>Toiture</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Aménager une cuisine extérieure pergola : le guide complet 2025</title>
-      <link>https://pergola-guide.fr/blog/pergola-cuisine-exterieure-amenager.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-cuisine-exterieure-amenager.html</guid>
-      <description>Découvrez comment aménager une cuisine extérieure pergola : conseils d'expert, budget, démarches administratives et solutions pratiques pour votre jardin.</description>
-      <pubDate>Thu, 10 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Jardin</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
