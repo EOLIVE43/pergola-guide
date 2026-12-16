@@ -1,5 +1,15 @@
 [
   {
+    "slug": "store-pergola-motorise",
+    "titre": "Store pergola motorisé : 8 points clés avant d'investir",
+    "categorie": "Stores",
+    "description": "Découvrez les 8 points essentiels sur le store pergola motorisé : prix, avantages, installation et erreurs à éviter pour bien choisir votre équipement.",
+    "date": "2026-12-16",
+    "thumb": "/images/blog/store-pergola-motorise.webp",
+    "pilier_id": "stores",
+    "secondaire_slug": "store-pergola-zip"
+  },
+  {
     "slug": "pergola-neige-poids-resistance",
     "titre": "Pergola neige résistance : alu ou bois, quelle structure choisir ?",
     "categorie": "Conseils",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/toiture-pergola-quel-materiau.webp",
     "pilier_id": "toiture",
     "secondaire_slug": "pergola-toit-verre"
-  },
-  {
-    "slug": "pergola-couverte-avantages",
-    "titre": "Pergola couverte : 8 avantages qui changent tout en 2026",
-    "categorie": "Toiture",
-    "description": "Pergola couverte avantages : découvrez les 8 bénéfices majeurs pour votre terrasse. Protection, esthétique, investissement durable. Guide complet.",
-    "date": "2026-10-09",
-    "thumb": "/images/blog/pergola-couverte-avantages.webp",
-    "pilier_id": "toiture",
-    "secondaire_slug": "toile-pergola"
   }
 ]
