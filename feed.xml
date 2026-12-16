@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:48:51 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:39:15 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Rose grimpante pergola : variétés à planter cet hiver 2026</title>
+      <link>https://pergola-guide.fr/blog/rose-grimpante-pergola.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/rose-grimpante-pergola.html</guid>
+      <description>Découvrez les meilleures variétés de roses grimpantes pour pergola à planter en hiver 2026. Guide complet avec calendrier et prix actuels pour transformer votre terrasse.</description>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Jardin</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola 3×3 aménagement : comment Sophie a transformé son petit jardin à…</title>
       <link>https://pergola-guide.fr/blog/pergola-3x3-idees-amenagement.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez les avantages du store zip pour pergola : protection vent, étanchéité, durabilité. Guide complet avec prix et conseils d'installation.</description>
       <pubDate>Fri, 11 Dec 2026 08:00:00 +0100</pubDate>
       <category>Stores</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola toit verre feuilleté : sécurité, réglementation et prix</title>
-      <link>https://pergola-guide.fr/blog/pergola-toit-verre-securit.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-toit-verre-securit.html</guid>
-      <description>Découvrez tout sur la pergola toit verre feuilleté : sécurité, normes, démarches administratives, assurance et budget. Réponses claires aux questions essentielles.</description>
-      <pubDate>Thu, 10 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Toiture</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
