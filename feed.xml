@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 18:36:44 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:13:46 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola neige résistance : 8 structures qui ne plieront pas cet hiver</title>
+      <link>https://pergola-guide.fr/blog/pergola-neige-poids-resistance.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-neige-poids-resistance.html</guid>
+      <description>Découvrez les 8 structures de pergola neige résistance pour supporter le poids. Guide complet avec matériaux, dimensions et tarifs France 2026.</description>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Conseils</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Store pergola motorisé : 8 points clés avant d'investir</title>
       <link>https://pergola-guide.fr/blog/store-pergola-motorise.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez comment fixer pergola dalle béton en 5 étapes. Techniques, matériaux, prix pose pergola et erreurs à éviter pour une installation durable.</description>
       <pubDate>Sat, 12 Dec 2026 08:00:00 +0100</pubDate>
       <category>Installation</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola aluminium vs bois : quel choix en 2026 ?</title>
-      <link>https://pergola-guide.fr/blog/pergola-aluminium-bois-comparatif.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-aluminium-bois-comparatif.html</guid>
-      <description>Comparatif complet pergola aluminium vs bois : prix, durabilité, entretien, design. Découvrez les avantages et inconvénients de chaque matériau pour votre terrasse.</description>
-      <pubDate>Fri, 11 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Aluminium</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
