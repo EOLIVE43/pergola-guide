@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-bioclimatique-entretien",
+    "titre": "Entretien pergola bioclimatique hiver : 3 actions avant le froid extrême",
+    "categorie": "Bioclimatique",
+    "description": "Découvrez l'entretien pergola bioclimatique en hiver 2026. Guide complet avec actions prioritaires, planning et budget pour protéger votre structure avant les gelées.",
+    "date": "2026-12-16",
+    "thumb": "/images/blog/pergola-bioclimatique-entretien.webp",
+    "pilier_id": "bioclimatique",
+    "secondaire_slug": "pergola-bioclimatique-aluminium"
+  },
+  {
     "slug": "pergola-piscine-amenagement",
     "titre": "Pergola piscine aménagement : structure fixe ou rétractable ?",
     "categorie": "Jardin",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-dalle-beton-fixer.webp",
     "pilier_id": "installation",
     "secondaire_slug": "pergola-dalle-beton"
-  },
-  {
-    "slug": "pergola-4x4-jardin-spacieux",
-    "titre": "Pergola 4x4 jardin automne 2026 : vérifiez avant les pluies",
-    "categorie": "Dimensions",
-    "description": "Pergola 4x4 jardin : guide saisonnier automne. Vérifications essentielles, planning d'installation et budget avant les pluies d'octobre-novembre 2026.",
-    "date": "2026-10-09",
-    "thumb": "/images/blog/pergola-4x4-jardin-spacieux.webp",
-    "pilier_id": "dimensions",
-    "secondaire_slug": "pergola-4x4"
   }
 ]
