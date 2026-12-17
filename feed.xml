@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:09:19 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:49:30 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>8 avantages clés de la pergola toit verre feuilleté pour votre terrasse</title>
+      <link>https://pergola-guide.fr/blog/pergola-toit-verre-securit.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-toit-verre-securit.html</guid>
+      <description>Découvrez les 8 avantages majeurs de la pergola toit verre feuilleté : sécurité renforcée, luminosité naturelle, et esthétique moderne. Guide complet 2026.</description>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Toiture</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Comment bien choisir sa bâche pergola : imperméabilité et résistance</title>
       <link>https://pergola-guide.fr/blog/bache-pergola-comment-choisir.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez les 8 meilleures variétés de rose grimpante pergola pour embellir votre jardin. Conseils de plantation, entretien et caractéristiques de chaque rosier.</description>
       <pubDate>Mon, 14 Dec 2026 08:00:00 +0100</pubDate>
       <category>Jardin</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola 3x3 : 8 idées d'aménagement pour petits espaces</title>
-      <link>https://pergola-guide.fr/blog/pergola-3x3-idees-amenagement.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-3x3-idees-amenagement.html</guid>
-      <description>Découvrez 8 idées créatives pour aménager votre pergola 3x3. Solutions pratiques, designs et économiques pour optimiser votre petit espace extérieur en 2026.</description>
-      <pubDate>Sun, 13 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Dimensions</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
