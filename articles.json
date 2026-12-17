@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-fer-forge-avantages",
+    "titre": "Pergola fer forgé : avantages, style et entretien complet",
+    "categorie": "Matériaux",
+    "description": "Découvrez les avantages de la pergola fer forgé : durabilité, élégance et conseils d'entretien pour transformer votre terrasse avec style.",
+    "date": "2026-12-17",
+    "thumb": "/images/blog/pergola-fer-forge-avantages.webp",
+    "pilier_id": "bois",
+    "secondaire_slug": "pergola-bois-sur-mesure"
+  },
+  {
     "slug": "pergola-toit-verre-securit",
     "titre": "8 avantages clés de la pergola toit verre feuilleté pour votre terrasse",
     "categorie": "Toiture",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/nettoyage-pergola-karcher.webp",
     "pilier_id": "bois",
     "secondaire_slug": "entretien-pergola-bois"
-  },
-  {
-    "slug": "pergola-moderne-contemporaine",
-    "titre": "Pergola moderne ou contemporaine 2026 : laquelle choisir ?",
-    "categorie": "Style",
-    "description": "Pergola moderne contemporaine 2026 : comparatif complet pour bien choisir. Styles, prix, matériaux aluminium et tendances à connaître.",
-    "date": "2026-10-10",
-    "thumb": "/images/blog/pergola-moderne-contemporaine.webp",
-    "pilier_id": "aluminium",
-    "secondaire_slug": "pergola-aluminium-haut-de-gamme"
   }
 ]
