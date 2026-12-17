@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 20:55:58 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:53:16 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola 4 saisons : aménagement complet pour profiter toute l'année</title>
+      <link>https://pergola-guide.fr/blog/pergola-toute-saison-amenager.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-toute-saison-amenager.html</guid>
+      <description>Pergola 4 saisons aménagement : découvrez comment transformer votre extérieur en espace vivable toute l'année. Produits, astuces et budget réaliste.</description>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Aménagement</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Entretien pergola bioclimatique hiver : 3 actions avant le froid extrême</title>
       <link>https://pergola-guide.fr/blog/pergola-bioclimatique-entretien.html</link>
@@ -176,15 +185,6 @@
       <description>Nettoyer sa pergola au Kärcher : technique, conseils, précautions pour bois, alu et fer forgé. Découvrez comment bien utiliser votre nettoyeur haute pression sans l'abîmer.</description>
       <pubDate>Sun, 13 Dec 2026 08:00:00 +0100</pubDate>
       <category>Entretien</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Aménager une cuisine extérieure sous pergola : le guide complet</title>
-      <link>https://pergola-guide.fr/blog/pergola-cuisine-exterieure-amenager.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-cuisine-exterieure-amenager.html</guid>
-      <description>Découvrez comment aménager une cuisine extérieure pergola fonctionnelle et élégante. Plans, équipements, budget : notre guide complet pour votre projet.</description>
-      <pubDate>Sat, 12 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Jardin</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>

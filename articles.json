@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-toute-saison-amenager",
+    "titre": "Pergola 4 saisons : aménagement complet pour profiter toute l'année",
+    "categorie": "Aménagement",
+    "description": "Pergola 4 saisons aménagement : découvrez comment transformer votre extérieur en espace vivable toute l'année. Produits, astuces et budget réaliste.",
+    "date": "2026-12-17",
+    "thumb": "/images/blog/pergola-toute-saison-amenager.webp",
+    "pilier_id": "bioclimatique",
+    "secondaire_slug": "lames-orientables-pergola"
+  },
+  {
     "slug": "pergola-bioclimatique-entretien",
     "titre": "Entretien pergola bioclimatique hiver : 3 actions avant le froid extrême",
     "categorie": "Bioclimatique",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-permis-construire-quand.webp",
     "pilier_id": "installation",
     "secondaire_slug": "permis-construire-pergola"
-  },
-  {
-    "slug": "pergola-dalle-beton-fixer",
-    "titre": "Fixer une pergola sur dalle béton : le guide complet étape par étape",
-    "categorie": "Installation",
-    "description": "Comment fixer pergola dalle béton ? Découvrez notre guide complet : matériel, techniques, erreurs à éviter et tarifs 2026. Installation facile en 5 étapes.",
-    "date": "2026-10-09",
-    "thumb": "/images/blog/pergola-dalle-beton-fixer.webp",
-    "pilier_id": "installation",
-    "secondaire_slug": "pergola-dalle-beton"
   }
 ]
