@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:30:47 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:10:23 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Toiture pergola : quel matériau choisir avant l'hiver 2026 ?</title>
+      <link>https://pergola-guide.fr/blog/toiture-pergola-quel-materiau.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/toiture-pergola-quel-materiau.html</guid>
+      <description>Découvrez les meilleurs matériaux pour votre toiture pergola cet hiver 2026. Guide complet avec prix, durabilité et conseils d'installation avant les grands froids.</description>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Toiture</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola fer forgé : avantages, style et entretien complet</title>
       <link>https://pergola-guide.fr/blog/pergola-fer-forge-avantages.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez les tendances pergola moderne contemporaine 2026 : designs épurés, matériaux innovants, et solutions d'installation. Guide complet pour votre projet.</description>
       <pubDate>Mon, 14 Dec 2026 08:00:00 +0100</pubDate>
       <category>Style</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Budget pergola France 2026 : tous les prix et économies expliqués</title>
-      <link>https://pergola-guide.fr/blog/budget-pergola-france.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/budget-pergola-france.html</guid>
-      <description>Découvrez le budget réaliste pour une pergola en France en 2026. Comparatif de prix, matériaux, et conseils pour économiser sur votre projet d'aménagement extérieur.</description>
-      <pubDate>Mon, 14 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Prix</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>

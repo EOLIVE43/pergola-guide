@@ -1,5 +1,15 @@
 [
   {
+    "slug": "toiture-pergola-quel-materiau",
+    "titre": "Toiture pergola : quel matériau choisir avant l'hiver 2026 ?",
+    "categorie": "Toiture",
+    "description": "Découvrez les meilleurs matériaux pour votre toiture pergola cet hiver 2026. Guide complet avec prix, durabilité et conseils d'installation avant les grands froids.",
+    "date": "2026-12-17",
+    "thumb": "/images/blog/toiture-pergola-quel-materiau.webp",
+    "pilier_id": "toiture",
+    "secondaire_slug": "pergola-toit-verre"
+  },
+  {
     "slug": "pergola-fer-forge-avantages",
     "titre": "Pergola fer forgé : avantages, style et entretien complet",
     "categorie": "Matériaux",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-toit-verre-securit.webp",
     "pilier_id": "toiture",
     "secondaire_slug": "pergola-toit-verre"
-  },
-  {
-    "slug": "nettoyage-pergola-karcher",
-    "titre": "Nettoyage pergola Kärcher en automne : le guide complet pour octobre 2026",
-    "categorie": "Entretien",
-    "description": "Nettoyage pergola Kärcher : conseils de pro pour l'automne 2026. Techniques sûres, précautions essentielles, planning d'action avant l'hiver.",
-    "date": "2026-10-10",
-    "thumb": "/images/blog/nettoyage-pergola-karcher.webp",
-    "pilier_id": "bois",
-    "secondaire_slug": "entretien-pergola-bois"
   }
 ]
