@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-moderne-contemporaine",
+    "titre": "Pergola moderne ou contemporaine : laquelle choisir en 2026 ?",
+    "categorie": "Style",
+    "description": "Découvrez la différence entre pergola moderne et contemporaine en 2026. Comparatif complet des styles, matériaux (aluminium, bois) et tendances pour bien choisir votre pergola.",
+    "date": "2026-12-17",
+    "thumb": "/images/blog/pergola-moderne-contemporaine.webp",
+    "pilier_id": "aluminium",
+    "secondaire_slug": "pergola-aluminium-haut-de-gamme"
+  },
+  {
     "slug": "toiture-pergola-quel-materiau",
     "titre": "Toiture pergola : quel matériau choisir avant l'hiver 2026 ?",
     "categorie": "Toiture",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-cuisine-exterieure-amenager.webp",
     "pilier_id": "terrasse",
     "secondaire_slug": "pergola-cuisine-exterieure"
-  },
-  {
-    "slug": "pergola-toit-verre-securit",
-    "titre": "Pergola toit verre feuilleté en automne 2026 : votre checklist avant l'hiver",
-    "categorie": "Toiture",
-    "description": "Pergola toit verre feuilleté : découvrez les 3 actions prioritaires en automne avant les intempéries. Guide complet avec budget et planning 2026.",
-    "date": "2026-10-10",
-    "thumb": "/images/blog/pergola-toit-verre-securit.webp",
-    "pilier_id": "toiture",
-    "secondaire_slug": "pergola-toit-verre"
   }
 ]
