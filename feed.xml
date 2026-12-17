@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:15:57 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:09:19 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Comment bien choisir sa bâche pergola : imperméabilité et résistance</title>
+      <link>https://pergola-guide.fr/blog/bache-pergola-comment-choisir.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/bache-pergola-comment-choisir.html</guid>
+      <description>Découvrez comment choisir sa bâche pergola : critères d'imperméabilité, résistance UV, matériaux, grammage. Guide complet pour faire le bon choix.</description>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Toiture</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola aluminium : 8 avantages et inconvénients à connaître</title>
       <link>https://pergola-guide.fr/blog/pergola-aluminium-avantages-inconvenients.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez 8 idées créatives pour aménager votre pergola 3x3. Solutions pratiques, designs et économiques pour optimiser votre petit espace extérieur en 2026.</description>
       <pubDate>Sun, 13 Dec 2026 08:00:00 +0100</pubDate>
       <category>Dimensions</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola résistante vent : comment Marc a choisi la bonne solution en Provence</title>
-      <link>https://pergola-guide.fr/blog/pergola-vent-resistance.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-vent-resistance.html</guid>
-      <description>Marc, propriétaire en Provence, a testé plusieurs pergolas avant de trouver la pergola résistante vent idéale. Découvrez son retour d'expérience avec chiffres et budget réel 2026.</description>
-      <pubDate>Sun, 13 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Conseils</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>

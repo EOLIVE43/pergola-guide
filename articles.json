@@ -1,5 +1,15 @@
 [
   {
+    "slug": "bache-pergola-comment-choisir",
+    "titre": "Comment bien choisir sa bâche pergola : imperméabilité et résistance",
+    "categorie": "Toiture",
+    "description": "Découvrez comment choisir sa bâche pergola : critères d'imperméabilité, résistance UV, matériaux, grammage. Guide complet pour faire le bon choix.",
+    "date": "2026-12-17",
+    "thumb": "/images/blog/bache-pergola-comment-choisir.webp",
+    "pilier_id": "toiture",
+    "secondaire_slug": "pergola-bache-toile"
+  },
+  {
     "slug": "pergola-aluminium-avantages-inconvenients",
     "titre": "Pergola aluminium : 8 avantages et inconvénients à connaître",
     "categorie": "Aluminium",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-eclairage-led.webp",
     "pilier_id": "terrasse",
     "secondaire_slug": "pergola-eclairage"
-  },
-  {
-    "slug": "pergola-declaration-prealable-comment",
-    "titre": "Déclaration préalable pergola : comment la faire en 5 étapes ?",
-    "categorie": "Installation",
-    "description": "Déclaration préalable pergola : guide complet avec étapes, délais et conseils pour bien remplir votre demande auprès de la mairie. Découvrez comment déclarer votre pergola légalement.",
-    "date": "2026-10-10",
-    "thumb": "/images/blog/pergola-declaration-prealable-comment.webp",
-    "pilier_id": "installation",
-    "secondaire_slug": "declaration-prealable-pergola"
   }
 ]
