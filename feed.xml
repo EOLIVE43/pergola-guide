@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 10:53:16 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:28:21 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola bois résistante intempéries : traitement ou remplacement régulier ?</title>
+      <link>https://pergola-guide.fr/blog/pergola-bois-resistante-intemperies.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-bois-resistante-intemperies.html</guid>
+      <description>Découvrez comment rendre votre pergola bois résistante aux intempéries : compare traitement durable vs entretien régulier pour choisir la meilleure solution.</description>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Matériaux</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola 4 saisons : aménagement complet pour profiter toute l'année</title>
       <link>https://pergola-guide.fr/blog/pergola-toute-saison-amenager.html</link>
@@ -176,15 +185,6 @@
       <description>Pergola adossée mur mitoyen : découvrez les vérifications obligatoires avant installation, droits des voisins, normes de sécurité et fixation murale.</description>
       <pubDate>Sun, 13 Dec 2026 08:00:00 +0100</pubDate>
       <category>Réglementation</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Nettoyage pergola Kärcher : Guide complet + 5 erreurs à éviter</title>
-      <link>https://pergola-guide.fr/blog/nettoyage-pergola-karcher.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/nettoyage-pergola-karcher.html</guid>
-      <description>Nettoyer sa pergola au Kärcher : technique, conseils, précautions pour bois, alu et fer forgé. Découvrez comment bien utiliser votre nettoyeur haute pression sans l'abîmer.</description>
-      <pubDate>Sun, 13 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Entretien</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
