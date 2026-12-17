@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 17:10:24 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:49:51 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola acier corten : 8 secrets pour l'esthétique rouillée parfaite</title>
+      <link>https://pergola-guide.fr/blog/pergola-acier-corten.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-acier-corten.html</guid>
+      <description>Découvrez la pergola acier corten, son design unique et sa durabilité exceptionnelle. 8 points essentiels pour choisir et installer votre structure rouillée tendance.</description>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Matériaux</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola moderne ou contemporaine : laquelle choisir en 2026 ?</title>
       <link>https://pergola-guide.fr/blog/pergola-moderne-contemporaine.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez notre comparatif complet des pergolas bois exotique (ipé, teck, cumaru) pour choisir le meilleur matériau. Guide 2026 avec prix et conseils saisonniers.</description>
       <pubDate>Wed, 16 Dec 2026 08:00:00 +0100</pubDate>
       <category>Matériaux</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Quel budget prévoir pour une pergola en France en 2026 ?</title>
-      <link>https://pergola-guide.fr/blog/budget-pergola-france.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/budget-pergola-france.html</guid>
-      <description>Découvrez le vrai coût d'une pergola en France 2026 : prix moyen, options bioclimatiques, devis. Guide complet pour bien budgéter votre projet.</description>
-      <pubDate>Tue, 15 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Prix</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>

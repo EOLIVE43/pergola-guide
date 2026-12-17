@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-acier-corten",
+    "titre": "Pergola acier corten : 8 secrets pour l'esthétique rouillée parfaite",
+    "categorie": "Matériaux",
+    "description": "Découvrez la pergola acier corten, son design unique et sa durabilité exceptionnelle. 8 points essentiels pour choisir et installer votre structure rouillée tendance.",
+    "date": "2026-12-17",
+    "thumb": "/images/blog/pergola-acier-corten.webp",
+    "pilier_id": "bois",
+    "secondaire_slug": "pergola-bois-exotique"
+  },
+  {
     "slug": "pergola-moderne-contemporaine",
     "titre": "Pergola moderne ou contemporaine : laquelle choisir en 2026 ?",
     "categorie": "Style",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-adossee-mur-mitoyen.webp",
     "pilier_id": "installation",
     "secondaire_slug": "fixation-pergola-mur"
-  },
-  {
-    "slug": "pergola-cuisine-exterieure-amenager",
-    "titre": "Cuisine extérieure pergola : comment aménager 25m² à Bordeaux pour 18 000 €",
-    "categorie": "Jardin",
-    "description": "Découvrez comment Stéphane et Marie ont aménagé leur cuisine extérieure pergola en Gironde. Budget réel, étapes et résultats concrets d'un projet de 25m² réussi.",
-    "date": "2026-10-10",
-    "thumb": "/images/blog/pergola-cuisine-exterieure-amenager.webp",
-    "pilier_id": "terrasse",
-    "secondaire_slug": "pergola-cuisine-exterieure"
   }
 ]
