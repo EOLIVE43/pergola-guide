@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-aluminium-entretien",
+    "titre": "Entretien pergola aluminium : guide complet pour 10 ans de durabilité",
+    "categorie": "Aluminium",
+    "description": "Découvrez comment entretenir sa pergola en aluminium : nettoyage, traitement, protection et conseils d'experts pour préserver votre structure 10 ans minimum.",
+    "date": "2026-12-18",
+    "thumb": "/images/blog/pergola-aluminium-entretien.webp",
+    "pilier_id": "aluminium",
+    "secondaire_slug": "pergola-aluminium-sur-mesure"
+  },
+  {
     "slug": "pergola-plantes-grimpantes-meilleures",
     "titre": "8 plantes grimpantes pour pergola France : le guide complet",
     "categorie": "Jardin",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-dalle-beton-fixer.webp",
     "pilier_id": "installation",
     "secondaire_slug": "pergola-dalle-beton"
-  },
-  {
-    "slug": "pergola-bioclimatique-vs-classique",
-    "titre": "Pergola bioclimatique vs classique : 8 critères décisifs",
-    "categorie": "Bioclimatique",
-    "description": "Pergola bioclimatique vs classique : découvrez les 8 différences majeures pour choisir la structure idéale pour votre terrasse en 2024.",
-    "date": "2026-10-11",
-    "thumb": "/images/blog/pergola-bioclimatique-vs-classique.webp",
-    "pilier_id": "bioclimatique",
-    "secondaire_slug": "pergola-bioclimatique-aluminium"
   }
 ]
