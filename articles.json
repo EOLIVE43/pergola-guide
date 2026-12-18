@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-neige-poids-resistance",
+    "titre": "Pergola neige résistance : comment Thomas a choisi la bonne structure en Savoie",
+    "categorie": "Conseils",
+    "description": "Étude de cas réelle : Thomas opte pour une pergola aluminium 4x3 en Savoie face à 80 cm de neige annuels. Budget, matériaux et résultats vérifiés.",
+    "date": "2026-12-18",
+    "thumb": "/images/blog/pergola-neige-poids-resistance.webp",
+    "pilier_id": "aluminium",
+    "secondaire_slug": "pergola-aluminium-adossee"
+  },
+  {
     "slug": "pergola-aluminium-entretien",
     "titre": "Entretien pergola aluminium : guide complet pour 10 ans de durabilité",
     "categorie": "Aluminium",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-bioclimatique-hiver.webp",
     "pilier_id": "bioclimatique",
     "secondaire_slug": "pergola-bioclimatique-4x3"
-  },
-  {
-    "slug": "pergola-dalle-beton-fixer",
-    "titre": "Fixer pergola dalle béton : chevilles ou scellement ?",
-    "categorie": "Installation",
-    "description": "Fixer pergola dalle béton : comparez chevilles chimiques et scellement chimique. Coûts, durabilité, installation. Quel système choisir ?",
-    "date": "2026-10-11",
-    "thumb": "/images/blog/pergola-dalle-beton-fixer.webp",
-    "pilier_id": "installation",
-    "secondaire_slug": "pergola-dalle-beton"
   }
 ]
