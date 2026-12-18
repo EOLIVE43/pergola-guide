@@ -1,5 +1,15 @@
 [
   {
+    "slug": "glycine-pergola-entretien",
+    "titre": "Glycine pergola entretien : 8 questions pour une floraison réussie",
+    "categorie": "Jardin",
+    "description": "Glycine pergola entretien : découvrez plantation, taille et soins pour une floraison luxuriante. Guide complet avec réponses claires et conseils pratiques.",
+    "date": "2026-12-18",
+    "thumb": "/images/blog/glycine-pergola-entretien.webp",
+    "pilier_id": "terrasse",
+    "secondaire_slug": "pergola-jardin-plantes-grimpantes"
+  },
+  {
     "slug": "pergola-acier-corten",
     "titre": "Pergola acier corten : 8 secrets pour l'esthétique rouillée parfaite",
     "categorie": "Matériaux",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-terrasse-bois-composite.webp",
     "pilier_id": "installation",
     "secondaire_slug": "pergola-terrasse-bois"
-  },
-  {
-    "slug": "pergola-adossee-mur-mitoyen",
-    "titre": "Pergola adossée mur mitoyen : 7 vérifications essentielles",
-    "categorie": "Réglementation",
-    "description": "Pergola adossée mur mitoyen : découvrez les règles légales, droits du voisin, autorisations et vérifications techniques avant pose. Guide complet 2024.",
-    "date": "2026-10-10",
-    "thumb": "/images/blog/pergola-adossee-mur-mitoyen.webp",
-    "pilier_id": "installation",
-    "secondaire_slug": "fixation-pergola-mur"
   }
 ]
