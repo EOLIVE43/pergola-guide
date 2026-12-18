@@ -1,5 +1,15 @@
 [
   {
+    "slug": "brise-vue-pergola-jardins",
+    "titre": "8 solutions de brise-vue pergola jardin pour votre intimité",
+    "categorie": "Stores",
+    "description": "Découvrez 8 solutions de brise-vue pour pergola jardin : toiles, panneaux, plantes. Conseils pour combiner intimité et esthétique au jardin dès 2026.",
+    "date": "2026-12-18",
+    "thumb": "/images/blog/brise-vue-pergola-jardins.webp",
+    "pilier_id": "stores",
+    "secondaire_slug": "brise-vue-pergola"
+  },
+  {
     "slug": "prix-installation-pergola",
     "titre": "Prix installation pergola : combien coûte la pose en 2026 ?",
     "categorie": "Prix",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-4x4-jardin-spacieux.webp",
     "pilier_id": "dimensions",
     "secondaire_slug": "pergola-4x4"
-  },
-  {
-    "slug": "pergola-dalle-beton-fixer",
-    "titre": "Comment fixer une pergola sur dalle béton ? Guide 2024",
-    "categorie": "Installation",
-    "description": "Découvrez comment fixer pergola dalle béton en 7 étapes. Techniques, matériel, réglementation et prix pose pergola : tout ce qu'il faut savoir.",
-    "date": "2026-10-11",
-    "thumb": "/images/blog/pergola-dalle-beton-fixer.webp",
-    "pilier_id": "installation",
-    "secondaire_slug": "pergola-dalle-beton"
   }
 ]
