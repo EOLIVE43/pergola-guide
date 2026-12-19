@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Sat, 19 Dec 2026 13:05:25 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:47:06 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola bois exotique : ipé, teck, cumaru – quel bois choisir ?</title>
+      <link>https://pergola-guide.fr/blog/pergola-bois-exotique-avantages.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-bois-exotique-avantages.html</guid>
+      <description>Pergola bois exotique : comparez ipé, teck et cumaru. Guide complet des caractéristiques, prix, durabilité et installation de votre pergola en bois exotique.</description>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Matériaux</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola sur mesure ou modèle standard : quel choix en 2024 ?</title>
       <link>https://pergola-guide.fr/blog/pergola-sur-mesure-avantages.html</link>
@@ -176,15 +185,6 @@
       <description>Pergola 4 saisons aménagement : découvrez comment transformer votre extérieur en espace vivable toute l'année. Produits, astuces et budget réaliste.</description>
       <pubDate>Thu, 17 Dec 2026 08:00:00 +0100</pubDate>
       <category>Aménagement</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Entretien pergola bioclimatique hiver : 3 actions avant le froid extrême</title>
-      <link>https://pergola-guide.fr/blog/pergola-bioclimatique-entretien.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-bioclimatique-entretien.html</guid>
-      <description>Découvrez l'entretien pergola bioclimatique en hiver 2026. Guide complet avec actions prioritaires, planning et budget pour protéger votre structure avant les gelées.</description>
-      <pubDate>Wed, 16 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Bioclimatique</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
