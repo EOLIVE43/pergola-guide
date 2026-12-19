@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-solaire-panneaux",
+    "titre": "Pergola solaire avec panneaux photovoltaïques : votre rentabilité en 2026",
+    "categorie": "Bioclimatique",
+    "description": "Découvrez comment rentabiliser une pergola solaire avec panneaux photovoltaïques. Coûts, économies, amortissement et conseils pratiques pour investir malin.",
+    "date": "2026-12-19",
+    "thumb": "/images/blog/pergola-solaire-panneaux.webp",
+    "pilier_id": "bioclimatique",
+    "secondaire_slug": "pergola-solaire"
+  },
+  {
     "slug": "assurance-pergola-declaration",
     "titre": "Assurance pergola : faut-il la déclarer ? Guide complet",
     "categorie": "Réglementation",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-toute-saison-amenager.webp",
     "pilier_id": "bioclimatique",
     "secondaire_slug": "lames-orientables-pergola"
-  },
-  {
-    "slug": "budget-pergola-france",
-    "titre": "Budget pergola France 2026 : comment bien investir en automne",
-    "categorie": "Prix",
-    "description": "Quel budget prévoir pour une pergola en France en 2026 ? Guide complet des prix et des économies à réaliser avant l'hiver. Devis gratuits automne 2026.",
-    "date": "2026-10-11",
-    "thumb": "/images/blog/budget-pergola-france.webp",
-    "pilier_id": "prix",
-    "secondaire_slug": "devis-pergola"
   }
 ]
