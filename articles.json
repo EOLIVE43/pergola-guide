@@ -1,5 +1,15 @@
 [
   {
+    "slug": "rose-grimpante-pergola",
+    "titre": "8 variétés de rose grimpante pergola pour un jardin fleuri",
+    "categorie": "Jardin",
+    "description": "Découvrez 8 variétés de rose grimpante pergola à cultiver : Pierre de Ronsard, Iceberg, Ilse Krohn... Conseils experts pour bien choisir et cultiver vos roses.",
+    "date": "2026-12-19",
+    "thumb": "/images/blog/rose-grimpante-pergola.webp",
+    "pilier_id": "terrasse",
+    "secondaire_slug": "pergola-jardin-plantes-grimpantes"
+  },
+  {
     "slug": "store-pergola-motorise",
     "titre": "Store pergola motorisé : prix, avantages et installation en 2026",
     "categorie": "Stores",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/brise-vue-pergola-jardins.webp",
     "pilier_id": "stores",
     "secondaire_slug": "brise-vue-pergola"
-  },
-  {
-    "slug": "pergola-bioclimatique-installation-soi-meme",
-    "titre": "Installer une pergola bioclimatique soi-même : est-ce possible ?",
-    "categorie": "Bioclimatique",
-    "description": "Peut-on installer une pergola bioclimatique soi-même ? Découvrez les réponses à vos questions : compétences requises, permis, coûts, risques et alternatives. Guide complet 2024.",
-    "date": "2026-10-12",
-    "thumb": "/images/blog/pergola-bioclimatique-installation-soi-meme.webp",
-    "pilier_id": "bioclimatique",
-    "secondaire_slug": "pergola-bioclimatique-4x3"
   }
 ]
