@@ -1,5 +1,15 @@
 [
   {
+    "slug": "assurance-pergola-declaration",
+    "titre": "Assurance pergola : faut-il la déclarer ? Guide complet",
+    "categorie": "Réglementation",
+    "description": "Découvrez si vous devez déclarer votre pergola à votre assurance habitation. Explications claires sur l'assurance pergola déclaration, les obligations légales et les risques.",
+    "date": "2026-12-19",
+    "thumb": "/images/blog/assurance-pergola-declaration.webp",
+    "pilier_id": "installation",
+    "secondaire_slug": "permis-construire-pergola"
+  },
+  {
     "slug": "pergola-neige-poids-resistance",
     "titre": "Pergola neige résistance : comment Thomas a choisi la bonne structure en Savoie",
     "categorie": "Conseils",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/budget-pergola-france.webp",
     "pilier_id": "prix",
     "secondaire_slug": "devis-pergola"
-  },
-  {
-    "slug": "pergola-bioclimatique-hiver",
-    "titre": "Pergola bioclimatique en hiver : 8 astuces pour l'utiliser toute l'année",
-    "categorie": "Bioclimatique",
-    "description": "Pergola bioclimatique hiver : découvrez 8 astuces pour profiter de votre pergola toute l'année. Conseils d'expert pour optimiser son usage en saison froide.",
-    "date": "2026-10-11",
-    "thumb": "/images/blog/pergola-bioclimatique-hiver.webp",
-    "pilier_id": "bioclimatique",
-    "secondaire_slug": "pergola-bioclimatique-4x3"
   }
 ]
