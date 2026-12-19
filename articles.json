@@ -1,5 +1,15 @@
 [
   {
+    "slug": "store-pergola-motorise",
+    "titre": "Store pergola motorisé : prix, avantages et installation en 2026",
+    "categorie": "Stores",
+    "description": "Découvrez tout sur le store pergola motorisé : tarifs actuels, installation facile, avantages concrêts et comparaison avec modèles manuels. Guide complet et objectif.",
+    "date": "2026-12-19",
+    "thumb": "/images/blog/store-pergola-motorise.webp",
+    "pilier_id": "stores",
+    "secondaire_slug": "store-pergola-zip"
+  },
+  {
     "slug": "entretien-pergola-printemps",
     "titre": "Entretien pergola printemps : checklist complète avant les beaux jours",
     "categorie": "Entretien",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-bioclimatique-installation-soi-meme.webp",
     "pilier_id": "bioclimatique",
     "secondaire_slug": "pergola-bioclimatique-4x3"
-  },
-  {
-    "slug": "pergola-plantes-grimpantes-meilleures",
-    "titre": "7 meilleures plantes grimpantes pour pergola en France",
-    "categorie": "Jardin",
-    "description": "Découvrez les 7 meilleures plantes grimpantes pergola France pour créer une oasis ombragée. Conseils de culture, prix et entretien inclus.",
-    "date": "2026-10-12",
-    "thumb": "/images/blog/pergola-plantes-grimpantes-meilleures.webp",
-    "pilier_id": "terrasse",
-    "secondaire_slug": "pergola-jardin-plantes-grimpantes"
   }
 ]
