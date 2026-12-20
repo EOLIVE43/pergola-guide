@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-bois-peindre-lasurer",
+    "titre": "Peindre ou lasurer pergola bois : 8 critères pour choisir",
+    "categorie": "Matériaux",
+    "description": "Peindre ou lasurer pergola bois ? Découvrez 8 critères décisifs pour protéger votre pergola en bois durablement et sans erreur.",
+    "date": "2026-12-20",
+    "thumb": "/images/blog/pergola-bois-peindre-lasurer.webp",
+    "pilier_id": "bois",
+    "secondaire_slug": "entretien-pergola-bois"
+  },
+  {
     "slug": "pergola-aluminium-avantages-inconvenients",
     "titre": "Pergola aluminium : 8 avantages et inconvénients à connaître en 2026",
     "categorie": "Aluminium",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-neige-poids-resistance.webp",
     "pilier_id": "aluminium",
     "secondaire_slug": "pergola-aluminium-adossee"
-  },
-  {
-    "slug": "pergola-cuisine-exterieure-amenager",
-    "titre": "8 étapes pour aménager une cuisine extérieure sous pergola",
-    "categorie": "Jardin",
-    "description": "Découvrez comment aménager une cuisine extérieure pergola en 8 étapes simples. Guide complet pour transformer votre terrasse en espace culinaire convivial.",
-    "date": "2026-10-13",
-    "thumb": "/images/blog/pergola-cuisine-exterieure-amenager.webp",
-    "pilier_id": "terrasse",
-    "secondaire_slug": "pergola-cuisine-exterieure"
   }
 ]
