@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 16:48:09 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:30:13 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola rustique campagne : comment Isabelle a transformé sa terrasse pour 4…</title>
+      <link>https://pergola-guide.fr/blog/pergola-rustique-campagne.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-rustique-campagne.html</guid>
+      <description>Pergola rustique campagne : étude de cas réaliste en Dordogne. Budget, matériaux bois, étapes et résultats concrets d'une installation DIY réussie. Inspirez-vous !</description>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Style</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Store pergola motorisé : 8 points clés avant d'acheter</title>
       <link>https://pergola-guide.fr/blog/store-pergola-motorise.html</link>
@@ -176,15 +185,6 @@
       <description>Étude de cas réelle : Thomas opte pour une pergola aluminium 4x3 en Savoie face à 80 cm de neige annuels. Budget, matériaux et résultats vérifiés.</description>
       <pubDate>Fri, 18 Dec 2026 08:00:00 +0100</pubDate>
       <category>Conseils</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Entretien pergola aluminium : guide complet pour 10 ans de durabilité</title>
-      <link>https://pergola-guide.fr/blog/pergola-aluminium-entretien.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-aluminium-entretien.html</guid>
-      <description>Découvrez comment entretenir sa pergola en aluminium : nettoyage, traitement, protection et conseils d'experts pour préserver votre structure 10 ans minimum.</description>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Aluminium</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>

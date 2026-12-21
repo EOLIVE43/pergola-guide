@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-rustique-campagne",
+    "titre": "Pergola rustique campagne : comment Isabelle a transformé sa terrasse pour 4…",
+    "categorie": "Style",
+    "description": "Pergola rustique campagne : étude de cas réaliste en Dordogne. Budget, matériaux bois, étapes et résultats concrets d'une installation DIY réussie. Inspirez-vous !",
+    "date": "2026-12-21",
+    "thumb": "/images/blog/pergola-rustique-campagne.webp",
+    "pilier_id": "bois",
+    "secondaire_slug": "pergola-bois-douglas"
+  },
+  {
     "slug": "store-pergola-motorise",
     "titre": "Store pergola motorisé : 8 points clés avant d'acheter",
     "categorie": "Stores",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-aluminium-entretien.webp",
     "pilier_id": "aluminium",
     "secondaire_slug": "pergola-aluminium-sur-mesure"
-  },
-  {
-    "slug": "pergola-piscine-amenagement",
-    "titre": "Pergola piscine aménagement : 5 idées pour transformer votre espace",
-    "categorie": "Jardin",
-    "description": "Pergola piscine aménagement : guide complet des styles, matériaux, prix et conseils pour créer votre espace de détente au bord de l'eau. Découvrez 5 solutions.",
-    "date": "2026-10-13",
-    "thumb": "/images/blog/pergola-piscine-amenagement.webp",
-    "pilier_id": "terrasse",
-    "secondaire_slug": "pergola-piscine"
   }
 ]
