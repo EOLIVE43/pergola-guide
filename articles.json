@@ -1,6 +1,16 @@
 [
   {
     "slug": "store-pergola-motorise",
+    "titre": "Store pergola motorisé : 8 points clés avant d'acheter",
+    "categorie": "Stores",
+    "description": "Découvrez tout sur le store pergola motorisé : prix, avantages, installation et 8 conseils essentiels pour bien choisir votre système d'occultation automatique.",
+    "date": "2026-12-21",
+    "thumb": "/images/blog/store-pergola-motorise.webp",
+    "pilier_id": "stores",
+    "secondaire_slug": "store-pergola-zip"
+  },
+  {
+    "slug": "store-pergola-motorise",
     "titre": "Store pergola motorisé : 8 points clés avant d'investir",
     "categorie": "Stores",
     "description": "Store pergola motorisé : découvrez les 8 critères essentiels pour choisir le bon équipement, ses avantages réels et les prix 2026 en France.",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-terrasse-bois-composite.webp",
     "pilier_id": "installation",
     "secondaire_slug": "pergola-terrasse-bois"
-  },
-  {
-    "slug": "budget-pergola-france",
-    "titre": "Budget pergola France 2026 : combien vraiment prévoir ?",
-    "categorie": "Prix",
-    "description": "Quel budget pergola France 2026 ? Découvrez les tarifs réels des pergolas bois, bioclimatiques et pas chères. Guide complet avec prix et conseils pour bien investir.",
-    "date": "2026-10-14",
-    "thumb": "/images/blog/budget-pergola-france.webp",
-    "pilier_id": "prix",
-    "secondaire_slug": "devis-pergola"
   }
 ]
