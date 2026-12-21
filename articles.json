@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-japonaise-zen",
+    "titre": "Pergola japonaise zen jardin : style traditionnel ou moderne ?",
+    "categorie": "Style",
+    "description": "Découvrez comment créer une pergola japonaise zen dans votre jardin. Comparatif complet entre styles traditionnels et modernes pour choisir votre espace zen idéal.",
+    "date": "2026-12-21",
+    "thumb": "/images/blog/pergola-japonaise-zen.webp",
+    "pilier_id": "bois",
+    "secondaire_slug": "pergola-bois-exotique"
+  },
+  {
     "slug": "store-pergola-motorise",
     "titre": "Store pergola motorisé : 8 points clés avant d'acheter",
     "categorie": "Stores",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-pas-cher-bonne-qualite.webp",
     "pilier_id": "prix",
     "secondaire_slug": "pergola-pas-cher"
-  },
-  {
-    "slug": "pergola-terrasse-bois-composite",
-    "titre": "Pergola terrasse bois composite : comment bien la fixer ?",
-    "categorie": "Installation",
-    "description": "Pergola terrasse bois composite : guide complet de fixation, installation sur plots ou mur, prix et conseils pratiques pour une pose durable.",
-    "date": "2026-10-14",
-    "thumb": "/images/blog/pergola-terrasse-bois-composite.webp",
-    "pilier_id": "installation",
-    "secondaire_slug": "pergola-terrasse-bois"
   }
 ]
