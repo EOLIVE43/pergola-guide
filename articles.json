@@ -1,5 +1,15 @@
 [
   {
+    "slug": "store-pergola-motorise",
+    "titre": "Store pergola motorisé : 8 points clés avant d'investir",
+    "categorie": "Stores",
+    "description": "Store pergola motorisé : découvrez les 8 critères essentiels pour choisir le bon équipement, ses avantages réels et les prix 2026 en France.",
+    "date": "2026-12-21",
+    "thumb": "/images/blog/store-pergola-motorise.webp",
+    "pilier_id": "stores",
+    "secondaire_slug": "store-pergola-zip"
+  },
+  {
     "slug": "pergola-rustique-campagne",
     "titre": "Pergola rustique campagne : comment Isabelle a transformé sa terrasse pour 4…",
     "categorie": "Style",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/budget-pergola-france.webp",
     "pilier_id": "prix",
     "secondaire_slug": "devis-pergola"
-  },
-  {
-    "slug": "pergola-aluminium-entretien",
-    "titre": "Entretien pergola aluminium : nettoyage simple ou traitement annuel ?",
-    "categorie": "Aluminium",
-    "description": "Entretien pergola aluminium : découvrez si un simple nettoyage suffit ou si un traitement annuel est nécessaire. Comparatif complet et conseils pratiques.",
-    "date": "2026-10-13",
-    "thumb": "/images/blog/pergola-aluminium-entretien.webp",
-    "pilier_id": "aluminium",
-    "secondaire_slug": "pergola-aluminium-sur-mesure"
   }
 ]
