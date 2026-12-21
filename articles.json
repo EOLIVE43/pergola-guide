@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-bois-exotique-avantages",
+    "titre": "Pergola bois exotique : 8 vérités sur ipé, teck et cumaru",
+    "categorie": "Matériaux",
+    "description": "Pergola bois exotique : comparez ipé, teck et cumaru. Découvrez durabilité, prix et entretien. 8 points clés pour choisir votre pergola en bois.",
+    "date": "2026-12-21",
+    "thumb": "/images/blog/pergola-bois-exotique-avantages.webp",
+    "pilier_id": "bois",
+    "secondaire_slug": "pergola-bois-exotique"
+  },
+  {
     "slug": "pergola-plantes-grimpantes-meilleures",
     "titre": "Les 10 meilleures plantes grimpantes pergola France : guide complet 2024",
     "categorie": "Jardin",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-mur-parpaing-fixer.webp",
     "pilier_id": "installation",
     "secondaire_slug": "fixation-pergola-mur"
-  },
-  {
-    "slug": "pergola-toit-verre-securit",
-    "titre": "Pergola toit verre feuilleté automne : sécurité maximale avant l'hiver",
-    "categorie": "Toiture",
-    "description": "Découvrez pourquoi le verre feuilleté est essentiel pour votre pergola en automne 2026. Sécurité, durabilité et esthétique : le guide complet avant les intempéries hivernales.",
-    "date": "2026-10-13",
-    "thumb": "/images/blog/pergola-toit-verre-securit.webp",
-    "pilier_id": "toiture",
-    "secondaire_slug": "pergola-toit-verre"
   }
 ]
