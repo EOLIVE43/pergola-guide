@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-neige-poids-resistance",
+    "titre": "Pergola neige résistance : 8 structures qui tiennent bon l'hiver",
+    "categorie": "Conseils",
+    "description": "Pergola neige résistance : découvrez les 8 structures les plus robustes face à l'hiver. Aluminium, acier, bois traité… quel modèle choisir pour supporter le poids de la neige ?",
+    "date": "2026-12-22",
+    "thumb": "/images/blog/pergola-neige-poids-resistance.webp",
+    "pilier_id": "aluminium",
+    "secondaire_slug": "pergola-aluminium-adossee"
+  },
+  {
     "slug": "store-pergola-zip-avantages",
     "titre": "Store zip pergola : 5 avantages essentiels avant l'hiver 2026",
     "categorie": "Stores",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-3x3-idees-amenagement.webp",
     "pilier_id": "dimensions",
     "secondaire_slug": "pergola-3x3"
-  },
-  {
-    "slug": "pergola-chauffage-infrarouge",
-    "titre": "Chauffage infrarouge pergola : 8 clés pour confort et économies",
-    "categorie": "Jardin",
-    "description": "Découvrez comment un chauffage infrarouge pergola optimise votre confort extérieur tout en réduisant les coûts énergétiques. 8 conseils essentiels pour bien choisir.",
-    "date": "2026-10-15",
-    "thumb": "/images/blog/pergola-chauffage-infrarouge.webp",
-    "pilier_id": "terrasse",
-    "secondaire_slug": "pergola-chauffage"
   }
 ]
