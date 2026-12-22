@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:26:25 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:22:08 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Déclaration préalable pour une pergola : étapes et conseils</title>
+      <link>https://pergola-guide.fr/blog/pergola-declaration-prealable-comment.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-declaration-prealable-comment.html</guid>
+      <description>Découvrez comment remplir une déclaration préalable pergola en 8 étapes essentielles. Guide complet avec conseils d'experts et pièges à éviter pour votre installation.</description>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Installation</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Fixer une pergola sur dalle béton : retour d'expérience d'un propriétaire…</title>
       <link>https://pergola-guide.fr/blog/pergola-dalle-beton-fixer.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez 8 variétés de rose grimpante pergola à cultiver : Pierre de Ronsard, Iceberg, Ilse Krohn... Conseils experts pour bien choisir et cultiver vos roses.</description>
       <pubDate>Sat, 19 Dec 2026 08:00:00 +0100</pubDate>
       <category>Jardin</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Store pergola motorisé : prix, avantages et installation en 2026</title>
-      <link>https://pergola-guide.fr/blog/store-pergola-motorise.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/store-pergola-motorise.html</guid>
-      <description>Découvrez tout sur le store pergola motorisé : tarifs actuels, installation facile, avantages concrêts et comparaison avec modèles manuels. Guide complet et objectif.</description>
-      <pubDate>Sat, 19 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Stores</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>

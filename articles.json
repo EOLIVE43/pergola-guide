@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-declaration-prealable-comment",
+    "titre": "Déclaration préalable pour une pergola : étapes et conseils",
+    "categorie": "Installation",
+    "description": "Découvrez comment remplir une déclaration préalable pergola en 8 étapes essentielles. Guide complet avec conseils d'experts et pièges à éviter pour votre installation.",
+    "date": "2026-12-22",
+    "thumb": "/images/blog/pergola-declaration-prealable-comment.webp",
+    "pilier_id": "installation",
+    "secondaire_slug": "declaration-prealable-pergola"
+  },
+  {
     "slug": "pergola-dalle-beton-fixer",
     "titre": "Fixer une pergola sur dalle béton : retour d'expérience d'un propriétaire…",
     "categorie": "Installation",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/quelle-essence-bois-pergola.webp",
     "pilier_id": "bois",
     "secondaire_slug": "pergola-bois-douglas"
-  },
-  {
-    "slug": "pergola-fer-forge-avantages",
-    "titre": "Pergola fer forgé ou bois : lequel choisir en 2025 ?",
-    "categorie": "Matériaux",
-    "description": "Pergola fer forgé avantages vs bois : comparatif complet sur style, durabilité et entretien. Découvrez la meilleure option pour votre terrasse.",
-    "date": "2026-10-14",
-    "thumb": "/images/blog/pergola-fer-forge-avantages.webp",
-    "pilier_id": "bois",
-    "secondaire_slug": "pergola-bois-sur-mesure"
   }
 ]
