@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:58:18 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:14:27 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Nettoyage pergola Kärcher en hiver : guide sécurité 2026</title>
+      <link>https://pergola-guide.fr/blog/nettoyage-pergola-karcher.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/nettoyage-pergola-karcher.html</guid>
+      <description>Nettoyage pergola Kärcher : peut-on vraiment utiliser un nettoyeur haute pression ? Conseils hivernaux et précautions essentielles pour votre pergola bois en décembre 2026.</description>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Entretien</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Glycine pergola entretien : le retour d'expérience d'une famille à Toulouse</title>
       <link>https://pergola-guide.fr/blog/glycine-pergola-entretien.html</link>
@@ -176,15 +185,6 @@
       <description>Préparez votre pergola au printemps avec notre checklist complète d'entretien. Découvrez les 3 actions prioritaires à faire avant mars pour protéger votre pergola bois.</description>
       <pubDate>Sat, 19 Dec 2026 08:00:00 +0100</pubDate>
       <category>Entretien</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola bois exotique : ipé, teck, cumaru – quel bois choisir ?</title>
-      <link>https://pergola-guide.fr/blog/pergola-bois-exotique-avantages.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-bois-exotique-avantages.html</guid>
-      <description>Pergola bois exotique : comparez ipé, teck et cumaru. Guide complet des caractéristiques, prix, durabilité et installation de votre pergola en bois exotique.</description>
-      <pubDate>Sat, 19 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Matériaux</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>

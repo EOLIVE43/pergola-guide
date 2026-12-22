@@ -1,5 +1,15 @@
 [
   {
+    "slug": "nettoyage-pergola-karcher",
+    "titre": "Nettoyage pergola Kärcher en hiver : guide sécurité 2026",
+    "categorie": "Entretien",
+    "description": "Nettoyage pergola Kärcher : peut-on vraiment utiliser un nettoyeur haute pression ? Conseils hivernaux et précautions essentielles pour votre pergola bois en décembre 2026.",
+    "date": "2026-12-22",
+    "thumb": "/images/blog/nettoyage-pergola-karcher.webp",
+    "pilier_id": "bois",
+    "secondaire_slug": "entretien-pergola-bois"
+  },
+  {
     "slug": "glycine-pergola-entretien",
     "titre": "Glycine pergola entretien : le retour d'expérience d'une famille à Toulouse",
     "categorie": "Jardin",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/store-pergola-motorise.webp",
     "pilier_id": "stores",
     "secondaire_slug": "store-pergola-zip"
-  },
-  {
-    "slug": "pergola-pas-cher-bonne-qualite",
-    "titre": "Pergola pas cher bonne qualité : nos 8 conseils pour bien choisir",
-    "categorie": "Prix",
-    "description": "Vous cherchez une pergola pas cher sans sacrifier la qualité ? Découvrez nos conseils pour trouver le bon rapport qualité-prix et éviter les pièges d'achat.",
-    "date": "2026-10-14",
-    "thumb": "/images/blog/pergola-pas-cher-bonne-qualite.webp",
-    "pilier_id": "prix",
-    "secondaire_slug": "pergola-pas-cher"
   }
 ]
