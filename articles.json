@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-dalle-beton-fixer",
+    "titre": "Fixer une pergola sur dalle béton : retour d'expérience d'un propriétaire…",
+    "categorie": "Installation",
+    "description": "Comment fixer une pergola sur une dalle béton ? Découvrez le projet concret d'un propriétaire à Lyon : installation, budget réel (8 500 €), et conseils pour réussir votre fixation pergola.",
+    "date": "2026-12-22",
+    "thumb": "/images/blog/pergola-dalle-beton-fixer.webp",
+    "pilier_id": "installation",
+    "secondaire_slug": "pergola-dalle-beton"
+  },
+  {
     "slug": "nettoyage-pergola-karcher",
     "titre": "Nettoyage pergola Kärcher en hiver : guide sécurité 2026",
     "categorie": "Entretien",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-fer-forge-avantages.webp",
     "pilier_id": "bois",
     "secondaire_slug": "pergola-bois-sur-mesure"
-  },
-  {
-    "slug": "store-pergola-motorise",
-    "titre": "Store pergola motorisé : le retour d'expérience d'une famille en Île-de-France",
-    "categorie": "Stores",
-    "description": "Store pergola motorisé : découvrez le projet concret d'une famille francilienne. Budget, installation, prix 2026 et avantages réels d'une pergola motorisée.",
-    "date": "2026-10-14",
-    "thumb": "/images/blog/store-pergola-motorise.webp",
-    "pilier_id": "stores",
-    "secondaire_slug": "store-pergola-zip"
   }
 ]

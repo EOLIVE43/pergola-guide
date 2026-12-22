@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:14:27 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:26:25 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Fixer une pergola sur dalle béton : retour d'expérience d'un propriétaire…</title>
+      <link>https://pergola-guide.fr/blog/pergola-dalle-beton-fixer.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-dalle-beton-fixer.html</guid>
+      <description>Comment fixer une pergola sur une dalle béton ? Découvrez le projet concret d'un propriétaire à Lyon : installation, budget réel (8 500 €), et conseils pour réussir votre fixation pergola.</description>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Installation</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Nettoyage pergola Kärcher en hiver : guide sécurité 2026</title>
       <link>https://pergola-guide.fr/blog/nettoyage-pergola-karcher.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez tout sur le store pergola motorisé : tarifs actuels, installation facile, avantages concrêts et comparaison avec modèles manuels. Guide complet et objectif.</description>
       <pubDate>Sat, 19 Dec 2026 08:00:00 +0100</pubDate>
       <category>Stores</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Entretien pergola printemps : checklist complète avant les beaux jours</title>
-      <link>https://pergola-guide.fr/blog/entretien-pergola-printemps.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/entretien-pergola-printemps.html</guid>
-      <description>Préparez votre pergola au printemps avec notre checklist complète d'entretien. Découvrez les 3 actions prioritaires à faire avant mars pour protéger votre pergola bois.</description>
-      <pubDate>Sat, 19 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Entretien</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
