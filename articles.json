@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-adossee-mur-mitoyen",
+    "titre": "Pergola adossée mur mitoyen : 7 vérifications essentielles avant travaux",
+    "categorie": "Réglementation",
+    "description": "Pergola adossée mur mitoyen : découvrez les vérifications légales, les droits du voisin et les démarches administratives indispensables avant installation.",
+    "date": "2026-12-22",
+    "thumb": "/images/blog/pergola-adossee-mur-mitoyen.webp",
+    "pilier_id": "installation",
+    "secondaire_slug": "fixation-pergola-mur"
+  },
+  {
     "slug": "pergola-neige-poids-resistance",
     "titre": "Pergola neige résistance : comment choisir la bonne structure ?",
     "categorie": "Conseils",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/budget-pergola-france.webp",
     "pilier_id": "prix",
     "secondaire_slug": "devis-pergola"
-  },
-  {
-    "slug": "rose-grimpante-pergola",
-    "titre": "Rose grimpante pergola : quelles variétés planter en automne 2026 ?",
-    "categorie": "Jardin",
-    "description": "Découvrez les meilleures variétés de rose grimpante pour votre pergola. Guide complet automne 2026 : plantation, sélection, soins et timing optimal avant l'hiver.",
-    "date": "2026-10-15",
-    "thumb": "/images/blog/rose-grimpante-pergola.webp",
-    "pilier_id": "terrasse",
-    "secondaire_slug": "pergola-jardin-plantes-grimpantes"
   }
 ]
