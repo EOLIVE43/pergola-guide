@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-neige-poids-resistance",
+    "titre": "Pergola neige résistance : comment choisir la bonne structure ?",
+    "categorie": "Conseils",
+    "description": "Découvrez comment évaluer la pergola neige résistance. Guide complet des structures, charges supportées et critères de choix pour l'hiver en France.",
+    "date": "2026-12-22",
+    "thumb": "/images/blog/pergola-neige-poids-resistance.webp",
+    "pilier_id": "aluminium",
+    "secondaire_slug": "pergola-aluminium-adossee"
+  },
+  {
     "slug": "nettoyage-pergola-karcher",
     "titre": "Nettoyage pergola Kärcher : mode d'emploi complet et sans risque",
     "categorie": "Entretien",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/rose-grimpante-pergola.webp",
     "pilier_id": "terrasse",
     "secondaire_slug": "pergola-jardin-plantes-grimpantes"
-  },
-  {
-    "slug": "quelle-essence-bois-pergola",
-    "titre": "Quelle essence de bois choisir pour votre pergola ? Le guide complet 2026",
-    "categorie": "Matériaux",
-    "description": "Découvrez les meilleures essences de bois pour une pergola durable. Comparatif complet : Douglas, mélèze, acacia. Conseils d'experts pergolas France.",
-    "date": "2026-10-14",
-    "thumb": "/images/blog/quelle-essence-bois-pergola.webp",
-    "pilier_id": "bois",
-    "secondaire_slug": "pergola-bois-douglas"
   }
 ]
