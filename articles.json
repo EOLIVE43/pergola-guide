@@ -1,5 +1,15 @@
 [
   {
+    "slug": "store-pergola-zip-avantages",
+    "titre": "Store zip pergola : 5 avantages essentiels avant l'hiver 2026",
+    "categorie": "Stores",
+    "description": "Découvrez les avantages du store zip pergola pour protéger votre terrasse du vent hivernal. Guide complet 2026 avec budget et planning d'installation.",
+    "date": "2026-12-22",
+    "thumb": "/images/blog/store-pergola-zip-avantages.webp",
+    "pilier_id": "stores",
+    "secondaire_slug": "store-pergola-zip"
+  },
+  {
     "slug": "installer-pergola-weekend",
     "titre": "Installer pergola en un week-end : 8 étapes pour réussir",
     "categorie": "Installation",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-chauffage-infrarouge.webp",
     "pilier_id": "terrasse",
     "secondaire_slug": "pergola-chauffage"
-  },
-  {
-    "slug": "pergola-dalle-beton-fixer",
-    "titre": "8 étapes pour fixer pergola dalle béton sans erreur",
-    "categorie": "Installation",
-    "description": "Découvrez comment fixer pergola dalle béton efficacement. 8 étapes essentielles pour une installation pergola durable et sécurisée sur terrasse.",
-    "date": "2026-10-15",
-    "thumb": "/images/blog/pergola-dalle-beton-fixer.webp",
-    "pilier_id": "installation",
-    "secondaire_slug": "pergola-dalle-beton"
   }
 ]
