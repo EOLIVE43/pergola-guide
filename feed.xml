@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:19:20 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:18:59 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Installer pergola en un week-end : 8 étapes pour réussir</title>
+      <link>https://pergola-guide.fr/blog/installer-pergola-weekend.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/installer-pergola-weekend.html</guid>
+      <description>Découvrez comment installer une pergola en un week-end. Guide complet avec 8 étapes, conseils de fixation et poses faciles pour votre terrasse.</description>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Installation</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola adossée mur mitoyen : 7 vérifications essentielles avant travaux</title>
       <link>https://pergola-guide.fr/blog/pergola-adossee-mur-mitoyen.html</link>
@@ -176,15 +185,6 @@
       <description>Pergola adossée mur mitoyen : découvrez les 7 points critiques à vérifier avant installation. Réglementation, droits du voisin, permis, assurance. Guide complet 2024.</description>
       <pubDate>Sun, 20 Dec 2026 08:00:00 +0100</pubDate>
       <category>Réglementation</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola bois résistante intempéries : comment Marc a sécurisé sa terrasse en…</title>
-      <link>https://pergola-guide.fr/blog/pergola-bois-resistante-intemperies.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-bois-resistante-intemperies.html</guid>
-      <description>Découvrez comment rendre une pergola bois résistante aux intempéries. Cas concret en Normandie : solutions, budget réel 2026 et 5 ans de durabilité garantis.</description>
-      <pubDate>Sun, 20 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Matériaux</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
