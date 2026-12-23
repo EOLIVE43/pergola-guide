@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 11:19:00 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:00:41 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola piscine aménagement : 8 questions essentielles pour réussir</title>
+      <link>https://pergola-guide.fr/blog/pergola-piscine-amenagement.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-piscine-amenagement.html</guid>
+      <description>Découvrez nos réponses claires sur la pergola piscine aménagement : styles, matériaux, réglementation, coûts et conseils pratiques pour transformer votre espace aquatique.</description>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Jardin</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Aménager une cuisine extérieure sous pergola : le guide complet 2024</title>
       <link>https://pergola-guide.fr/blog/pergola-cuisine-exterieure-amenager.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez les meilleures plantes grimpantes pergola France : variétés rustiques, conseils de plantation, entretien. Guide complet pour transformer votre jardin.</description>
       <pubDate>Sun, 20 Dec 2026 08:00:00 +0100</pubDate>
       <category>Jardin</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Peindre ou lasurer pergola bois : 8 critères pour choisir</title>
-      <link>https://pergola-guide.fr/blog/pergola-bois-peindre-lasurer.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-bois-peindre-lasurer.html</guid>
-      <description>Peindre ou lasurer pergola bois ? Découvrez 8 critères décisifs pour protéger votre pergola en bois durablement et sans erreur.</description>
-      <pubDate>Sun, 20 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Matériaux</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
