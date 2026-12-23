@@ -1,6 +1,16 @@
 [
   {
     "slug": "pergola-dalle-beton-fixer",
+    "titre": "Fixer pergola dalle béton : 8 étapes pour une pose sécurisée",
+    "categorie": "Installation",
+    "description": "Découvrez comment fixer une pergola sur dalle béton en 8 étapes essentielles. Guide complet de fixation pergola : matériel, technique et erreurs à éviter.",
+    "date": "2026-12-23",
+    "thumb": "/images/blog/pergola-dalle-beton-fixer.webp",
+    "pilier_id": "installation",
+    "secondaire_slug": "pergola-dalle-beton"
+  },
+  {
+    "slug": "pergola-dalle-beton-fixer",
     "titre": "Fixer une pergola sur dalle béton : le retour d'expérience de Thomas à Toulouse",
     "categorie": "Installation",
     "description": "Comment fixer pergola dalle béton ? Découvrez le cas concret de Thomas : budget réel (8 500€), étapes, pièges et 6 conseils pour réussir votre installation pergola sans erreur.",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-toute-saison-amenager.webp",
     "pilier_id": "bioclimatique",
     "secondaire_slug": "lames-orientables-pergola"
-  },
-  {
-    "slug": "pergola-terrasse-bois-composite",
-    "titre": "Pergola terrasse bois composite : 8 clés pour une fixation réussie",
-    "categorie": "Installation",
-    "description": "Pergola terrasse bois composite : découvrez les 8 règles essentielles de fixation et d'installation pour sécuriser votre structure dès le départ.",
-    "date": "2026-10-16",
-    "thumb": "/images/blog/pergola-terrasse-bois-composite.webp",
-    "pilier_id": "installation",
-    "secondaire_slug": "pergola-terrasse-bois"
   }
 ]
