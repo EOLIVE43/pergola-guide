@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 17:48:58 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:52:24 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>8 avantages de la pergola toit verre feuilleté pour votre terrasse</title>
+      <link>https://pergola-guide.fr/blog/pergola-toit-verre-securit.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-toit-verre-securit.html</guid>
+      <description>Découvrez les 8 principaux avantages d'une pergola toit verre feuilleté : sécurité, luminosité, isolation thermique et esthétique. Guide complet pour votre terrasse.</description>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Toiture</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola 4x4 jardin : petits ou grands espaces ?</title>
       <link>https://pergola-guide.fr/blog/pergola-4x4-jardin-spacieux.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez comment créer une pergola japonaise zen dans votre jardin. Comparatif complet entre styles traditionnels et modernes pour choisir votre espace zen idéal.</description>
       <pubDate>Mon, 21 Dec 2026 08:00:00 +0100</pubDate>
       <category>Style</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Store pergola motorisé : 8 points clés avant d'acheter</title>
-      <link>https://pergola-guide.fr/blog/store-pergola-motorise.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/store-pergola-motorise.html</guid>
-      <description>Découvrez tout sur le store pergola motorisé : prix, avantages, installation et 8 conseils essentiels pour bien choisir votre système d'occultation automatique.</description>
-      <pubDate>Mon, 21 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Stores</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
