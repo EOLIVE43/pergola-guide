@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:06:39 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:57:11 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Devis pergola artisan : 8 questions pour un prix juste</title>
+      <link>https://pergola-guide.fr/blog/devis-pergola-artisan.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/devis-pergola-artisan.html</guid>
+      <description>Comment obtenir un bon devis pergola auprès d'un artisan ? Découvrez nos réponses aux 8 questions essentielles pour évaluer le prix réel de votre pergola en bois ou bioclimatique.</description>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Prix</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Nettoyage pergola Kärcher en hiver : les précautions essentielles avant les…</title>
       <link>https://pergola-guide.fr/blog/nettoyage-pergola-karcher.html</link>
@@ -176,15 +185,6 @@
       <description>Store pergola motorisé : découvrez les 8 critères essentiels pour choisir le bon équipement, ses avantages réels et les prix 2026 en France.</description>
       <pubDate>Mon, 21 Dec 2026 08:00:00 +0100</pubDate>
       <category>Stores</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola rustique campagne : comment Isabelle a transformé sa terrasse pour 4…</title>
-      <link>https://pergola-guide.fr/blog/pergola-rustique-campagne.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-rustique-campagne.html</guid>
-      <description>Pergola rustique campagne : étude de cas réaliste en Dordogne. Budget, matériaux bois, étapes et résultats concrets d'une installation DIY réussie. Inspirez-vous !</description>
-      <pubDate>Mon, 21 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Style</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
