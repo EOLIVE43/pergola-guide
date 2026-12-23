@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-4x4-jardin-spacieux",
+    "titre": "Pergola 4x4 jardin : petits ou grands espaces ?",
+    "categorie": "Dimensions",
+    "description": "Pergola 4x4 jardin : comparez petits espaces vs grande terrasse. Découvrez quelle solution choisir selon vos besoins et votre budget.",
+    "date": "2026-12-23",
+    "thumb": "/images/blog/pergola-4x4-jardin-spacieux.webp",
+    "pilier_id": "dimensions",
+    "secondaire_slug": "pergola-4x4"
+  },
+  {
     "slug": "devis-pergola-artisan",
     "titre": "Devis pergola artisan : 8 questions pour un prix juste",
     "categorie": "Prix",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-3x3-idees-amenagement.webp",
     "pilier_id": "dimensions",
     "secondaire_slug": "pergola-3x3"
-  },
-  {
-    "slug": "pergola-japonaise-zen",
-    "titre": "7 secrets pour créer une pergola japonaise zen dans son jardin",
-    "categorie": "Style",
-    "description": "Découvrez 7 secrets pour réussir votre pergola japonaise zen jardin. Conseils d'aménagement, matériaux, styles et erreurs à éviter pour un espace de détente authentique.",
-    "date": "2026-10-16",
-    "thumb": "/images/blog/pergola-japonaise-zen.webp",
-    "pilier_id": "bois",
-    "secondaire_slug": "pergola-bois-exotique"
   }
 ]
