@@ -1,5 +1,15 @@
 [
   {
+    "slug": "nettoyage-pergola-karcher",
+    "titre": "Nettoyage pergola Kärcher en hiver : les précautions essentielles avant les…",
+    "categorie": "Entretien",
+    "description": "Nettoyage pergola Kärcher : conseils et précautions pour l'hiver 2026. Découvrez comment nettoyer votre pergola bois sans l'endommager avant les gelées. Guide pratique.",
+    "date": "2026-12-23",
+    "thumb": "/images/blog/nettoyage-pergola-karcher.webp",
+    "pilier_id": "bois",
+    "secondaire_slug": "entretien-pergola-bois"
+  },
+  {
     "slug": "pergola-dalle-beton-fixer",
     "titre": "Fixer pergola dalle béton : 8 étapes pour une pose sécurisée",
     "categorie": "Installation",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-adossee-mur-mitoyen.webp",
     "pilier_id": "installation",
     "secondaire_slug": "fixation-pergola-mur"
-  },
-  {
-    "slug": "pergola-toute-saison-amenager",
-    "titre": "Pergola 4 saisons aménagement : 9 astuces pour en profiter toute l'année",
-    "categorie": "Aménagement",
-    "description": "Découvrez comment transformer votre pergola 4 saisons aménagement en véritable espace de vie. 9 astuces et produits essentiels pour profiter de votre terrasse 365 jours par an.",
-    "date": "2026-10-16",
-    "thumb": "/images/blog/pergola-toute-saison-amenager.webp",
-    "pilier_id": "bioclimatique",
-    "secondaire_slug": "lames-orientables-pergola"
   }
 ]
