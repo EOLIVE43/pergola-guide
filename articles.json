@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-cuisine-exterieure-amenager",
+    "titre": "Aménager une cuisine extérieure sous pergola : le guide complet 2024",
+    "categorie": "Jardin",
+    "description": "Découvrez comment aménager une cuisine extérieure pergola fonctionnelle et élégante. Plans, équipements, budget, conseils d'expert pour transformer votre jardin.",
+    "date": "2026-12-23",
+    "thumb": "/images/blog/pergola-cuisine-exterieure-amenager.webp",
+    "pilier_id": "terrasse",
+    "secondaire_slug": "pergola-cuisine-exterieure"
+  },
+  {
     "slug": "pergola-neige-poids-resistance",
     "titre": "Pergola neige résistance : 8 structures qui tiennent bon l'hiver",
     "categorie": "Conseils",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-bois-peindre-lasurer.webp",
     "pilier_id": "bois",
     "secondaire_slug": "entretien-pergola-bois"
-  },
-  {
-    "slug": "pergola-3x3-idees-amenagement",
-    "titre": "Pergola 3x3 : 5 idées d'aménagement pour optimiser votre petit espace",
-    "categorie": "Dimensions",
-    "description": "Découvrez comment aménager une pergola 3x3 dans un petit jardin. Idées décoration, mobilier et végétation pour maximiser votre espace extérieur.",
-    "date": "2026-10-15",
-    "thumb": "/images/blog/pergola-3x3-idees-amenagement.webp",
-    "pilier_id": "dimensions",
-    "secondaire_slug": "pergola-3x3"
   }
 ]
