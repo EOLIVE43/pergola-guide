@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:00:14 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:47:19 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Fixer une pergola sur dalle béton : le retour d'expérience de Thomas à Toulouse</title>
+      <link>https://pergola-guide.fr/blog/pergola-dalle-beton-fixer.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-dalle-beton-fixer.html</guid>
+      <description>Comment fixer pergola dalle béton ? Découvrez le cas concret de Thomas : budget réel (8 500€), étapes, pièges et 6 conseils pour réussir votre installation pergola sans erreur.</description>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Installation</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>8 solutions d'éclairage LED pergola à installer en 2026</title>
       <link>https://pergola-guide.fr/blog/pergola-eclairage-led.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez comment fixer pergola dalle béton en hiver 2026. Guide d'installation complet avec délais, budget et erreurs à éviter avant les grands froids.</description>
       <pubDate>Mon, 21 Dec 2026 08:00:00 +0100</pubDate>
       <category>Installation</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola bois exotique : 8 vérités sur ipé, teck et cumaru</title>
-      <link>https://pergola-guide.fr/blog/pergola-bois-exotique-avantages.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-bois-exotique-avantages.html</guid>
-      <description>Pergola bois exotique : comparez ipé, teck et cumaru. Découvrez durabilité, prix et entretien. 8 points clés pour choisir votre pergola en bois.</description>
-      <pubDate>Mon, 21 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Matériaux</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
