@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-dalle-beton-fixer",
+    "titre": "Fixer une pergola sur dalle béton : guide complet étape par étape",
+    "categorie": "Installation",
+    "description": "Découvrez comment fixer pergola dalle béton en toute sécurité. Guide complet avec techniques, matériaux, prix et erreurs à éviter pour une installation durable.",
+    "date": "2026-12-24",
+    "thumb": "/images/blog/pergola-dalle-beton-fixer.webp",
+    "pilier_id": "installation",
+    "secondaire_slug": "pergola-dalle-beton"
+  },
+  {
     "slug": "toiture-pergola-quel-materiau",
     "titre": "Toiture pergola : quel matériau choisir en 2025 ?",
     "categorie": "Toiture",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-toute-saison-amenager.webp",
     "pilier_id": "bioclimatique",
     "secondaire_slug": "lames-orientables-pergola"
-  },
-  {
-    "slug": "pergola-aluminium-bois-comparatif",
-    "titre": "Pergola aluminium vs bois : le choix de Laurent à Toulouse en 2026",
-    "categorie": "Aluminium",
-    "description": "Laurent a comparé pergola aluminium et bois pour sa maison. Découvrez son budget réel (8 500€), les différences de maintenance et son verdict après 6 mois.",
-    "date": "2026-10-18",
-    "thumb": "/images/blog/pergola-aluminium-bois-comparatif.webp",
-    "pilier_id": "aluminium",
-    "secondaire_slug": "pergola-aluminium-adossee"
   }
 ]
