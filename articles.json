@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-bois-autoclave",
+    "titre": "Pergola bois autoclave : comment Marc a durabilisé sa terrasse pour 25 ans",
+    "categorie": "Matériaux",
+    "description": "Pergola bois autoclave : étude de cas réelle. Budget, durée de vie, avantages et maintenance. Découvrez pourquoi ce propriétaire grenoblois a choisi l'autoclave plutôt que le bois massif.",
+    "date": "2026-12-24",
+    "thumb": "/images/blog/pergola-bois-autoclave.webp",
+    "pilier_id": "bois",
+    "secondaire_slug": "pergola-bois-traite"
+  },
+  {
     "slug": "pergola-bioclimatique-hiver",
     "titre": "Pergola bioclimatique en hiver : toile ou lames orientables ?",
     "categorie": "Bioclimatique",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-sur-mesure-avantages.webp",
     "pilier_id": "dimensions",
     "secondaire_slug": "pergola-sur-mesure"
-  },
-  {
-    "slug": "pergola-declaration-prealable-comment",
-    "titre": "Déclaration préalable pergola : comment procéder en 8 étapes",
-    "categorie": "Installation",
-    "description": "Découvrez comment faire une déclaration préalable pergola en 8 étapes simples. Guide complet avec conseils pour l'installation pergola et fixation selon vos besoins.",
-    "date": "2026-10-18",
-    "thumb": "/images/blog/pergola-declaration-prealable-comment.webp",
-    "pilier_id": "installation",
-    "secondaire_slug": "declaration-prealable-pergola"
   }
 ]

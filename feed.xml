@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:38:01 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:32:23 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola bois autoclave : comment Marc a durabilisé sa terrasse pour 25 ans</title>
+      <link>https://pergola-guide.fr/blog/pergola-bois-autoclave.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-bois-autoclave.html</guid>
+      <description>Pergola bois autoclave : étude de cas réelle. Budget, durée de vie, avantages et maintenance. Découvrez pourquoi ce propriétaire grenoblois a choisi l'autoclave plutôt que le bois massif.</description>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Matériaux</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola bioclimatique en hiver : toile ou lames orientables ?</title>
       <link>https://pergola-guide.fr/blog/pergola-bioclimatique-hiver.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez les avantages du store zip pergola pour protéger votre terrasse du vent hivernal. Guide complet 2026 avec budget et planning d'installation.</description>
       <pubDate>Tue, 22 Dec 2026 08:00:00 +0100</pubDate>
       <category>Stores</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Installer pergola en un week-end : 8 étapes pour réussir</title>
-      <link>https://pergola-guide.fr/blog/installer-pergola-weekend.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/installer-pergola-weekend.html</guid>
-      <description>Découvrez comment installer une pergola en un week-end. Guide complet avec 8 étapes, conseils de fixation et poses faciles pour votre terrasse.</description>
-      <pubDate>Tue, 22 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Installation</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
