@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:18:20 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:09:12 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Marques pergola bioclimatique : le choix gagnant d'une famille bordelaise en…</title>
+      <link>https://pergola-guide.fr/blog/pergola-bioclimatique-marques.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-bioclimatique-marques.html</guid>
+      <description>Découvrez comment une famille a sélectionné la meilleure marque de pergola bioclimatique pour son jardin : budget réel, dimensions 6x4, retours chiffrés et conseils pratiques pour 2026.</description>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Bioclimatique</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Quelle taille de pergola choisir pour votre terrasse ? Guide 2026</title>
       <link>https://pergola-guide.fr/blog/quelle-taille-pergola-choisir.html</link>
@@ -176,15 +185,6 @@
       <description>Nettoyage pergola Kärcher : peut-on vraiment utiliser un nettoyeur haute pression ? Conseils hivernaux et précautions essentielles pour votre pergola bois en décembre 2026.</description>
       <pubDate>Tue, 22 Dec 2026 08:00:00 +0100</pubDate>
       <category>Entretien</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Glycine pergola entretien : le retour d'expérience d'une famille à Toulouse</title>
-      <link>https://pergola-guide.fr/blog/glycine-pergola-entretien.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/glycine-pergola-entretien.html</guid>
-      <description>Découvrez comment entretenir une glycine sur pergola : cas concret d'une famille française avec plantation, taille et conseils pratiques pour 2026.</description>
-      <pubDate>Mon, 21 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Jardin</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>

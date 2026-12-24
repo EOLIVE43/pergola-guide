@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-bioclimatique-marques",
+    "titre": "Marques pergola bioclimatique : le choix gagnant d'une famille bordelaise en…",
+    "categorie": "Bioclimatique",
+    "description": "Découvrez comment une famille a sélectionné la meilleure marque de pergola bioclimatique pour son jardin : budget réel, dimensions 6x4, retours chiffrés et conseils pratiques pour 2026.",
+    "date": "2026-12-24",
+    "thumb": "/images/blog/pergola-bioclimatique-marques.webp",
+    "pilier_id": "bioclimatique",
+    "secondaire_slug": "prix-pergola-bioclimatique"
+  },
+  {
     "slug": "quelle-taille-pergola-choisir",
     "titre": "Quelle taille de pergola choisir pour votre terrasse ? Guide 2026",
     "categorie": "Dimensions",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-bioclimatique-vs-classique.webp",
     "pilier_id": "bioclimatique",
     "secondaire_slug": "pergola-bioclimatique-aluminium"
-  },
-  {
-    "slug": "pergola-terrasse-bois-composite",
-    "titre": "Pergola terrasse bois composite : guide complet de fixation",
-    "categorie": "Installation",
-    "description": "Pergola terrasse bois composite : découvrez comment bien fixer votre pergola, les techniques de fixation au mur et sur plots, conseils d'installation et prix.",
-    "date": "2026-10-17",
-    "thumb": "/images/blog/pergola-terrasse-bois-composite.webp",
-    "pilier_id": "installation",
-    "secondaire_slug": "pergola-terrasse-bois"
   }
 ]
