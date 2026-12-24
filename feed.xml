@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:52:24 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:18:20 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Quelle taille de pergola choisir pour votre terrasse ? Guide 2026</title>
+      <link>https://pergola-guide.fr/blog/quelle-taille-pergola-choisir.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/quelle-taille-pergola-choisir.html</guid>
+      <description>Découvrez comment choisir la bonne taille de pergola selon votre terrasse. Conseils, formules et erreurs à éviter pour un aménagement réussi.</description>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Dimensions</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>8 avantages de la pergola toit verre feuilleté pour votre terrasse</title>
       <link>https://pergola-guide.fr/blog/pergola-toit-verre-securit.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez comment entretenir une glycine sur pergola : cas concret d'une famille française avec plantation, taille et conseils pratiques pour 2026.</description>
       <pubDate>Mon, 21 Dec 2026 08:00:00 +0100</pubDate>
       <category>Jardin</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola japonaise zen jardin : style traditionnel ou moderne ?</title>
-      <link>https://pergola-guide.fr/blog/pergola-japonaise-zen.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-japonaise-zen.html</guid>
-      <description>Découvrez comment créer une pergola japonaise zen dans votre jardin. Comparatif complet entre styles traditionnels et modernes pour choisir votre espace zen idéal.</description>
-      <pubDate>Mon, 21 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Style</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>

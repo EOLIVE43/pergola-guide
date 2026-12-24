@@ -1,5 +1,15 @@
 [
   {
+    "slug": "quelle-taille-pergola-choisir",
+    "titre": "Quelle taille de pergola choisir pour votre terrasse ? Guide 2026",
+    "categorie": "Dimensions",
+    "description": "Découvrez comment choisir la bonne taille de pergola selon votre terrasse. Conseils, formules et erreurs à éviter pour un aménagement réussi.",
+    "date": "2026-12-24",
+    "thumb": "/images/blog/quelle-taille-pergola-choisir.webp",
+    "pilier_id": "dimensions",
+    "secondaire_slug": "grande-pergola"
+  },
+  {
     "slug": "pergola-toit-verre-securit",
     "titre": "8 avantages de la pergola toit verre feuilleté pour votre terrasse",
     "categorie": "Toiture",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-terrasse-bois-composite.webp",
     "pilier_id": "installation",
     "secondaire_slug": "pergola-terrasse-bois"
-  },
-  {
-    "slug": "nettoyage-pergola-karcher",
-    "titre": "Nettoyage pergola Kärcher : guide complet et précautions essentielles",
-    "categorie": "Entretien",
-    "description": "Peut-on nettoyer sa pergola au Kärcher ? Découvrez nos conseils, les risques, les précautions et les meilleures pratiques pour un nettoyage sécurisé en 2026.",
-    "date": "2026-10-17",
-    "thumb": "/images/blog/nettoyage-pergola-karcher.webp",
-    "pilier_id": "bois",
-    "secondaire_slug": "entretien-pergola-bois"
   }
 ]
