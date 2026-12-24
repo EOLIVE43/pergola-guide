@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:20:30 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:00:59 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Toiture pergola : quel matériau choisir en 2025 ?</title>
+      <link>https://pergola-guide.fr/blog/toiture-pergola-quel-materiau.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/toiture-pergola-quel-materiau.html</guid>
+      <description>Découvrez les meilleurs matériaux pour votre toiture pergola : verre, polycarbonate, bois, toile. Comparaison prix, durabilité et entretien pour bien choisir.</description>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Toiture</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Store pergola motorisé : installez avant l'hiver 2026</title>
       <link>https://pergola-guide.fr/blog/store-pergola-motorise.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez comment évaluer la pergola neige résistance. Guide complet des structures, charges supportées et critères de choix pour l'hiver en France.</description>
       <pubDate>Tue, 22 Dec 2026 08:00:00 +0100</pubDate>
       <category>Conseils</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Nettoyage pergola Kärcher : mode d'emploi complet et sans risque</title>
-      <link>https://pergola-guide.fr/blog/nettoyage-pergola-karcher.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/nettoyage-pergola-karcher.html</guid>
-      <description>Nettoyer sa pergola au Kärcher : guide pratique avec conseils de sécurité, précautions par matériau et erreurs à éviter pour préserver votre structure.</description>
-      <pubDate>Tue, 22 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Entretien</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>

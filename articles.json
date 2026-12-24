@@ -1,5 +1,15 @@
 [
   {
+    "slug": "toiture-pergola-quel-materiau",
+    "titre": "Toiture pergola : quel matériau choisir en 2025 ?",
+    "categorie": "Toiture",
+    "description": "Découvrez les meilleurs matériaux pour votre toiture pergola : verre, polycarbonate, bois, toile. Comparaison prix, durabilité et entretien pour bien choisir.",
+    "date": "2026-12-24",
+    "thumb": "/images/blog/toiture-pergola-quel-materiau.webp",
+    "pilier_id": "toiture",
+    "secondaire_slug": "pergola-toit-verre"
+  },
+  {
     "slug": "store-pergola-motorise",
     "titre": "Store pergola motorisé : installez avant l'hiver 2026",
     "categorie": "Stores",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-aluminium-bois-comparatif.webp",
     "pilier_id": "aluminium",
     "secondaire_slug": "pergola-aluminium-adossee"
-  },
-  {
-    "slug": "pergola-3x3-idees-amenagement",
-    "titre": "Pergola 3x3 : 7 idées d'aménagement pour créer votre oasis compacte",
-    "categorie": "Dimensions",
-    "description": "Découvrez comment aménager une pergola 3x3 dans un petit espace. 7 solutions décoratives, mobilier adapté et astuces pratiques pour maximiser votre terrasse.",
-    "date": "2026-10-18",
-    "thumb": "/images/blog/pergola-3x3-idees-amenagement.webp",
-    "pilier_id": "dimensions",
-    "secondaire_slug": "pergola-3x3"
   }
 ]
