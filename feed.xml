@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 14:47:16 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:20:30 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Store pergola motorisé : installez avant l'hiver 2026</title>
+      <link>https://pergola-guide.fr/blog/store-pergola-motorise.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/store-pergola-motorise.html</guid>
+      <description>Store pergola motorisé : découvrez les prix, avantages et l'installation avant l'hiver. Guide complet pour protéger votre terrasse dès décembre 2026.</description>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Stores</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Toiture pergola : quel matériau choisir en 2025 ?</title>
       <link>https://pergola-guide.fr/blog/toiture-pergola-quel-materiau.html</link>
@@ -176,15 +185,6 @@
       <description>Nettoyer sa pergola au Kärcher : guide pratique avec conseils de sécurité, précautions par matériau et erreurs à éviter pour préserver votre structure.</description>
       <pubDate>Tue, 22 Dec 2026 08:00:00 +0100</pubDate>
       <category>Entretien</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Déclaration préalable pour une pergola : étapes et conseils</title>
-      <link>https://pergola-guide.fr/blog/pergola-declaration-prealable-comment.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-declaration-prealable-comment.html</guid>
-      <description>Découvrez comment remplir une déclaration préalable pergola en 8 étapes essentielles. Guide complet avec conseils d'experts et pièges à éviter pour votre installation.</description>
-      <pubDate>Tue, 22 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Installation</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>

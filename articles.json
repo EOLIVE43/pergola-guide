@@ -1,5 +1,15 @@
 [
   {
+    "slug": "store-pergola-motorise",
+    "titre": "Store pergola motorisé : installez avant l'hiver 2026",
+    "categorie": "Stores",
+    "description": "Store pergola motorisé : découvrez les prix, avantages et l'installation avant l'hiver. Guide complet pour protéger votre terrasse dès décembre 2026.",
+    "date": "2026-12-24",
+    "thumb": "/images/blog/store-pergola-motorise.webp",
+    "pilier_id": "stores",
+    "secondaire_slug": "store-pergola-zip"
+  },
+  {
     "slug": "toiture-pergola-quel-materiau",
     "titre": "Toiture pergola : quel matériau choisir en 2025 ?",
     "categorie": "Toiture",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-3x3-idees-amenagement.webp",
     "pilier_id": "dimensions",
     "secondaire_slug": "pergola-3x3"
-  },
-  {
-    "slug": "pergola-bioclimatique-hiver",
-    "titre": "Pergola bioclimatique en hiver : comment Laurent utilise la sienne 12…",
-    "categorie": "Bioclimatique",
-    "description": "Cas concret : Laurent a installé une pergola bioclimatique hiver à Toulouse. Découvrez son retour d'expérience, budget réel, et comment l'utiliser toute l'année même en saison froide.",
-    "date": "2026-10-17",
-    "thumb": "/images/blog/pergola-bioclimatique-hiver.webp",
-    "pilier_id": "bioclimatique",
-    "secondaire_slug": "pergola-bioclimatique-4x3"
   }
 ]
