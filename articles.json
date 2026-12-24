@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-bioclimatique-hiver",
+    "titre": "Pergola bioclimatique en hiver : toile ou lames orientables ?",
+    "categorie": "Bioclimatique",
+    "description": "Pergola bioclimatique hiver : découvrez comment choisir entre toile rétractable et lames orientables pour profiter de votre terrasse toute l'année. Comparatif complet 2024.",
+    "date": "2026-12-24",
+    "thumb": "/images/blog/pergola-bioclimatique-hiver.webp",
+    "pilier_id": "bioclimatique",
+    "secondaire_slug": "pergola-bioclimatique-4x3"
+  },
+  {
     "slug": "pergola-dalle-beton-fixer",
     "titre": "Fixer une pergola sur dalle béton : guide complet étape par étape",
     "categorie": "Installation",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-declaration-prealable-comment.webp",
     "pilier_id": "installation",
     "secondaire_slug": "declaration-prealable-pergola"
-  },
-  {
-    "slug": "pergola-toute-saison-amenager",
-    "titre": "Pergola 4 saisons aménagement : 8 astuces pour profiter toute l'année",
-    "categorie": "Aménagement",
-    "description": "Transformer sa pergola en espace 4 saisons : découvrez 8 astuces d'aménagement, produits et solutions pour profiter de votre pergola toute l'année en France.",
-    "date": "2026-10-18",
-    "thumb": "/images/blog/pergola-toute-saison-amenager.webp",
-    "pilier_id": "bioclimatique",
-    "secondaire_slug": "lames-orientables-pergola"
   }
 ]
