@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 17:33:39 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:32:49 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Comment bien choisir un voile d'ombrage pour pergola ?</title>
+      <link>https://pergola-guide.fr/blog/voile-ombrage-pergola-choisir.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/voile-ombrage-pergola-choisir.html</guid>
+      <description>Découvrez comment choisir le bon voile d'ombrage pour votre pergola : matériaux, dimensions, installation et entretien. Guide complet avec réponses aux questions essentielles.</description>
+      <pubDate>Fri, 25 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Toiture</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>8 avantages du store zip pergola contre le vent</title>
       <link>https://pergola-guide.fr/blog/store-pergola-zip-avantages.html</link>
@@ -176,15 +185,6 @@
       <description>Comment obtenir un bon devis pergola auprès d'un artisan ? Découvrez nos réponses aux 8 questions essentielles pour évaluer le prix réel de votre pergola en bois ou bioclimatique.</description>
       <pubDate>Wed, 23 Dec 2026 08:00:00 +0100</pubDate>
       <category>Prix</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Nettoyage pergola Kärcher en hiver : les précautions essentielles avant les…</title>
-      <link>https://pergola-guide.fr/blog/nettoyage-pergola-karcher.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/nettoyage-pergola-karcher.html</guid>
-      <description>Nettoyage pergola Kärcher : conseils et précautions pour l'hiver 2026. Découvrez comment nettoyer votre pergola bois sans l'endommager avant les gelées. Guide pratique.</description>
-      <pubDate>Wed, 23 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Entretien</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
