@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 11:57:24 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:59:23 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola moderne ou contemporaine 2026 : comment bien choisir ?</title>
+      <link>https://pergola-guide.fr/blog/pergola-moderne-contemporaine.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-moderne-contemporaine.html</guid>
+      <description>Découvrez les différences entre pergola moderne et contemporaine en 2026. Comparatif complet, tendances, et guide pour choisir selon vos besoins et votre style d'extérieur.</description>
+      <pubDate>Fri, 25 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Style</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola solaire avec panneaux photovoltaïques : rentabilité garantie en…</title>
       <link>https://pergola-guide.fr/blog/pergola-solaire-panneaux.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez comment aménager une cuisine extérieure pergola fonctionnelle et élégante. Plans, équipements, budget, conseils d'expert pour transformer votre jardin.</description>
       <pubDate>Wed, 23 Dec 2026 08:00:00 +0100</pubDate>
       <category>Jardin</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola neige résistance : 8 structures qui tiennent bon l'hiver</title>
-      <link>https://pergola-guide.fr/blog/pergola-neige-poids-resistance.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-neige-poids-resistance.html</guid>
-      <description>Pergola neige résistance : découvrez les 8 structures les plus robustes face à l'hiver. Aluminium, acier, bois traité… quel modèle choisir pour supporter le poids de la neige ?</description>
-      <pubDate>Tue, 22 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Conseils</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
