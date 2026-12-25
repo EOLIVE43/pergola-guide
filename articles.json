@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-aluminium-couleurs-disponibles",
+    "titre": "Pergola aluminium couleur : choisir la bonne finition avant l'hiver 2026",
+    "categorie": "Aluminium",
+    "description": "Découvrez comment choisir la couleur et la finition de votre pergola aluminium cet hiver. Guide complet avec prix 2026 et délais d'installation avant le printemps.",
+    "date": "2026-12-25",
+    "thumb": "/images/blog/pergola-aluminium-couleurs-disponibles.webp",
+    "pilier_id": "aluminium",
+    "secondaire_slug": "pergola-aluminium-haut-de-gamme"
+  },
+  {
     "slug": "pergola-toit-verre-securit",
     "titre": "Pergola toit verre feuilleté : le guide sécurité et esthétique",
     "categorie": "Toiture",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-toit-verre-securit.webp",
     "pilier_id": "toiture",
     "secondaire_slug": "pergola-toit-verre"
-  },
-  {
-    "slug": "nettoyage-pergola-karcher",
-    "titre": "Nettoyage pergola Kärcher : le guide automne pour protéger votre bois avant…",
-    "categorie": "Entretien",
-    "description": "Découvrez comment nettoyer votre pergola au Kärcher en automne 2026. Conseils, précautions essentielles et erreurs à éviter avant l'hiver en France.",
-    "date": "2026-10-18",
-    "thumb": "/images/blog/nettoyage-pergola-karcher.webp",
-    "pilier_id": "bois",
-    "secondaire_slug": "entretien-pergola-bois"
   }
 ]
