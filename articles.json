@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-toit-verre-securit",
+    "titre": "Pergola toit verre feuilleté : le guide sécurité et esthétique",
+    "categorie": "Toiture",
+    "description": "Découvrez tout sur la pergola toit verre feuilleté : sécurité, durabilité, prix et installation. Guide complet pour choisir la meilleure pergola de jardin.",
+    "date": "2026-12-25",
+    "thumb": "/images/blog/pergola-toit-verre-securit.webp",
+    "pilier_id": "toiture",
+    "secondaire_slug": "pergola-toit-verre"
+  },
+  {
     "slug": "pergola-bois-peindre-lasurer",
     "titre": "Peindre ou lasurer sa pergola bois : le choix de Sophie à Bordeaux",
     "categorie": "Matériaux",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/nettoyage-pergola-karcher.webp",
     "pilier_id": "bois",
     "secondaire_slug": "entretien-pergola-bois"
-  },
-  {
-    "slug": "toiture-pergola-quel-materiau",
-    "titre": "Toiture pergola matériau : le bon choix avant l'hiver 2026",
-    "categorie": "Toiture",
-    "description": "Automne 2026 : découvrez les meilleurs matériaux pour la toiture de votre pergola. Guide complet avec budget et délais avant l'hiver. Agissez maintenant !",
-    "date": "2026-10-18",
-    "thumb": "/images/blog/toiture-pergola-quel-materiau.webp",
-    "pilier_id": "toiture",
-    "secondaire_slug": "pergola-toit-verre"
   }
 ]
