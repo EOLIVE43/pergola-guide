@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-bois-exotique-avantages",
+    "titre": "Pergola bois exotique : ipé ou teck ? Le comparatif ultime",
+    "categorie": "Matériaux",
+    "description": "Pergola bois exotique : comparez ipé, teck et cumaru. Découvrez durabilité, prix et entretien pour choisir le meilleur bois pour votre terrasse.",
+    "date": "2026-12-26",
+    "thumb": "/images/blog/pergola-bois-exotique-avantages.webp",
+    "pilier_id": "bois",
+    "secondaire_slug": "pergola-bois-exotique"
+  },
+  {
     "slug": "pergola-neige-poids-resistance",
     "titre": "Pergola neige résistance : quelle structure choisir face aux intempéries ?",
     "categorie": "Conseils",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-toute-saison-amenager.webp",
     "pilier_id": "bioclimatique",
     "secondaire_slug": "lames-orientables-pergola"
-  },
-  {
-    "slug": "pergola-moderne-contemporaine",
-    "titre": "Pergola moderne contemporaine 2026 : 5 tendances qui transforment votre terrasse",
-    "categorie": "Style",
-    "description": "Pergola moderne contemporaine 2026 : découvrez les tendances design, matériaux et technologies. Guide complet avec prix, modèles et conseils d'achat.",
-    "date": "2026-10-20",
-    "thumb": "/images/blog/pergola-moderne-contemporaine.webp",
-    "pilier_id": "aluminium",
-    "secondaire_slug": "pergola-aluminium-haut-de-gamme"
   }
 ]
