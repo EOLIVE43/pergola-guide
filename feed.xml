@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Sat, 26 Dec 2026 15:25:22 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:58:57 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola neige résistance : quelle structure choisir face aux intempéries ?</title>
+      <link>https://pergola-guide.fr/blog/pergola-neige-poids-resistance.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-neige-poids-resistance.html</guid>
+      <description>Découvrez comment choisir une pergola neige résistance. Guide complet des structures aluminium, charges acceptées et normes de sécurité pour l'hiver en France.</description>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Conseils</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Installer pergola bioclimatique soi-même : 8 étapes clés à maîtriser</title>
       <link>https://pergola-guide.fr/blog/pergola-bioclimatique-installation-soi-meme.html</link>
@@ -176,15 +185,6 @@
       <description>Pergola acier corten : découvrez comment cette structure combine esthétique rouillée et robustesse extrême. 7 points clés pour bien choisir.</description>
       <pubDate>Thu, 24 Dec 2026 08:00:00 +0100</pubDate>
       <category>Matériaux</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Marques pergola bioclimatique : le choix gagnant d'une famille bordelaise en…</title>
-      <link>https://pergola-guide.fr/blog/pergola-bioclimatique-marques.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-bioclimatique-marques.html</guid>
-      <description>Découvrez comment une famille a sélectionné la meilleure marque de pergola bioclimatique pour son jardin : budget réel, dimensions 6x4, retours chiffrés et conseils pratiques pour 2026.</description>
-      <pubDate>Thu, 24 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Bioclimatique</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
