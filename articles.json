@@ -1,5 +1,15 @@
 [
   {
+    "slug": "store-pergola-zip-avantages",
+    "titre": "Store zip pergola : comment Matthieu a résisté aux tempêtes",
+    "categorie": "Stores",
+    "description": "Découvrez les véritables avantages du store zip pergola à travers le retour d'expérience détaillé d'un propriétaire français : protection vent, budget réel et résultats mesurés.",
+    "date": "2026-12-26",
+    "thumb": "/images/blog/store-pergola-zip-avantages.webp",
+    "pilier_id": "stores",
+    "secondaire_slug": "store-pergola-zip"
+  },
+  {
     "slug": "pergola-bioclimatique-vs-classique",
     "titre": "Pergola bioclimatique vs classique : laquelle choisir en 2025 ?",
     "categorie": "Bioclimatique",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-bioclimatique-hiver.webp",
     "pilier_id": "bioclimatique",
     "secondaire_slug": "pergola-bioclimatique-4x3"
-  },
-  {
-    "slug": "pergola-polycarbonate-avantages",
-    "titre": "Pergola polycarbonate : les avantages à découvrir avant l'hiver 2026",
-    "categorie": "Toiture",
-    "description": "Découvrez les avantages de la pergola polycarbonate en automne 2026. Prix, pose et bénéfices pour prolonger votre terrasse avant les froids. Guide complet.",
-    "date": "2026-10-19",
-    "thumb": "/images/blog/pergola-polycarbonate-avantages.webp",
-    "pilier_id": "toiture",
-    "secondaire_slug": "pergola-polycarbonate"
   }
 ]
