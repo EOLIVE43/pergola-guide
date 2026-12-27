@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-vent-resistance",
+    "titre": "Pergola résistante au vent : les matériaux et modèles qui tiennent bon",
+    "categorie": "Conseils",
+    "description": "Découvrez quelle pergola résiste le mieux au vent. Comparaison des matériaux, normes de résistance et modèles performants pour votre jardin.",
+    "date": "2026-12-27",
+    "thumb": "/images/blog/pergola-vent-resistance.webp",
+    "pilier_id": "aluminium",
+    "secondaire_slug": "pergola-aluminium-autoportante"
+  },
+  {
     "slug": "pergola-pas-cher-bonne-qualite",
     "titre": "Pergola pas cher bonne qualité : 8 réponses pour bien choisir",
     "categorie": "Prix",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-chauffage-infrarouge.webp",
     "pilier_id": "terrasse",
     "secondaire_slug": "pergola-chauffage"
-  },
-  {
-    "slug": "installer-pergola-weekend",
-    "titre": "Installer pergola week-end : 8 étapes pour réussir",
-    "categorie": "Installation",
-    "description": "Découvrez comment installer pergola week-end en 8 étapes simples. Guide complet de pose pergola pour débutants, sans prise de tête.",
-    "date": "2026-10-20",
-    "thumb": "/images/blog/installer-pergola-weekend.webp",
-    "pilier_id": "installation",
-    "secondaire_slug": "installer-pergola-soi-meme"
   }
 ]
