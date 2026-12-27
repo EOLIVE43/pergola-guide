@@ -1,5 +1,15 @@
 [
   {
+    "slug": "glycine-pergola-entretien",
+    "titre": "Glycine pergola entretien : 8 conseils pour une floraison spectaculaire",
+    "categorie": "Jardin",
+    "description": "Découvrez nos 8 conseils pour un entretien réussi de la glycine sur pergola. Plantation, taille et soins : tous les secrets d'une floraison abondante et durable.",
+    "date": "2026-12-27",
+    "thumb": "/images/blog/glycine-pergola-entretien.webp",
+    "pilier_id": "terrasse",
+    "secondaire_slug": "pergola-jardin-plantes-grimpantes"
+  },
+  {
     "slug": "pergola-rustique-campagne",
     "titre": "Pergola rustique campagne : comment Isabelle a créé son havre de paix pour 4…",
     "categorie": "Style",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/installer-pergola-weekend.webp",
     "pilier_id": "installation",
     "secondaire_slug": "installer-pergola-soi-meme"
-  },
-  {
-    "slug": "pergola-japonaise-zen",
-    "titre": "Pergola japonaise zen : créer l'oasis de détente ultime dans votre jardin",
-    "categorie": "Style",
-    "description": "Découvrez comment créer une pergola japonaise zen dans votre jardin. Guide complet : styles, matériaux, budget et inspirations pour un espace de méditation.",
-    "date": "2026-10-21",
-    "thumb": "/images/blog/pergola-japonaise-zen.webp",
-    "pilier_id": "bois",
-    "secondaire_slug": "pergola-bois-exotique"
   }
 ]
