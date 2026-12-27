@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-aluminium-entretien",
+    "titre": "Entretien pergola aluminium : comment Sophie a prolongé la durée de vie de…",
+    "categorie": "Aluminium",
+    "description": "Découvrez comment entretenir sa pergola en aluminium : cas concret d'une propriétaire de Toulouse qui a économisé 2000€ en maintenance préventive. Conseils et budget réalistes.",
+    "date": "2026-12-27",
+    "thumb": "/images/blog/pergola-aluminium-entretien.webp",
+    "pilier_id": "aluminium",
+    "secondaire_slug": "pergola-aluminium-sur-mesure"
+  },
+  {
     "slug": "pergola-moderne-contemporaine",
     "titre": "Pergola moderne contemporaine 2026 : 8 tendances à connaître",
     "categorie": "Style",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-chauffage-infrarouge.webp",
     "pilier_id": "terrasse",
     "secondaire_slug": "pergola-chauffage"
-  },
-  {
-    "slug": "prix-installation-pergola",
-    "titre": "Prix installation pergola : combien coûte la pose en 2026 ?",
-    "categorie": "Prix",
-    "description": "Quel est le prix installation pergola ? Découvrez les tarifs de main-d'œuvre, frais de pose et devis. Pergola pas cher ou bioclimatique : guide complet des coûts.",
-    "date": "2026-10-21",
-    "thumb": "/images/blog/prix-installation-pergola.webp",
-    "pilier_id": "prix",
-    "secondaire_slug": "devis-pergola"
   }
 ]

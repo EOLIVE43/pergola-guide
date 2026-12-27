@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Sun, 27 Dec 2026 17:19:35 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:56:25 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Entretien pergola aluminium : comment Sophie a prolongé la durée de vie de…</title>
+      <link>https://pergola-guide.fr/blog/pergola-aluminium-entretien.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-aluminium-entretien.html</guid>
+      <description>Découvrez comment entretenir sa pergola en aluminium : cas concret d'une propriétaire de Toulouse qui a économisé 2000€ en maintenance préventive. Conseils et budget réalistes.</description>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Aluminium</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola moderne contemporaine 2026 : 8 tendances à connaître</title>
       <link>https://pergola-guide.fr/blog/pergola-moderne-contemporaine.html</link>
@@ -176,15 +185,6 @@
       <description>Sophie a choisi entre peindre et lasurer sa pergola bois adossée. Découvrez sa décision, budget et résultats : un cas concret et chiffré.</description>
       <pubDate>Fri, 25 Dec 2026 08:00:00 +0100</pubDate>
       <category>Matériaux</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola moderne ou contemporaine 2026 : comment bien choisir ?</title>
-      <link>https://pergola-guide.fr/blog/pergola-moderne-contemporaine.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-moderne-contemporaine.html</guid>
-      <description>Découvrez les différences entre pergola moderne et contemporaine en 2026. Comparatif complet, tendances, et guide pour choisir selon vos besoins et votre style d'extérieur.</description>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Style</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
