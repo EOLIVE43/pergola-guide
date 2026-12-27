@@ -1,5 +1,15 @@
 [
   {
+    "slug": "prix-installation-pergola",
+    "titre": "Prix installation pergola : 7 questions essentielles avant devis",
+    "categorie": "Prix",
+    "description": "Quel est le prix installation pergola en France ? Découvrez les tarifs de main-d'œuvre, coûts de pose et facteurs qui influencent votre budget pergola.",
+    "date": "2026-12-27",
+    "thumb": "/images/blog/prix-installation-pergola.webp",
+    "pilier_id": "prix",
+    "secondaire_slug": "devis-pergola"
+  },
+  {
     "slug": "pergola-permis-construire-quand",
     "titre": "Pergola et permis de construire 2026 : le guide complet pour construire légal",
     "categorie": "Installation",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-bois-autoclave.webp",
     "pilier_id": "bois",
     "secondaire_slug": "pergola-bois-traite"
-  },
-  {
-    "slug": "pergola-bioclimatique-marques",
-    "titre": "Meilleures marques de pergola bioclimatique 2026 : notre classement",
-    "categorie": "Bioclimatique",
-    "description": "Découvrez les meilleures marques de pergola bioclimatique en 2026. Comparatif complet, prix, avis. Pergolas 3x3, 4x3, 6x4 : trouvez votre modèle idéal.",
-    "date": "2026-10-20",
-    "thumb": "/images/blog/pergola-bioclimatique-marques.webp",
-    "pilier_id": "bioclimatique",
-    "secondaire_slug": "prix-pergola-bioclimatique"
   }
 ]
