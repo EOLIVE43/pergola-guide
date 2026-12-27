@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-moderne-contemporaine",
+    "titre": "Pergola moderne contemporaine 2026 : 8 tendances à connaître",
+    "categorie": "Style",
+    "description": "Découvrez les tendances pergola moderne contemporaine 2026 : designs, matériaux, technologies et prix. Guide complet avec réponses aux questions essentielles des propriétaires français.",
+    "date": "2026-12-27",
+    "thumb": "/images/blog/pergola-moderne-contemporaine.webp",
+    "pilier_id": "aluminium",
+    "secondaire_slug": "pergola-aluminium-haut-de-gamme"
+  },
+  {
     "slug": "glycine-pergola-entretien",
     "titre": "Glycine pergola entretien : 8 conseils pour une floraison spectaculaire",
     "categorie": "Jardin",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/prix-installation-pergola.webp",
     "pilier_id": "prix",
     "secondaire_slug": "devis-pergola"
-  },
-  {
-    "slug": "installer-pergola-weekend",
-    "titre": "Installer pergola week-end : le guide complet en 48h",
-    "categorie": "Installation",
-    "description": "Installer pergola week-end : guide étape par étape pour poser votre pergola en 48h. Fixation, outillage, erreurs à éviter. Tuto complet et pratique.",
-    "date": "2026-10-21",
-    "thumb": "/images/blog/installer-pergola-weekend.webp",
-    "pilier_id": "installation",
-    "secondaire_slug": "installer-pergola-soi-meme"
   }
 ]
