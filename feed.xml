@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Sun, 27 Dec 2026 12:33:23 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 14:25:05 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola et permis de construire 2026 : le guide complet pour construire légal</title>
+      <link>https://pergola-guide.fr/blog/pergola-permis-construire-quand.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-permis-construire-quand.html</guid>
+      <description>Pergola permis construire 2026 : obligations légales, démarches, exceptions. Découvrez ce qu'il faut savoir avant d'installer votre pergola en France.</description>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Installation</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola résistante au vent : les matériaux et modèles qui tiennent bon</title>
       <link>https://pergola-guide.fr/blog/pergola-vent-resistance.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez comment fixer pergola dalle béton en toute sécurité. Guide complet avec techniques, matériaux, prix et erreurs à éviter pour une installation durable.</description>
       <pubDate>Thu, 24 Dec 2026 08:00:00 +0100</pubDate>
       <category>Installation</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Toiture pergola : quel matériau choisir en 2025 ?</title>
-      <link>https://pergola-guide.fr/blog/toiture-pergola-quel-materiau.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/toiture-pergola-quel-materiau.html</guid>
-      <description>Découvrez les meilleurs matériaux pour votre toiture pergola : verre, polycarbonate, bois, toile. Comparaison prix, durabilité et entretien pour bien choisir.</description>
-      <pubDate>Thu, 24 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Toiture</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
