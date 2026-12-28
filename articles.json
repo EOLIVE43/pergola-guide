@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-aluminium-bois-comparatif",
+    "titre": "Pergola Aluminium vs Bois : 8 Critères pour Choisir en 2026",
+    "categorie": "Aluminium",
+    "description": "Pergola aluminium vs bois : découvrez les 8 différences majeures entre ces deux matériaux pour faire le bon choix selon votre budget et vos besoins.",
+    "date": "2026-12-28",
+    "thumb": "/images/blog/pergola-aluminium-bois-comparatif.webp",
+    "pilier_id": "aluminium",
+    "secondaire_slug": "pergola-aluminium-adossee"
+  },
+  {
     "slug": "pergola-aluminium-entretien",
     "titre": "Entretien pergola aluminium : comment Sophie a prolongé la durée de vie de…",
     "categorie": "Aluminium",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-solaire-panneaux.webp",
     "pilier_id": "bioclimatique",
     "secondaire_slug": "pergola-solaire"
-  },
-  {
-    "slug": "pergola-chauffage-infrarouge",
-    "titre": "Chauffage infrarouge pergola : confort été comme hiver, économies garanties",
-    "categorie": "Jardin",
-    "description": "Découvrez comment le chauffage infrarouge pour pergola prolonge votre saison en terrasse. Installation, économies et comparaison des meilleures solutions 2026.",
-    "date": "2026-10-21",
-    "thumb": "/images/blog/pergola-chauffage-infrarouge.webp",
-    "pilier_id": "terrasse",
-    "secondaire_slug": "pergola-chauffage"
   }
 ]
