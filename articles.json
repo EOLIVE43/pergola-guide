@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-copropriete-regles",
+    "titre": "Pergola en copropriété : règles et autorisations 2024",
+    "categorie": "Réglementation",
+    "description": "Découvrez les règles d'installation d'une pergola en copropriété : autorisations, syndic, règlement, permis. Guide complet des obligations légales et administratives pour votre projet.",
+    "date": "2026-12-28",
+    "thumb": "/images/blog/pergola-copropriete-regles.webp",
+    "pilier_id": "installation",
+    "secondaire_slug": "declaration-prealable-pergola"
+  },
+  {
     "slug": "toiture-pergola-quel-materiau",
     "titre": "Toiture pergola : quel matériau choisir en 2025 ?",
     "categorie": "Toiture",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-eclairage-led.webp",
     "pilier_id": "terrasse",
     "secondaire_slug": "pergola-eclairage"
-  },
-  {
-    "slug": "nettoyage-pergola-karcher",
-    "titre": "Nettoyage pergola Kärcher automne 2026 : guide complet et précautions",
-    "categorie": "Entretien",
-    "description": "Peut-on nettoyer sa pergola au Kärcher ? Guide complet automne 2026 avec conseils, précautions essentielles et techniques de nettoyage adaptées à la saison.",
-    "date": "2026-10-22",
-    "thumb": "/images/blog/nettoyage-pergola-karcher.webp",
-    "pilier_id": "bois",
-    "secondaire_slug": "entretien-pergola-bois"
   }
 ]
