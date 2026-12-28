@@ -1,5 +1,15 @@
 [
   {
+    "slug": "toiture-pergola-quel-materiau",
+    "titre": "Toiture pergola : quel matériau choisir en 2025 ?",
+    "categorie": "Toiture",
+    "description": "Découvrez comment bien choisir le matériau de votre toiture pergola. Comparatif complet : polycarbonate, bois, aluminium, verre. Guide pratique et tarifs.",
+    "date": "2026-12-28",
+    "thumb": "/images/blog/toiture-pergola-quel-materiau.webp",
+    "pilier_id": "toiture",
+    "secondaire_slug": "pergola-toit-verre"
+  },
+  {
     "slug": "pergola-vent-resistance",
     "titre": "Pergola résistante au vent : les 5 matériaux et structures qui ne bronchent pas",
     "categorie": "Conseils",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/nettoyage-pergola-karcher.webp",
     "pilier_id": "bois",
     "secondaire_slug": "entretien-pergola-bois"
-  },
-  {
-    "slug": "pergola-fer-forge-avantages",
-    "titre": "Pergola Fer Forgé : Avantages, Styles et Guide Entretien Complet",
-    "categorie": "Matériaux",
-    "description": "Découvrez les avantages uniques de la pergola fer forgé : durabilité, esthétique intemporelle et conseils entretien. Styles et prix 2026 en France.",
-    "date": "2026-10-21",
-    "thumb": "/images/blog/pergola-fer-forge-avantages.webp",
-    "pilier_id": "bois",
-    "secondaire_slug": "pergola-bois-sur-mesure"
   }
 ]
