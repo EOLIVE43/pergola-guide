@@ -1,5 +1,15 @@
 [
   {
+    "slug": "installer-pergola-weekend",
+    "titre": "Installer pergola en un week-end : le défi réussi de Thomas à Toulouse",
+    "categorie": "Installation",
+    "description": "Thomas, 42 ans, a installé sa pergola bioclimatique en deux jours. Découvrez son retour d'expérience, le budget réel (4 200 €) et les étapes clés pour réussir votre installation pergola week-end.",
+    "date": "2026-12-28",
+    "thumb": "/images/blog/installer-pergola-weekend.webp",
+    "pilier_id": "installation",
+    "secondaire_slug": "installer-pergola-soi-meme"
+  },
+  {
     "slug": "pergola-toute-saison-amenager",
     "titre": "Pergola 4 saisons aménagement : 9 astuces pour transformer votre terrasse",
     "categorie": "Aménagement",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/quelle-essence-bois-pergola.webp",
     "pilier_id": "bois",
     "secondaire_slug": "pergola-bois-douglas"
-  },
-  {
-    "slug": "pergola-bois-exotique-avantages",
-    "titre": "Pergola bois exotique automne 2026 : ipé, teck, cumaru à comparer maintenant",
-    "categorie": "Matériaux",
-    "description": "Pergola bois exotique : comparatif ipé, teck, cumaru en automne 2026. Résistance, prix, entretien. Choisissez le bon bois avant les froids. Guide complet.",
-    "date": "2026-10-22",
-    "thumb": "/images/blog/pergola-bois-exotique-avantages.webp",
-    "pilier_id": "bois",
-    "secondaire_slug": "pergola-bois-exotique"
   }
 ]
