@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 12:56:16 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:56:23 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola résistante au vent : les 5 matériaux et structures qui ne bronchent pas</title>
+      <link>https://pergola-guide.fr/blog/pergola-vent-resistance.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-vent-resistance.html</guid>
+      <description>Découvrez quelle pergola résistante au vent choisir. Comparaison des matériaux, structures et normes wind-resistance. Guide complet avec prix France 2026.</description>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Conseils</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola Aluminium vs Bois : 8 Critères pour Choisir en 2026</title>
       <link>https://pergola-guide.fr/blog/pergola-aluminium-bois-comparatif.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez comment choisir la couleur et la finition de votre pergola aluminium cet hiver. Guide complet avec prix 2026 et délais d'installation avant le printemps.</description>
       <pubDate>Fri, 25 Dec 2026 08:00:00 +0100</pubDate>
       <category>Aluminium</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola toit verre feuilleté : le guide sécurité et esthétique</title>
-      <link>https://pergola-guide.fr/blog/pergola-toit-verre-securit.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-toit-verre-securit.html</guid>
-      <description>Découvrez tout sur la pergola toit verre feuilleté : sécurité, durabilité, prix et installation. Guide complet pour choisir la meilleure pergola de jardin.</description>
-      <pubDate>Fri, 25 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Toiture</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
