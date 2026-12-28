@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-toute-saison-amenager",
+    "titre": "Pergola 4 saisons aménagement : 9 astuces pour transformer votre terrasse",
+    "categorie": "Aménagement",
+    "description": "Découvrez comment aménager votre pergola 4 saisons avec 9 astuces pratiques. Produits, isolation, lames orientables : tout pour profiter toute l'année.",
+    "date": "2026-12-28",
+    "thumb": "/images/blog/pergola-toute-saison-amenager.webp",
+    "pilier_id": "bioclimatique",
+    "secondaire_slug": "lames-orientables-pergola"
+  },
+  {
     "slug": "pergola-bois-peindre-lasurer",
     "titre": "Peindre ou lasurer sa pergola bois : comment bien choisir ?",
     "categorie": "Matériaux",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-bois-exotique-avantages.webp",
     "pilier_id": "bois",
     "secondaire_slug": "pergola-bois-exotique"
-  },
-  {
-    "slug": "pergola-chauffage-infrarouge",
-    "titre": "Chauffage infrarouge pergola : 8 astuces pour chauffer sans vous ruiner",
-    "categorie": "Jardin",
-    "description": "Découvrez comment installer un chauffage infrarouge pergola efficace et économique. 8 conseils pour optimiser votre confort extérieur et réduire vos factures énergétiques.",
-    "date": "2026-10-22",
-    "thumb": "/images/blog/pergola-chauffage-infrarouge.webp",
-    "pilier_id": "terrasse",
-    "secondaire_slug": "pergola-chauffage"
   }
 ]
