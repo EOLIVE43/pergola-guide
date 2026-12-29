@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 22:12:59 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:12:35 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Quelle taille de pergola choisir ? Guide complet pour votre terrasse</title>
+      <link>https://pergola-guide.fr/blog/quelle-taille-pergola-choisir.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/quelle-taille-pergola-choisir.html</guid>
+      <description>Découvrez comment choisir la bonne taille de pergola pour votre terrasse. Conseils pratiques, formules de calcul et erreurs à éviter pour un achat réussi.</description>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Dimensions</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Installer pergola en un week-end : le défi réussi de Thomas à Toulouse</title>
       <link>https://pergola-guide.fr/blog/installer-pergola-weekend.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez comment choisir une pergola neige résistance. Guide complet des structures aluminium, charges acceptées et normes de sécurité pour l'hiver en France.</description>
       <pubDate>Sat, 26 Dec 2026 08:00:00 +0100</pubDate>
       <category>Conseils</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Installer pergola bioclimatique soi-même : 8 étapes clés à maîtriser</title>
-      <link>https://pergola-guide.fr/blog/pergola-bioclimatique-installation-soi-meme.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-bioclimatique-installation-soi-meme.html</guid>
-      <description>Découvrez comment installer une pergola bioclimatique soi-même en 8 étapes essentielles. Guide pratique pour réussir votre installation sans erreur coûteuse.</description>
-      <pubDate>Sat, 26 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Bioclimatique</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>

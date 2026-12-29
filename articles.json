@@ -1,5 +1,15 @@
 [
   {
+    "slug": "quelle-taille-pergola-choisir",
+    "titre": "Quelle taille de pergola choisir ? Guide complet pour votre terrasse",
+    "categorie": "Dimensions",
+    "description": "Découvrez comment choisir la bonne taille de pergola pour votre terrasse. Conseils pratiques, formules de calcul et erreurs à éviter pour un achat réussi.",
+    "date": "2026-12-29",
+    "thumb": "/images/blog/quelle-taille-pergola-choisir.webp",
+    "pilier_id": "dimensions",
+    "secondaire_slug": "grande-pergola"
+  },
+  {
     "slug": "installer-pergola-weekend",
     "titre": "Installer pergola en un week-end : le défi réussi de Thomas à Toulouse",
     "categorie": "Installation",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-copropriete-regles.webp",
     "pilier_id": "installation",
     "secondaire_slug": "declaration-prealable-pergola"
-  },
-  {
-    "slug": "quelle-essence-bois-pergola",
-    "titre": "Quelle essence de bois choisir pour une pergola ? Le guide complet 2026",
-    "categorie": "Matériaux",
-    "description": "Découvrez comment choisir l'essence de bois pergola idéale : durabilité, prix, entretien. Comparatif des meilleurs bois pour pergola bois durable et économique.",
-    "date": "2026-10-23",
-    "thumb": "/images/blog/quelle-essence-bois-pergola.webp",
-    "pilier_id": "bois",
-    "secondaire_slug": "pergola-bois-douglas"
   }
 ]
