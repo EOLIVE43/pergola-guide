@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-vent-resistance",
+    "titre": "Quelle pergola résiste mieux au vent ? Guide complet 2025",
+    "categorie": "Conseils",
+    "description": "Découvrez quelle pergola résiste le mieux au vent : matériaux, normes, dimensions et solutions anti-tempête pour votre terrasse. Réponses précises.",
+    "date": "2026-12-29",
+    "thumb": "/images/blog/pergola-vent-resistance.webp",
+    "pilier_id": "aluminium",
+    "secondaire_slug": "pergola-aluminium-autoportante"
+  },
+  {
     "slug": "pergola-bois-peindre-lasurer",
     "titre": "Peindre ou lasurer pergola bois : 8 points clés pour choisir",
     "categorie": "Matériaux",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-bioclimatique-installation-soi-meme.webp",
     "pilier_id": "bioclimatique",
     "secondaire_slug": "pergola-bioclimatique-4x3"
-  },
-  {
-    "slug": "pergola-toute-saison-amenager",
-    "titre": "Pergola 4 saisons aménagement : lames orientables ou panneaux fermants ?",
-    "categorie": "Aménagement",
-    "description": "Découvrez comment transformer votre pergola en espace 4 saisons. Comparatif complet entre lames orientables et panneaux pour un aménagement optimal toute l'année.",
-    "date": "2026-10-23",
-    "thumb": "/images/blog/pergola-toute-saison-amenager.webp",
-    "pilier_id": "bioclimatique",
-    "secondaire_slug": "lames-orientables-pergola"
   }
 ]
