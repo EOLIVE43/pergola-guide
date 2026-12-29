@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 15:44:08 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:09:34 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Fixer pergola dalle béton : le guide complet en 5 étapes</title>
+      <link>https://pergola-guide.fr/blog/pergola-dalle-beton-fixer.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-dalle-beton-fixer.html</guid>
+      <description>Découvrez comment fixer une pergola sur dalle béton sans erreur. Guide complet avec matériaux, techniques de fixation et conseils d'expert pour une installation durable.</description>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Installation</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Quelle pergola résiste mieux au vent ? Guide complet 2025</title>
       <link>https://pergola-guide.fr/blog/pergola-vent-resistance.html</link>
@@ -176,15 +185,6 @@
       <description>Pergola permis construire 2026 : obligations légales, démarches, exceptions. Découvrez ce qu'il faut savoir avant d'installer votre pergola en France.</description>
       <pubDate>Sun, 27 Dec 2026 08:00:00 +0100</pubDate>
       <category>Installation</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola résistante au vent : les matériaux et modèles qui tiennent bon</title>
-      <link>https://pergola-guide.fr/blog/pergola-vent-resistance.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-vent-resistance.html</guid>
-      <description>Découvrez quelle pergola résiste le mieux au vent. Comparaison des matériaux, normes de résistance et modèles performants pour votre jardin.</description>
-      <pubDate>Sun, 27 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Conseils</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
