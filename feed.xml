@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:12:35 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:19:19 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>8 avantages majeurs de la pergola sur mesure : pourquoi l'investir ?</title>
+      <link>https://pergola-guide.fr/blog/pergola-sur-mesure-avantages.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-sur-mesure-avantages.html</guid>
+      <description>Découvrez les 8 principaux avantages d'une pergola sur mesure adaptée à votre maison. Qualité, durabilité et esthétique : tout ce qu'il faut savoir.</description>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Dimensions</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Quelle taille de pergola choisir ? Guide complet pour votre terrasse</title>
       <link>https://pergola-guide.fr/blog/quelle-taille-pergola-choisir.html</link>
@@ -176,15 +185,6 @@
       <description>Pergola bois exotique : comparez ipé, teck et cumaru. Découvrez durabilité, prix et entretien pour choisir le meilleur bois pour votre terrasse.</description>
       <pubDate>Sat, 26 Dec 2026 08:00:00 +0100</pubDate>
       <category>Matériaux</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola neige résistance : quelle structure choisir face aux intempéries ?</title>
-      <link>https://pergola-guide.fr/blog/pergola-neige-poids-resistance.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-neige-poids-resistance.html</guid>
-      <description>Découvrez comment choisir une pergola neige résistance. Guide complet des structures aluminium, charges acceptées et normes de sécurité pour l'hiver en France.</description>
-      <pubDate>Sat, 26 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Conseils</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
