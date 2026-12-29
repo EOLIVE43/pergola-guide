@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-bois-resistante-intemperies",
+    "titre": "Pergola Bois Résistante aux Intempéries : Le Guide Complet 2026",
+    "categorie": "Matériaux",
+    "description": "Découvrez comment rendre votre pergola bois résistante aux intempéries. Traitements, matériaux, entretien : tout ce qu'il faut savoir pour une pergola durable.",
+    "date": "2026-12-29",
+    "thumb": "/images/blog/pergola-bois-resistante-intemperies.webp",
+    "pilier_id": "bois",
+    "secondaire_slug": "pergola-bois-traite"
+  },
+  {
     "slug": "pergola-aluminium-bois-comparatif",
     "titre": "Pergola aluminium vs bois : choisir avant l'hiver 2026",
     "categorie": "Aluminium",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/budget-pergola-france.webp",
     "pilier_id": "prix",
     "secondaire_slug": "devis-pergola"
-  },
-  {
-    "slug": "pergola-toute-saison-amenager",
-    "titre": "Pergola 4 saisons : 7 astuces pour l'aménager toute l'année",
-    "categorie": "Aménagement",
-    "description": "Transformez votre pergola 4 saisons aménagement en espace vivable année après année. Découvrez les solutions bioclimatiques, produits et astuces pratiques pour profiter de votre terrasse en toute saison.",
-    "date": "2026-10-24",
-    "thumb": "/images/blog/pergola-toute-saison-amenager.webp",
-    "pilier_id": "bioclimatique",
-    "secondaire_slug": "lames-orientables-pergola"
   }
 ]
