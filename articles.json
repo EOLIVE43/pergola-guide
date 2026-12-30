@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-couverte-avantages",
+    "titre": "Pergola couverte avantages : le choix de Stéphanie en Provence",
+    "categorie": "Toiture",
+    "description": "Découvrez un cas concret : pourquoi Stéphanie a choisi une pergola couverte plutôt qu'ouverte. Budget 2026, résultats réels et conseils d'experts pour votre projet.",
+    "date": "2026-12-30",
+    "thumb": "/images/blog/pergola-couverte-avantages.webp",
+    "pilier_id": "toiture",
+    "secondaire_slug": "toile-pergola"
+  },
+  {
     "slug": "pergola-bois-resistante-intemperies",
     "titre": "Pergola bois résistante intempéries : 7 techniques pour la protéger durablement",
     "categorie": "Matériaux",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/assurance-pergola-declaration.webp",
     "pilier_id": "installation",
     "secondaire_slug": "permis-construire-pergola"
-  },
-  {
-    "slug": "pergola-chauffage-infrarouge",
-    "titre": "Chauffage infrarouge pergola : confort jusqu'en hiver sans facture salée",
-    "categorie": "Jardin",
-    "description": "Découvrez comment le chauffage infrarouge pour pergola prolonge votre saison estivale. Guide complet : fonctionnement, économies réelles, installation et prix 2026.",
-    "date": "2026-10-25",
-    "thumb": "/images/blog/pergola-chauffage-infrarouge.webp",
-    "pilier_id": "terrasse",
-    "secondaire_slug": "pergola-chauffage"
   }
 ]
