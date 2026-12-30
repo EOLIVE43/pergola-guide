@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-bois-autoclave",
+    "titre": "Pergola bois autoclave : 7 ans de durabilité testée en région Aquitaine",
+    "categorie": "Matériaux",
+    "description": "Découvrez le retour d'expérience d'un propriétaire français sur sa pergola bois autoclave : avantages réels, durée de vie vérifiée et budget détaillé 2026.",
+    "date": "2026-12-30",
+    "thumb": "/images/blog/pergola-bois-autoclave.webp",
+    "pilier_id": "bois",
+    "secondaire_slug": "pergola-bois-traite"
+  },
+  {
     "slug": "pergola-bois-resistante-intemperies",
     "titre": "Pergola Bois Résistante aux Intempéries : Le Guide Complet 2026",
     "categorie": "Matériaux",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-eclairage-led.webp",
     "pilier_id": "terrasse",
     "secondaire_slug": "pergola-eclairage"
-  },
-  {
-    "slug": "budget-pergola-france",
-    "titre": "Budget pergola France 2026 : 9 gammes de prix à connaître",
-    "categorie": "Prix",
-    "description": "Découvrez le budget pergola France 2026 : tarifs complets des pergolas pas cher en bois, bioclimatiques et aluminium. Devis et conseils.",
-    "date": "2026-10-24",
-    "thumb": "/images/blog/budget-pergola-france.webp",
-    "pilier_id": "prix",
-    "secondaire_slug": "devis-pergola"
   }
 ]
