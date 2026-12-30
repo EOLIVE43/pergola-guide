@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:59:58 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:44:36 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola 3×3 aménagement : 5 idées pour maximiser votre petit espace en hiver</title>
+      <link>https://pergola-guide.fr/blog/pergola-3x3-idees-amenagement.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-3x3-idees-amenagement.html</guid>
+      <description>Découvrez comment aménager une pergola 3×3 en hiver 2026. Idées pratiques, budget et planning pour optimiser votre petit espace extérieur avant le printemps.</description>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Dimensions</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Chauffage infrarouge pergola : confort ou économies, comment bien choisir ?</title>
       <link>https://pergola-guide.fr/blog/pergola-chauffage-infrarouge.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez comment bien choisir le matériau de votre toiture pergola. Comparatif complet : polycarbonate, bois, aluminium, verre. Guide pratique et tarifs.</description>
       <pubDate>Mon, 28 Dec 2026 08:00:00 +0100</pubDate>
       <category>Toiture</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola résistante au vent : les 5 matériaux et structures qui ne bronchent pas</title>
-      <link>https://pergola-guide.fr/blog/pergola-vent-resistance.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-vent-resistance.html</guid>
-      <description>Découvrez quelle pergola résistante au vent choisir. Comparaison des matériaux, structures et normes wind-resistance. Guide complet avec prix France 2026.</description>
-      <pubDate>Mon, 28 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Conseils</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>

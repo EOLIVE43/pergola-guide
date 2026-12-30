@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-3x3-idees-amenagement",
+    "titre": "Pergola 3×3 aménagement : 5 idées pour maximiser votre petit espace en hiver",
+    "categorie": "Dimensions",
+    "description": "Découvrez comment aménager une pergola 3×3 en hiver 2026. Idées pratiques, budget et planning pour optimiser votre petit espace extérieur avant le printemps.",
+    "date": "2026-12-30",
+    "thumb": "/images/blog/pergola-3x3-idees-amenagement.webp",
+    "pilier_id": "dimensions",
+    "secondaire_slug": "pergola-3x3"
+  },
+  {
     "slug": "pergola-chauffage-infrarouge",
     "titre": "Chauffage infrarouge pergola : confort ou économies, comment bien choisir ?",
     "categorie": "Jardin",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-cuisine-exterieure-amenager.webp",
     "pilier_id": "terrasse",
     "secondaire_slug": "pergola-cuisine-exterieure"
-  },
-  {
-    "slug": "quelle-taille-pergola-choisir",
-    "titre": "Quelle taille de pergola choisir ? Guide complet par terrasse",
-    "categorie": "Dimensions",
-    "description": "Découvrez comment choisir la taille idéale de votre pergola selon votre terrasse. Guide pratique avec formules, exemples et erreurs à éviter.",
-    "date": "2026-10-24",
-    "thumb": "/images/blog/quelle-taille-pergola-choisir.webp",
-    "pilier_id": "dimensions",
-    "secondaire_slug": "grande-pergola"
   }
 ]
