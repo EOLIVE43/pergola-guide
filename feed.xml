@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:33:56 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:59:58 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Chauffage infrarouge pergola : confort ou économies, comment bien choisir ?</title>
+      <link>https://pergola-guide.fr/blog/pergola-chauffage-infrarouge.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-chauffage-infrarouge.html</guid>
+      <description>Découvrez comment optimiser votre chauffage infrarouge pergola. Comparatif complet : modèles électriques vs gaz, prix, consommation et rentabilité pour votre terrasse.</description>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Jardin</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola et permis de construire 2026 : agissez avant l'hiver</title>
       <link>https://pergola-guide.fr/blog/pergola-permis-construire-quand.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez quelle pergola résistante au vent choisir. Comparaison des matériaux, structures et normes wind-resistance. Guide complet avec prix France 2026.</description>
       <pubDate>Mon, 28 Dec 2026 08:00:00 +0100</pubDate>
       <category>Conseils</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola Aluminium vs Bois : 8 Critères pour Choisir en 2026</title>
-      <link>https://pergola-guide.fr/blog/pergola-aluminium-bois-comparatif.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-aluminium-bois-comparatif.html</guid>
-      <description>Pergola aluminium vs bois : découvrez les 8 différences majeures entre ces deux matériaux pour faire le bon choix selon votre budget et vos besoins.</description>
-      <pubDate>Mon, 28 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Aluminium</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
