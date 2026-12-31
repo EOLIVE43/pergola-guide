@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:13:46 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:56:51 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Entretien pergola printemps : nettoyage ou traitement complet ?</title>
+      <link>https://pergola-guide.fr/blog/entretien-pergola-printemps.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/entretien-pergola-printemps.html</guid>
+      <description>Découvrez la checklist complète d'entretien pergola au printemps. Comparatif entre nettoyage léger et révision saisonnière pour préserver votre structure bois.</description>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Entretien</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola couverte avantages : comment bien choisir ?</title>
       <link>https://pergola-guide.fr/blog/pergola-couverte-avantages.html</link>
@@ -176,15 +185,6 @@
       <description>Peindre ou lasurer votre pergola bois ? Découvrez les 8 critères essentiels pour faire le bon choix et protéger durablement votre structure.</description>
       <pubDate>Tue, 29 Dec 2026 08:00:00 +0100</pubDate>
       <category>Matériaux</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>8 avantages majeurs de la pergola sur mesure : pourquoi l'investir ?</title>
-      <link>https://pergola-guide.fr/blog/pergola-sur-mesure-avantages.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-sur-mesure-avantages.html</guid>
-      <description>Découvrez les 8 principaux avantages d'une pergola sur mesure adaptée à votre maison. Qualité, durabilité et esthétique : tout ce qu'il faut savoir.</description>
-      <pubDate>Tue, 29 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Dimensions</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>

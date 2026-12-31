@@ -1,5 +1,15 @@
 [
   {
+    "slug": "entretien-pergola-printemps",
+    "titre": "Entretien pergola printemps : nettoyage ou traitement complet ?",
+    "categorie": "Entretien",
+    "description": "Découvrez la checklist complète d'entretien pergola au printemps. Comparatif entre nettoyage léger et révision saisonnière pour préserver votre structure bois.",
+    "date": "2026-12-31",
+    "thumb": "/images/blog/entretien-pergola-printemps.webp",
+    "pilier_id": "bois",
+    "secondaire_slug": "entretien-pergola-bois"
+  },
+  {
     "slug": "pergola-couverte-avantages",
     "titre": "Pergola couverte avantages : comment bien choisir ?",
     "categorie": "Toiture",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-acier-corten.webp",
     "pilier_id": "bois",
     "secondaire_slug": "pergola-bois-exotique"
-  },
-  {
-    "slug": "budget-pergola-france",
-    "titre": "Quel budget prévoir pour une pergola en France en 2026 ?",
-    "categorie": "Prix",
-    "description": "Découvrez le vrai budget pergola France 2026 : prix, devis, matériaux, installation. Guide complet avec chiffres actualisés et économies possibles.",
-    "date": "2026-10-26",
-    "thumb": "/images/blog/budget-pergola-france.webp",
-    "pilier_id": "prix",
-    "secondaire_slug": "devis-pergola"
   }
 ]
