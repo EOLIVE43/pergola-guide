@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-bioclimatique-vs-classique",
+    "titre": "Pergola bioclimatique vs classique : 8 différences clés à connaître",
+    "categorie": "Bioclimatique",
+    "description": "Pergola bioclimatique vs classique : découvrez les 8 différences majeures pour choisir la structure idéale pour votre terrasse et votre budget.",
+    "date": "2026-12-31",
+    "thumb": "/images/blog/pergola-bioclimatique-vs-classique.webp",
+    "pilier_id": "bioclimatique",
+    "secondaire_slug": "pergola-bioclimatique-aluminium"
+  },
+  {
     "slug": "entretien-pergola-printemps",
     "titre": "Entretien pergola printemps : nettoyage ou traitement complet ?",
     "categorie": "Entretien",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/store-pergola-motorise.webp",
     "pilier_id": "stores",
     "secondaire_slug": "store-pergola-zip"
-  },
-  {
-    "slug": "pergola-acier-corten",
-    "titre": "Pergola acier corten : 8 secrets d'une rouille chic et indestructible",
-    "categorie": "Matériaux",
-    "description": "Pergola acier corten : découvrez pourquoi cette rouille esthétique séduit les Français. 8 caractéristiques qui expliquent sa durabilité et son design unique en 2026.",
-    "date": "2026-10-26",
-    "thumb": "/images/blog/pergola-acier-corten.webp",
-    "pilier_id": "bois",
-    "secondaire_slug": "pergola-bois-exotique"
   }
 ]
