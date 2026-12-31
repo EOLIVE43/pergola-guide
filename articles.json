@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-couverte-avantages",
+    "titre": "Pergola couverte avantages : comment bien choisir ?",
+    "categorie": "Toiture",
+    "description": "Découvrez les véritables avantages d'une pergola couverte face à une pergola ouverte. Comparaison, prix, permis et conseils pour faire le bon choix en France.",
+    "date": "2026-12-31",
+    "thumb": "/images/blog/pergola-couverte-avantages.webp",
+    "pilier_id": "toiture",
+    "secondaire_slug": "toile-pergola"
+  },
+  {
     "slug": "store-pergola-motorise",
     "titre": "Store pergola motorisé : guide complet des prix et de l'installation",
     "categorie": "Stores",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/budget-pergola-france.webp",
     "pilier_id": "prix",
     "secondaire_slug": "devis-pergola"
-  },
-  {
-    "slug": "pergola-toit-verre-securit",
-    "titre": "Pergola toit verre feuilleté : sécurité maximale et élégance garantie",
-    "categorie": "Toiture",
-    "description": "Pergola toit verre feuilleté : découvrez comment combiner sécurité, esthétique et durabilité. Guide complet avec prix, installation et conseils d'experts pergola France.",
-    "date": "2026-10-25",
-    "thumb": "/images/blog/pergola-toit-verre-securit.webp",
-    "pilier_id": "toiture",
-    "secondaire_slug": "pergola-toit-verre"
   }
 ]
