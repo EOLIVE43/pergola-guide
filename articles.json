@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-polycarbonate-avantages",
+    "titre": "Pergola polycarbonate ou aluminium : quel choix en 2025 ?",
+    "categorie": "Toiture",
+    "description": "Découvrez les avantages de la pergola polycarbonate : prix, durabilité et pose. Comparatif complet avec l'aluminium pour bien choisir.",
+    "date": "2026-12-31",
+    "thumb": "/images/blog/pergola-polycarbonate-avantages.webp",
+    "pilier_id": "toiture",
+    "secondaire_slug": "pergola-polycarbonate"
+  },
+  {
     "slug": "pergola-bois-exotique-avantages",
     "titre": "Pergola bois exotique : comparatif ipé, teck, cumaru 2026",
     "categorie": "Matériaux",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-solaire-panneaux.webp",
     "pilier_id": "bioclimatique",
     "secondaire_slug": "pergola-solaire"
-  },
-  {
-    "slug": "pergola-plantes-grimpantes-meilleures",
-    "titre": "Plantes grimpantes pergola France : 7 espèces qui transforment votre jardin",
-    "categorie": "Jardin",
-    "description": "Découvrez les meilleures plantes grimpantes pergola France : clématite, jasmin, vigne vierge. Guide complet avec prix, entretien et conseils de plantation pour votre jardin.",
-    "date": "2026-10-26",
-    "thumb": "/images/blog/pergola-plantes-grimpantes-meilleures.webp",
-    "pilier_id": "terrasse",
-    "secondaire_slug": "pergola-jardin-plantes-grimpantes"
   }
 ]
