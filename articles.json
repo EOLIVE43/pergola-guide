@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-3x3-idees-amenagement",
+    "titre": "Pergola 3x3 aménagement : comment Sophie a transformé son petit balcon à…",
+    "categorie": "Dimensions",
+    "description": "Découvrez comment aménager une pergola 3x3 m² en petit espace. Cas réel à Marseille : budget, matériaux, résultats et conseils concrets d'une propriétaire qui partage son expérience 2026.",
+    "date": "2026-12-31",
+    "thumb": "/images/blog/pergola-3x3-idees-amenagement.webp",
+    "pilier_id": "dimensions",
+    "secondaire_slug": "pergola-3x3"
+  },
+  {
     "slug": "pergola-4x3-terrasse-standard",
     "titre": "Pergola 4x3 terrasse : le guide complet pour bien choisir",
     "categorie": "Dimensions",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-bioclimatique-marques.webp",
     "pilier_id": "bioclimatique",
     "secondaire_slug": "prix-pergola-bioclimatique"
-  },
-  {
-    "slug": "pergola-sur-mesure-avantages",
-    "titre": "Pergola sur mesure en automne : 5 avantages qui valent le coup maintenant",
-    "categorie": "Dimensions",
-    "description": "Découvrez les vrais avantages d'une pergola sur mesure en automne 2026. Pourquoi c'est le moment idéal pour investir avant l'hiver en France. Guide complet et planning d'action.",
-    "date": "2026-10-25",
-    "thumb": "/images/blog/pergola-sur-mesure-avantages.webp",
-    "pilier_id": "dimensions",
-    "secondaire_slug": "pergola-sur-mesure"
   }
 ]
