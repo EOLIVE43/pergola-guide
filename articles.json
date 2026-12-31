@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-aluminium-couleurs-disponibles",
+    "titre": "8 couleurs de pergola aluminium à connaître absolument",
+    "categorie": "Aluminium",
+    "description": "Découvrez les meilleures couleurs et finitions pour votre pergola aluminium couleur. 8 options tendance pour transformer votre terrasse en 2026.",
+    "date": "2026-12-31",
+    "thumb": "/images/blog/pergola-aluminium-couleurs-disponibles.webp",
+    "pilier_id": "aluminium",
+    "secondaire_slug": "pergola-aluminium-haut-de-gamme"
+  },
+  {
     "slug": "pergola-bioclimatique-vs-classique",
     "titre": "Pergola bioclimatique vs classique : 8 différences clés à connaître",
     "categorie": "Bioclimatique",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/voile-ombrage-pergola-choisir.webp",
     "pilier_id": "toiture",
     "secondaire_slug": "pergola-voile-ombrage"
-  },
-  {
-    "slug": "store-pergola-motorise",
-    "titre": "Store pergola motorisé : prix, installation et avantages en 2025",
-    "categorie": "Stores",
-    "description": "Découvrez tout sur le store pergola motorisé : tarifs, installation, avantages et démarches. Guide complet pour bien choisir votre équipement d'ombrage motorisé.",
-    "date": "2026-10-26",
-    "thumb": "/images/blog/store-pergola-motorise.webp",
-    "pilier_id": "stores",
-    "secondaire_slug": "store-pergola-zip"
   }
 ]
