@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Fri, 01 Jan 2027 14:24:51 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:45:07 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Installer une pergola bioclimatique soi-même : mission possible ?</title>
+      <link>https://pergola-guide.fr/blog/pergola-bioclimatique-installation-soi-meme.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-bioclimatique-installation-soi-meme.html</guid>
+      <description>Découvrez si installer pergola bioclimatique soi-même est réaliste. Nos réponses sur compétences, coûts, réglementation et risques.</description>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0100</pubDate>
+      <category>Bioclimatique</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Quelle taille de pergola choisir ? Le guide hiver 2026</title>
       <link>https://pergola-guide.fr/blog/quelle-taille-pergola-choisir.html</link>
@@ -176,15 +185,6 @@
       <description>Pergola permis construire 2026 : guide complet des obligations légales et délais avant décembre. Installation, fixation, réglementation actualisées. Agissez maintenant.</description>
       <pubDate>Wed, 30 Dec 2026 08:00:00 +0100</pubDate>
       <category>Installation</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola bois autoclave : 7 ans de durabilité testée en région Aquitaine</title>
-      <link>https://pergola-guide.fr/blog/pergola-bois-autoclave.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-bois-autoclave.html</guid>
-      <description>Découvrez le retour d'expérience d'un propriétaire français sur sa pergola bois autoclave : avantages réels, durée de vie vérifiée et budget détaillé 2026.</description>
-      <pubDate>Wed, 30 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Matériaux</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>

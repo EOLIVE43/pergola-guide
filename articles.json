@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-bioclimatique-installation-soi-meme",
+    "titre": "Installer une pergola bioclimatique soi-même : mission possible ?",
+    "categorie": "Bioclimatique",
+    "description": "Découvrez si installer pergola bioclimatique soi-même est réaliste. Nos réponses sur compétences, coûts, réglementation et risques.",
+    "date": "2027-01-01",
+    "thumb": "/images/blog/pergola-bioclimatique-installation-soi-meme.webp",
+    "pilier_id": "bioclimatique",
+    "secondaire_slug": "pergola-bioclimatique-4x3"
+  },
+  {
     "slug": "quelle-taille-pergola-choisir",
     "titre": "Quelle taille de pergola choisir ? Le guide hiver 2026",
     "categorie": "Dimensions",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-polycarbonate-avantages.webp",
     "pilier_id": "toiture",
     "secondaire_slug": "pergola-polycarbonate"
-  },
-  {
-    "slug": "pergola-copropriete-regles",
-    "titre": "Pergola copropriété : quelles règles et autorisations ?",
-    "categorie": "Réglementation",
-    "description": "Pergola en copropriété : découvrez les règles obligatoires, les autorisations nécessaires, les démarches administratives et le coût de l'installation avant de vous lancer.",
-    "date": "2026-10-27",
-    "thumb": "/images/blog/pergola-copropriete-regles.webp",
-    "pilier_id": "installation",
-    "secondaire_slug": "declaration-prealable-pergola"
   }
 ]
