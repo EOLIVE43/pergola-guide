@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Fri, 01 Jan 2027 18:47:52 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 19:38:47 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola bois résistante aux intempéries : 7 solutions durables éprouvées</title>
+      <link>https://pergola-guide.fr/blog/pergola-bois-resistante-intemperies.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-bois-resistante-intemperies.html</guid>
+      <description>Découvrez comment rendre votre pergola bois résistante aux intempéries. Traitement, entretien, matériaux : guide complet avec solutions testées et prix 2026.</description>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0100</pubDate>
+      <category>Matériaux</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Pergola terrasse bois composite : 8 étapes clés pour bien la fixer</title>
       <link>https://pergola-guide.fr/blog/pergola-terrasse-bois-composite.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez comment acheter une pergola pas cher sans sacrifier la qualité. 8 astuces pour trouver le meilleur rapport qualité-prix et éviter les pièges.</description>
       <pubDate>Wed, 30 Dec 2026 08:00:00 +0100</pubDate>
       <category>Prix</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola couverte avantages : le choix de Stéphanie en Provence</title>
-      <link>https://pergola-guide.fr/blog/pergola-couverte-avantages.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-couverte-avantages.html</guid>
-      <description>Découvrez un cas concret : pourquoi Stéphanie a choisi une pergola couverte plutôt qu'ouverte. Budget 2026, résultats réels et conseils d'experts pour votre projet.</description>
-      <pubDate>Wed, 30 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Toiture</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
