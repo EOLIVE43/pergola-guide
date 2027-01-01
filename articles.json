@@ -1,5 +1,15 @@
 [
   {
+    "slug": "glycine-pergola-entretien",
+    "titre": "Glycine pergola entretien : 8 secrets pour une floraison spectaculaire",
+    "categorie": "Jardin",
+    "description": "Glycine pergola entretien : découvrez les 8 étapes essentielles pour cultiver une glycine luxuriante et fleurie. Plantation, taille, arrosage expliqués.",
+    "date": "2027-01-01",
+    "thumb": "/images/blog/glycine-pergola-entretien.webp",
+    "pilier_id": "terrasse",
+    "secondaire_slug": "pergola-jardin-plantes-grimpantes"
+  },
+  {
     "slug": "pergola-polycarbonate-avantages",
     "titre": "Pergola polycarbonate ou aluminium : quel choix en 2025 ?",
     "categorie": "Toiture",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-piscine-amenagement.webp",
     "pilier_id": "terrasse",
     "secondaire_slug": "pergola-piscine"
-  },
-  {
-    "slug": "pergola-solaire-panneaux",
-    "titre": "Pergola solaire panneaux photovoltaïques : 8 clés pour maximiser votre…",
-    "categorie": "Bioclimatique",
-    "description": "Pergola solaire avec panneaux photovoltaïques : découvrez 8 stratégies essentielles pour optimiser votre retour sur investissement et réduire vos factures énergétiques de 40 à 60 %.",
-    "date": "2026-10-26",
-    "thumb": "/images/blog/pergola-solaire-panneaux.webp",
-    "pilier_id": "bioclimatique",
-    "secondaire_slug": "pergola-solaire"
   }
 ]
