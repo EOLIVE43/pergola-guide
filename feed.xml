@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Fri, 01 Jan 2027 12:25:27 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:26:50 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola résistante vent : comment la protéger en hiver 2026</title>
+      <link>https://pergola-guide.fr/blog/pergola-vent-resistance.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-vent-resistance.html</guid>
+      <description>Découvrez quelle pergola résistante vent choisir face aux tempêtes hivernales. Guide complet avec budget 2026 et actions prioritaires à faire maintenant.</description>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0100</pubDate>
+      <category>Conseils</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Glycine pergola entretien : 8 secrets pour une floraison spectaculaire</title>
       <link>https://pergola-guide.fr/blog/glycine-pergola-entretien.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez comment rendre votre pergola bois résistante aux intempéries. Traitements, matériaux, entretien : tout ce qu'il faut savoir pour une pergola durable.</description>
       <pubDate>Tue, 29 Dec 2026 08:00:00 +0100</pubDate>
       <category>Matériaux</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola aluminium vs bois : choisir avant l'hiver 2026</title>
-      <link>https://pergola-guide.fr/blog/pergola-aluminium-bois-comparatif.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-aluminium-bois-comparatif.html</guid>
-      <description>Comparatif pergola aluminium vs bois en décembre 2026 : résistance au froid, entretien hivernal, budget. Choisissez maintenant avant les grands froids.</description>
-      <pubDate>Tue, 29 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Aluminium</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
