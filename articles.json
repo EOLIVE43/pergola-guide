@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-piscine-amenagement",
+    "titre": "Pergola piscine aménagement : le projet réussi d'une famille en Provence",
+    "categorie": "Jardin",
+    "description": "Découvrez comment Marc et Isabelle ont transformé leur bord de piscine avec une pergola : budget réel, étapes clés et résultats. Cas pratique 2026.",
+    "date": "2027-01-01",
+    "thumb": "/images/blog/pergola-piscine-amenagement.webp",
+    "pilier_id": "terrasse",
+    "secondaire_slug": "pergola-piscine"
+  },
+  {
     "slug": "pergola-bioclimatique-installation-soi-meme",
     "titre": "Installer une pergola bioclimatique soi-même : mission possible ?",
     "categorie": "Bioclimatique",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-neige-poids-resistance.webp",
     "pilier_id": "aluminium",
     "secondaire_slug": "pergola-aluminium-adossee"
-  },
-  {
-    "slug": "pergola-polycarbonate-avantages",
-    "titre": "7 avantages de la pergola polycarbonate : prix, durabilité et pose",
-    "categorie": "Toiture",
-    "description": "Pergola polycarbonate avantages : découvrez pourquoi ce matériau révolutionne les terrasses. Tarifs, installation et 7 raisons de choisir cette solution.",
-    "date": "2026-10-27",
-    "thumb": "/images/blog/pergola-polycarbonate-avantages.webp",
-    "pilier_id": "toiture",
-    "secondaire_slug": "pergola-polycarbonate"
   }
 ]
