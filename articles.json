@@ -1,5 +1,15 @@
 [
   {
+    "slug": "pergola-terrasse-bois-composite",
+    "titre": "Pergola terrasse bois composite : 8 étapes clés pour bien la fixer",
+    "categorie": "Installation",
+    "description": "Découvrez comment installer une pergola terrasse bois composite. 8 conseils essentiels de fixation, prix Leroy Merlin et erreurs à éviter pour réussir votre pose.",
+    "date": "2027-01-01",
+    "thumb": "/images/blog/pergola-terrasse-bois-composite.webp",
+    "pilier_id": "installation",
+    "secondaire_slug": "pergola-terrasse-bois"
+  },
+  {
     "slug": "pergola-bois-autoclave",
     "titre": "Pergola bois autoclave : 8 avantages qui justifient l'investissement",
     "categorie": "Matériaux",
@@ -4988,15 +4998,5 @@
     "thumb": "/images/blog/pergola-bois-resistante-intemperies.webp",
     "pilier_id": "bois",
     "secondaire_slug": "pergola-bois-traite"
-  },
-  {
-    "slug": "pergola-bioclimatique-hiver",
-    "titre": "Pergola bioclimatique en hiver : 8 astuces pour l'utiliser toute l'année",
-    "categorie": "Bioclimatique",
-    "description": "Découvrez comment optimiser votre pergola bioclimatique en hiver. 8 conseils essentiels pour profiter de votre extérieur 365 jours par an et maximiser vos investissements.",
-    "date": "2026-10-27",
-    "thumb": "/images/blog/pergola-bioclimatique-hiver.webp",
-    "pilier_id": "bioclimatique",
-    "secondaire_slug": "pergola-bioclimatique-4x3"
   }
 ]
