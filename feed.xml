@@ -5,8 +5,17 @@
     <link>https://pergola-guide.fr/</link>
     <description>Le guide de référence sur les pergolas en France</description>
     <language>fr-FR</language>
-    <lastBuildDate>Fri, 01 Jan 2027 17:00:18 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:49:18 +0100</lastBuildDate>
     <atom:link href="https://pergola-guide.fr/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pergola bois autoclave : 8 avantages qui justifient l'investissement</title>
+      <link>https://pergola-guide.fr/blog/pergola-bois-autoclave.html</link>
+      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-bois-autoclave.html</guid>
+      <description>Découvrez les 8 avantages majeurs d'une pergola bois autoclave : durabilité, esthétique et résistance. Guide complet pour bien choisir votre pergola en bois.</description>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0100</pubDate>
+      <category>Matériaux</category>
+      <author>contact@eoliz.fr (Mathias D.)</author>
+    </item>
     <item>
       <title>Rose grimpante pergola : quelles variétés choisir en 2025 ?</title>
       <link>https://pergola-guide.fr/blog/rose-grimpante-pergola.html</link>
@@ -176,15 +185,6 @@
       <description>Découvrez comment rendre votre pergola bois résistante aux intempéries. Traitements, matériaux, entretien : tous les secrets pour protéger votre structure 10+ ans.</description>
       <pubDate>Wed, 30 Dec 2026 08:00:00 +0100</pubDate>
       <category>Matériaux</category>
-      <author>contact@eoliz.fr (Mathias D.)</author>
-    </item>
-    <item>
-      <title>Pergola 3×3 aménagement : 5 idées pour maximiser votre petit espace en hiver</title>
-      <link>https://pergola-guide.fr/blog/pergola-3x3-idees-amenagement.html</link>
-      <guid isPermaLink="true">https://pergola-guide.fr/blog/pergola-3x3-idees-amenagement.html</guid>
-      <description>Découvrez comment aménager une pergola 3×3 en hiver 2026. Idées pratiques, budget et planning pour optimiser votre petit espace extérieur avant le printemps.</description>
-      <pubDate>Wed, 30 Dec 2026 08:00:00 +0100</pubDate>
-      <category>Dimensions</category>
       <author>contact@eoliz.fr (Mathias D.)</author>
     </item>
   </channel>
